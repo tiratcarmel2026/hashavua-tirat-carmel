@@ -160,7 +160,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 .teas div:nth-child(2) b{color:var(--yellow)}.teas div:nth-child(3) b{color:var(--lime)}
 /* inner pages */
 .pad{position:absolute;inset:0 0 34px;padding:34px 38px 20px}
-.toc h1{font-size:50px;color:var(--navy);margin-top:112px}
+.toc h1{font-size:50px;color:var(--navy);margin-top:24px}
 .toc ol{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
 .toc li a{display:grid;grid-template-columns:36px 1fr;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid #e8e8e8;color:inherit;text-decoration:none;cursor:pointer}
 .toc li a:hover h3{color:var(--blue)}
@@ -242,7 +242,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 /* PSA page */
 .psa2{background:#2A1660;color:#fff}
 .psa2 .lz{box-shadow:9px 9px 0 0 #B49CFF}
-.psa2 .pad{display:grid;grid-template-columns:1fr 216px;gap:24px;padding-top:132px}
+.psa2 .pad{display:grid;grid-template-columns:1fr 216px;gap:24px;padding-top:60px}
 .psa2 h1{font-size:44px;margin:0 0 10px}
 .psa2 .dek{font-weight:400;font-size:17px;line-height:1.4}
 .psa2 p{font-size:14.5px}
@@ -259,7 +259,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 .ad3 .bar{top:760px;background:#16340F}
 .ad3 .cta{background:var(--lime);color:var(--ink)}
 /* agenda page */
-.agenda2 .pad{padding-top:124px}
+.agenda2 .pad{padding-top:40px}
 .agenda2 h1{font-size:50px;color:var(--navy)}
 .agenda2 .sub{margin:4px 0 16px;color:var(--muted);font-size:17px}
 .ev2{display:grid;grid-template-columns:96px 1fr;gap:18px;padding:10px 0;border-bottom:1px solid #e8e8e8}
@@ -312,7 +312,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 .darca .q{margin-top:6px}.darca .q p{font-size:14.5px}
 /* mapo */
 .mapo .pad{padding-top:30px}
-.mapo .hd{margin-right:0;margin-left:215px;min-height:98px}
+.mapo .hd{margin:0}
 .mapo h2{font-size:34px;color:#2A1660}
 .shot{position:relative;border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.15);border:1px solid #e3e3e3;margin:10px 0 14px;padding-top:22px;background:#eef1f3}
 .shot i{position:absolute;top:8px;width:8px;height:8px;border-radius:50%;left:12px;background:#F26649}.shot i:nth-child(2){left:26px;background:#F5BD17}.shot i:nth-child(3){left:40px;background:#BFD330}
@@ -440,6 +440,26 @@ video{object-fit:contain!important}
 .np-also b{font-weight:800;color:var(--navy);font-size:12.5px}
 .np-also a{cursor:pointer;text-decoration:none;padding:1px 8px;border-right:2px solid var(--yellow);color:var(--ink);font-weight:700}
 .np-106{margin-inline-start:auto;background:var(--navy);color:#fff;font-weight:800;padding:2px 10px;border-radius:4px}
+
+/* magazine cover */
+.mc{background:var(--navy);color:#fff}
+.mc-band{position:absolute;top:0;left:0;right:0;height:150px;background:var(--navy)}
+.mc-city{position:absolute;top:0;left:0;width:200px;height:132px;background:#fff;border-bottom-right-radius:100% 100%;box-shadow:9px 9px 0 0 var(--cyan);padding:14px 50px 38px 16px;box-sizing:border-box;z-index:3}
+.mc-city img{width:100%;display:block}
+.mc-mark{position:absolute;top:20px;right:24px;height:96px}
+.mc-issue{position:absolute;right:28px;bottom:10px;font-size:12.5px;font-weight:700;color:#cfe9f5}
+.mc-photo{position:absolute;top:150px;left:0;right:0;height:450px;background:url(assets/parking.jpg) center/100% 100% no-repeat}
+.mc-lines{position:absolute;top:16px;right:16px;display:grid;gap:8px}
+.mc-lines a{display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);text-decoration:none;cursor:pointer;border-radius:8px;padding:6px 12px 6px 14px;box-shadow:0 4px 14px rgba(0,0,0,.25);border-right:6px solid var(--c)}
+.mc-lines b{font-weight:800;font-size:22px;color:var(--navy);min-width:26px;text-align:center}
+.mc-lines span{font-weight:800;font-size:15.5px}
+.mc-main{position:absolute;top:600px;left:0;right:0;bottom:0;padding:14px 28px 0;cursor:pointer;border-top:6px solid var(--orange)}
+.mc-k{display:inline-block;font-size:12px;font-weight:800;background:var(--orange);color:#fff;padding:2px 10px;border-radius:12px}
+.mc-main h2{font-size:44px;line-height:1;margin:6px 0 6px;color:#fff}
+.mc-main p{font-size:14.5px;line-height:1.4;margin:0 0 10px;color:#e6f3fa}
+.mc-main p b{color:var(--yellow)}
+.mc-also{display:flex;flex-wrap:wrap;gap:6px}
+.mc-also a{font-size:12.5px;font-weight:700;background:rgba(255,255,255,.12);border-radius:12px;padding:3px 10px;cursor:pointer;color:#fff;text-decoration:none}
 /* back */
 .back{background:var(--navy);color:#fff;text-align:center}
 .back .card{position:absolute;top:150px;left:90px;right:90px;background:#fff;border-radius:26px;padding:34px 36px}
@@ -474,36 +494,28 @@ video{object-fit:contain!important}
 
 
 <div id="src" hidden>
-<section class="pg np" data-id="cover" data-t="שער">
-  <div class="np-top"><span>גיליון 1</span><span>יום חמישי, 3 בדצמבר 2026</span><span>מחלקת דוברות והסברה</span></div>
-  <header class="np-mast">
-    <h1 class="np-name"><img src="assets/hashavua-logo.png" alt="השבוע בטירת כרמל"></h1>
-    <img class="np-logo" src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים">
-  </header>
-  <div class="np-rule"></div>
-  <div class="np-tag">מגזין החדשות השבועי של עיריית טירת כרמל</div>
-  <article class="np-lead" data-to="zuz">
-    <span class="np-k">כתבת השער</span>
-    <h2>חונים, קונים, ממשיכים</h2>
-    <div class="np-lg">
-      <div>
-        <p class="np-dek">חניות האקספרס הכתומות יצאו לדרך ברחוב הרצל: עד 30 דקות, יותר מקומות פנויים ויותר לקוחות לעסקים המקומיים.</p>
-        <p>הפיילוט העירוני נועד לייצר תחלופה גבוהה של כלי רכב באזורי המסחר, כדי שתושבות ותושבי העיר יוכלו לעצור, לקנות ולהמשיך בלי לחפש חניה. האכיפה נעשית במצלמות לאורך הרצל 1–10.</p>
-        <span class="np-more">המשך בעמ' <b class="pn" data-to="zuz"></b> ←</span>
-      </div>
-      <figure><img src="assets/parking.jpg" alt=""><figcaption>חניית אקספרס ברחוב הרצל</figcaption></figure>
-    </div>
-  </article>
-  <div class="np-cols">
-    <article data-to="stadium"><img src="assets/st-crowd.jpg" alt="" style="aspect-ratio:4/3"><span class="np-k" style="background:var(--lime)">ספורט</span><h3>חוזרים למגרש הביתי</h3><p>האצטדיון העירוני המשודרג נחנך במעמד יו״ר הכנסת, עם ותיקי מכבי חיפה על הדשא.</p><span class="np-more">עמ' <b class="pn" data-to="stadium"></b></span></article>
-    <article data-to="hadas"><div class="np-duo"><img src="assets/hadas.jpg" alt="" style="aspect-ratio:760/1148"><img src="assets/batchen.jpg" alt="" style="aspect-ratio:760/1013"></div><span class="np-k">מינויים</span><h3>שתי מנהלות חדשות</h3><p>הדס אשטה למרכז השירות והמוקד העירוני, ובת חן טויטו ליחידת הצעירים.</p><span class="np-more">עמ' <b class="pn" data-to="hadas"></b>, <b class="pn" data-to="batchen"></b></span></article>
-    <article data-to="hanukkah"><img src="assets/adir.jpg" alt="" style="aspect-ratio:3/2"><span class="np-k" style="background:#2A1660;color:#FFD66B">חנוכה</span><h3>אורות חנוכה 2026</h3><p>אדיר מילר, הפרויקט של רביבו והצגות לכל המשפחה, החל מ־10 ש״ח.</p><span class="np-more">עמ' <b class="pn" data-to="hanukkah"></b></span></article>
+<section class="pg mc" data-id="cover" data-t="שער">
+  <div class="mc-band">
+    <div class="mc-city"><img src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
+    <img class="mc-mark" src="assets/hashavua-logo-negative.png" alt="השבוע בטירת כרמל">
+    <div class="mc-issue">גיליון 1 · יום חמישי, 3.12.2026</div>
   </div>
-  <div class="np-also"><b>גם בגיליון</b><a data-to="darca">דרכא שיפמן זוכה בפרס</a><a data-to="biz">BIZבעיר הושק</a><a data-to="mapo">מה פה?</a><a data-to="giyus">כנס המתגייסים</a><span class="np-106">106 · 24/7</span></div>
+  <div class="mc-photo">
+    <div class="mc-lines">
+      <a data-to="stadium" style="--c:var(--lime)"><b class="pn" data-to="stadium"></b><span>חוזרים למגרש הביתי</span></a>
+      <a data-to="hadas" style="--c:var(--cyan)"><b class="pn" data-to="hadas"></b><span>שתי מנהלות חדשות בעירייה</span></a>
+      <a data-to="hanukkah" style="--c:var(--yellow)"><b class="pn" data-to="hanukkah"></b><span>אורות חנוכה מ־10 ש״ח</span></a>
+    </div>
+  </div>
+  <div class="mc-main" data-to="zuz">
+    <span class="mc-k">כתבת השער</span>
+    <h2>חונים, קונים, ממשיכים</h2>
+    <p>חניות האקספרס הכתומות יצאו לדרך ברחוב הרצל: עד 30 דקות, יותר מקומות פנויים ויותר לקוחות לעסקים · <b>עמ' <span class="pn" data-to="zuz"></span></b></p>
+    <div class="mc-also"><a data-to="darca">דרכא שיפמן זוכה בפרס</a><a data-to="biz">BIZבעיר הושק</a><a data-to="mapo">מה פה?</a><a data-to="giyus">כנס המתגייסים</a></div>
+  </div>
 </section>
 
 <section class="pg toc" data-id="toc" data-t="תוכן עניינים">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="pad">
     <h1>בגיליון</h1>
     <ol>
@@ -538,7 +550,6 @@ video{object-fit:contain!important}
 </section>
 
 <section class="pg enf" data-id="enf" data-t="אכיפה גלויה וסמויה">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="hero"></div>
   <div class="strip"><i style="background-image:url(assets/enf-a.jpg)"></i><i style="background-image:url(assets/enf-b.jpg)"></i><i style="background-image:url(assets/enf-c.jpg)"></i></div>
   <div class="body">
@@ -565,7 +576,6 @@ video{object-fit:contain!important}
 </section>
 
 <section class="pg zuz1" data-id="zuz" data-t="כתבת השער: חניות האקספרס">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="ph"></div>
   <div class="body">
     <span class="kick">כתבת השער</span>
@@ -596,7 +606,6 @@ video{object-fit:contain!important}
 </section>
 
 <section class="pg st1" data-id="stadium" data-t="האצטדיון העירוני נחנך">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="ph"></div>
   <div class="body">
     <span class="kick" style="background:var(--lime)">ספורט</span>
@@ -623,7 +632,6 @@ video{object-fit:contain!important}
 </section>
 
 <section class="pg hadas1" data-id="hadas" data-t="מינוי: הדס אשטה">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="ph"></div>
   <div class="panel">
     <span class="kick">מינוי</span>
@@ -649,7 +657,6 @@ video{object-fit:contain!important}
 </section>
 
 <section class="pg batchen" data-id="batchen" data-t="מינוי: בת חן טויטו">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="ph"></div>
   <div class="body">
     <span class="kick">מינוי</span>
@@ -662,7 +669,6 @@ video{object-fit:contain!important}
 </section>
 
 <section class="pg mapo" data-id="mapo" data-t="מה פה? כל הפנאי לילדים ולנוער">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="pad">
     <div class="hd"><span class="kick" style="background:var(--lime)">חינוך ונוער</span><h2>מה עושים אחר הצהריים? מה פה!</h2></div>
     <div class="shot"><i></i><i></i><i></i><div></div></div>
@@ -674,7 +680,6 @@ video{object-fit:contain!important}
 </section>
 
 <section class="pg biz1" data-id="biz" data-t="BIZבעיר: מועדון העסקים הושק">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="ph"></div>
   <div class="body">
     <span class="kick">עסקים וצמיחה</span>
@@ -710,7 +715,6 @@ video{object-fit:contain!important}
 </section>
 
 <section class="pg han1" data-id="hanukkah" data-t="אורות חנוכה 2026">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="ph"></div>
   <div class="body">
     <span class="kick">תרבות ופנאי</span>
@@ -804,7 +808,6 @@ video{object-fit:contain!important}
 </section>
 
 <section class="pg psa2" data-id="psa" data-t="לפני שזה מסלים">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="pad">
     <div class="txt">
       <span class="kick" style="background:#B49CFF">רווחה וקהילה</span>
@@ -842,7 +845,6 @@ video{object-fit:contain!important}
 </section>
 
 <section class="pg agenda2" data-id="agenda" data-t="יומן אירועים">
-  <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="pad">
     <h1>יומן אירועים</h1>
     <p class="sub">מה קורה בעיר בשבועיים הקרובים</p>
