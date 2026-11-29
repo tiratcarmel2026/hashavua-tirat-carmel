@@ -460,6 +460,28 @@ video{object-fit:contain!important}
 .mc-main p b{color:var(--yellow)}
 .mc-also{display:flex;flex-wrap:wrap;gap:6px}
 .mc-also a{font-size:12.5px;font-weight:700;background:rgba(255,255,255,.12);border-radius:12px;padding:3px 10px;cursor:pointer;color:#fff;text-decoration:none}
+
+/* booklet cover */
+.bk{background:#fff}
+.bk-arcs{position:absolute;width:300px;height:300px;left:-110px;top:140px;opacity:.12}
+.bk-city{position:absolute;top:0;left:0;width:200px;height:132px;background:#fff;border-bottom-right-radius:100% 100%;box-shadow:9px 9px 0 0 var(--cyan);padding:14px 50px 38px 16px;box-sizing:border-box;z-index:3}
+.bk-city img{width:100%;display:block}
+.bk-issue{position:absolute;top:22px;right:28px;text-align:right;color:var(--navy);line-height:1}
+.bk-issue small{display:block;font-size:15px;font-weight:700;color:var(--blue)}
+.bk-issue b{display:block;font-size:76px;font-weight:800;letter-spacing:-3px;line-height:.9}
+.bk-issue span{display:block;font-size:12.5px;font-weight:700;color:var(--muted);margin-top:4px}
+.bk-mark{position:absolute;top:150px;right:24px;width:552px}
+.bk-stripe{position:absolute;top:300px;right:24px;left:24px;height:7px;display:grid;grid-template-columns:3fr 1fr 1fr;gap:4px}
+.bk-stripe i{border-radius:4px;background:var(--cyan)}.bk-stripe i:nth-child(2){background:var(--lime)}.bk-stripe i:nth-child(3){background:var(--yellow)}
+.bk-photo{position:absolute;top:322px;right:24px;left:24px;height:414px;border-radius:0 0 0 120px;overflow:hidden;background:#dfe9ef}
+.bk-photo img{width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block}
+.bk-head{position:absolute;right:24px;top:652px;background:var(--navy);color:#fff;border-radius:16px 0 16px 16px;padding:10px 20px 12px;cursor:pointer;max-width:420px;box-shadow:0 8px 20px rgba(0,40,70,.25)}
+.bk-head span{font-size:12.5px;font-weight:700;color:var(--cyan)}.bk-head span b{color:var(--yellow)}
+.bk-head h2{font-size:36px;line-height:1;margin:2px 0 0}
+.bk-lines{position:absolute;right:24px;left:24px;bottom:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.bk-lines a{display:flex;align-items:center;gap:8px;cursor:pointer;text-decoration:none;color:var(--ink);border-top:4px solid var(--c);padding-top:6px}
+.bk-lines b{font-size:24px;font-weight:800;color:var(--navy);line-height:1}
+.bk-lines span{font-size:13.5px;font-weight:800;line-height:1.15}
 /* back */
 .back{background:var(--navy);color:#fff;text-align:center}
 .back .card{position:absolute;top:150px;left:90px;right:90px;background:#fff;border-radius:26px;padding:34px 36px}
@@ -494,24 +516,17 @@ video{object-fit:contain!important}
 
 
 <div id="src" hidden>
-<section class="pg mc" data-id="cover" data-t="שער">
-  <div class="mc-band">
-    <div class="mc-city"><img src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
-    <img class="mc-mark" src="assets/hashavua-logo-negative.png" alt="השבוע בטירת כרמל">
-    <div class="mc-issue">גיליון 1 · יום חמישי, 3.12.2026</div>
-  </div>
-  <div class="mc-photo">
-    <div class="mc-lines">
-      <a data-to="stadium" style="--c:var(--lime)"><b class="pn" data-to="stadium"></b><span>חוזרים למגרש הביתי</span></a>
-      <a data-to="hadas" style="--c:var(--cyan)"><b class="pn" data-to="hadas"></b><span>שתי מנהלות חדשות בעירייה</span></a>
-      <a data-to="hanukkah" style="--c:var(--yellow)"><b class="pn" data-to="hanukkah"></b><span>אורות חנוכה מ־10 ש״ח</span></a>
-    </div>
-  </div>
-  <div class="mc-main" data-to="zuz">
-    <span class="mc-k">כתבת השער</span>
-    <h2>חונים, קונים, ממשיכים</h2>
-    <p>חניות האקספרס הכתומות יצאו לדרך ברחוב הרצל: עד 30 דקות, יותר מקומות פנויים ויותר לקוחות לעסקים · <b>עמ' <span class="pn" data-to="zuz"></span></b></p>
-    <div class="mc-also"><a data-to="darca">דרכא שיפמן זוכה בפרס</a><a data-to="biz">BIZבעיר הושק</a><a data-to="mapo">מה פה?</a><a data-to="giyus">כנס המתגייסים</a></div>
+<section class="pg bk" data-id="cover" data-t="שער">
+  <div class="bk-city"><img src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
+  <div class="bk-issue"><small>גיליון</small><b>01</b><span>יום חמישי · 3.12.2026</span></div>
+  <img class="bk-mark" src="assets/hashavua-logo.png" alt="השבוע בטירת כרמל">
+  <div class="bk-stripe"><i></i><i></i><i></i></div>
+  <div class="bk-photo"><img src="assets/parking.jpg" alt=""></div>
+  <div class="bk-head" data-to="zuz"><span>כתבת השער · עמ' <b class="pn" data-to="zuz"></b></span><h2>חונים, קונים, ממשיכים</h2></div>
+  <div class="bk-lines">
+    <a data-to="stadium" style="--c:var(--lime)"><b class="pn" data-to="stadium"></b><span>חוזרים למגרש הביתי</span></a>
+    <a data-to="hadas" style="--c:var(--cyan)"><b class="pn" data-to="hadas"></b><span>שתי מנהלות חדשות</span></a>
+    <a data-to="hanukkah" style="--c:var(--yellow)"><b class="pn" data-to="hanukkah"></b><span>אורות חנוכה 2026</span></a>
   </div>
 </section>
 
