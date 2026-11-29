@@ -161,12 +161,12 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 /* inner pages */
 .pad{position:absolute;inset:0 0 34px;padding:34px 38px 20px}
 .toc h1{font-size:50px;color:var(--navy);margin-top:112px}
-.toc ol{list-style:none;padding:0;margin:12px 0 0}
-.toc li a{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start;padding:6px 0;border-bottom:1px solid #e8e8e8;color:inherit;text-decoration:none;cursor:pointer}
+.toc ol{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
+.toc li a{display:grid;grid-template-columns:36px 1fr;gap:8px;align-items:start;padding:6px 0;border-bottom:1px solid #e8e8e8;color:inherit;text-decoration:none;cursor:pointer}
 .toc li a:hover h3{color:var(--blue)}
-.toc .n{font-weight:800;font-size:26px;line-height:1;color:var(--cyan)}
+.toc .n{font-weight:800;font-size:24px;line-height:1;color:var(--cyan)}
 .toc li:nth-child(3n+2) .n{color:var(--yellow)}.toc li:nth-child(3n) .n{color:var(--lime)}
-.toc h3{font-size:17px;line-height:1.2}
+.toc h3{font-size:15.5px;line-height:1.2}
 .toc li p{margin:1px 0 0;font-size:12.5px;color:var(--muted)}
 .nums{position:absolute;left:0;right:0;bottom:34px;background:var(--navy);color:#fff;padding:16px 38px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .nums b{display:block;font-size:30px;font-weight:800;line-height:1;color:var(--yellow)}
@@ -259,10 +259,10 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 .ad3 .bar{top:760px;background:#16340F}
 .ad3 .cta{background:var(--lime);color:var(--ink)}
 /* agenda page */
-.agenda2 .pad{padding-top:128px}
+.agenda2 .pad{padding-top:124px}
 .agenda2 h1{font-size:50px;color:var(--navy)}
 .agenda2 .sub{margin:4px 0 16px;color:var(--muted);font-size:17px}
-.ev2{display:grid;grid-template-columns:96px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid #e8e8e8}
+.ev2{display:grid;grid-template-columns:96px 1fr;gap:18px;padding:10px 0;border-bottom:1px solid #e8e8e8}
 .ev2 .d{background:var(--c);border-radius:14px;text-align:center;padding:12px 0;font-weight:800;line-height:1;font-size:27px;align-self:start}
 .ev2 .d small{display:block;font-size:13px;font-weight:700;margin-top:4px}
 .ev2 h3{font-size:21px;color:var(--ink)}
@@ -270,6 +270,79 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 .ev2 a{font-weight:700;font-size:13.5px;color:var(--navy);cursor:pointer;text-decoration:none}
 .agenda2 .send{margin-top:18px;background:var(--soft,#F3F8FB);border-radius:14px;padding:14px 18px;font-size:14.5px}
 .agenda2 .send b{display:block;color:var(--navy);font-size:17px}
+
+/* hadas */
+.hadas1 .ph{position:absolute;inset:0 0 300px;background:url(assets/hadas.jpg) center 18%/cover}
+.hadas1 .panel{position:absolute;left:0;right:0;bottom:34px;height:300px;background:var(--navy);color:#fff;padding:26px 38px}
+.hadas1 h1{font-size:46px;margin-bottom:8px}
+.hadas1 .dek{font-weight:400;font-size:18px;line-height:1.35;margin-bottom:8px}
+.hadas1 .panel p{font-size:14.5px}
+.hadas2 .pad{padding-top:32px}
+.hadas2 .lead{font-weight:400;font-size:16.5px;line-height:1.45;color:var(--navy)}
+.tl{display:grid;gap:8px;margin:12px 0 14px}
+.tl div{display:grid;grid-template-columns:92px 1fr;gap:12px;font-size:14px;line-height:1.38;background:#F3F8FB;border-radius:10px;padding:9px 12px}
+.tl b{font-weight:800;color:var(--blue);font-size:15px}
+.hadas2 p{font-size:14.5px}
+.hadas2 .q p{font-size:14.6px;line-height:1.45}
+/* biz */
+.biz1 .ph{position:absolute;top:0;left:0;right:0;height:400px;background:url(assets/biz-group.jpg) center 35%/cover}
+.biz1 .body{position:absolute;top:400px;bottom:34px;left:0;right:0;padding:18px 38px 0}
+.biz1 h1{font-size:38px;color:var(--navy)}
+.biz1 .kick{background:#FF4676;color:#fff}
+.biz1 .dek{font-weight:400;font-size:17px;line-height:1.35;margin:8px 0 10px}
+.biz1 .cols{columns:2;column-gap:24px;font-size:14.3px}
+.biz2 .pad{padding-top:30px}
+.biz2 .top{display:grid;grid-template-columns:190px 1fr;gap:20px}
+.biz2 figure{margin:0}.biz2 figure img{width:100%;height:270px;object-fit:cover;object-position:top;border-radius:12px;display:block}
+.biz2 figcaption{font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.3}
+.biz2 .q{margin:0 0 12px}.biz2 .q p{font-size:14.4px;line-height:1.45}
+.biz2 h3{font-size:20px;color:var(--navy);margin:14px 0 10px}
+.init{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.init div{border-radius:12px;padding:10px 14px;font-size:13.5px;line-height:1.35;background:#F3F8FB}
+.init div:nth-child(1){border-top:4px solid var(--yellow)}.init div:nth-child(2){border-top:4px solid var(--cyan)}.init div:nth-child(3){border-top:4px solid #FF4676}.init div:nth-child(4){border-top:4px solid var(--lime)}
+.init b{display:block;font-weight:800;font-size:16px;color:var(--ink)}
+.join{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--navy);color:#fff;border-radius:14px;padding:12px 18px}
+.join p{margin:0;font-size:14px}.join b{display:block;font-size:17px}
+.join .cta{background:var(--yellow);color:var(--ink);font-size:15px;min-height:42px;padding:0 18px}
+/* darca */
+.darca .img{position:absolute;top:0;left:0;right:0;height:440px;background:url(assets/darca.jpg) center 30%/cover}
+.darca .body{position:absolute;top:440px;bottom:34px;left:0;right:0;padding:18px 38px 0}
+.darca h2{font-size:32px;color:var(--navy);margin-bottom:8px}
+.darca p{font-size:14.5px}
+.darca .q{margin-top:6px}.darca .q p{font-size:14.5px}
+/* mapo */
+.mapo .pad{padding-top:30px}
+.mapo .hd{margin-right:0;margin-left:215px;min-height:98px}
+.mapo h2{font-size:34px;color:#2A1660}
+.shot{position:relative;border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.15);border:1px solid #e3e3e3;margin:10px 0 14px;padding-top:22px;background:#eef1f3}
+.shot i{position:absolute;top:8px;width:8px;height:8px;border-radius:50%;left:12px;background:#F26649}.shot i:nth-child(2){left:26px;background:#F5BD17}.shot i:nth-child(3){left:40px;background:#BFD330}
+.shot div{height:276px;background:url(assets/mapo.jpg) center top/cover}
+.mapo .dek{font-weight:400;font-size:14.8px;line-height:1.45}
+.mapo .q{margin:8px 0}.mapo .q p{font-size:14.3px}
+.mapo .cta{background:#2A1660;color:#fff;font-size:15px;min-height:40px;margin-top:4px}
+
+/* hanukkah */
+.han1 .ph{position:absolute;top:0;left:0;right:0;height:330px;background:url(assets/adir.jpg) center 25%/cover}
+.han1 .body{position:absolute;top:330px;bottom:34px;left:0;right:0;padding:18px 38px 0;background:#2A1660;color:#fff}
+.han1 .kick{background:#F5BD17}
+.han1 h1{font-size:40px;color:#FFD66B}
+.han1 .dek{font-weight:400;font-size:17px;line-height:1.38;margin:8px 0}
+.han1 p{font-size:14.5px}
+.han1 .q{border-color:#FFD66B}.han1 .q p{font-size:14.5px}.han1 .q cite{color:#FFD66B}
+.han1 .foot{background:#2A1660;border-color:rgba(255,255,255,.2);color:#cfc3f5}.han1 .foot b{color:#fff}
+.han2 .ph{position:absolute;top:0;left:0;right:0;height:210px;background:url(assets/rivivo.jpg) center 30%/cover}
+.han2 .pad{top:210px;padding-top:16px}
+.han2 h2{font-size:30px;color:#2A1660}
+.han2 .where{margin:2px 0 6px;font-size:13px;color:var(--muted)}
+.hev{display:grid;grid-template-columns:70px 1fr auto;gap:14px;align-items:center;padding:8px 0;border-bottom:1px solid #ece8f5}
+.hev .d{background:#2A1660;color:#FFD66B;border-radius:10px;text-align:center;font-weight:800;font-size:20px;line-height:1;padding:7px 0}
+.hev .d small{display:block;color:#fff;font-size:11px;font-weight:700;margin-top:3px}
+.hev h3{font-size:16.5px}
+.hev p{margin:2px 0 0;font-size:12.8px;color:var(--muted);line-height:1.3}
+.hev>b{font-weight:800;font-size:15px;color:#2A1660;white-space:nowrap}
+.han2 .buy{margin-top:10px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#2A1660;color:#fff;border-radius:14px;padding:10px 16px}
+.han2 .buy p{margin:0;font-size:13px}.han2 .buy b{display:block;font-size:16px;color:#FFD66B}
+.han2 .buy .cta{background:#F5BD17;color:var(--ink);font-size:15px;min-height:40px;padding:0 18px}
 /* back */
 .back{background:var(--navy);color:#fff;text-align:center}
 .back .card{position:absolute;top:150px;left:90px;right:90px;background:#fff;border-radius:26px;padding:34px 36px}
@@ -304,7 +377,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
       <div class="book" id="book"></div>
       <button class="arrow next" id="next" aria-label="לעמוד הבא">←</button>
     </div>
-    <div class="meta"><button class="btn solid" data-go="2">תוכן העניינים</button><output id="cnt">שער</output><div class="prog"><i id="bar"></i></div><button class="btn" id="fs">מסך מלא ⤢</button></div>
+    <div class="meta"><button class="btn solid" data-to="toc">תוכן העניינים</button><output id="cnt">שער</output><div class="prog"><i id="bar"></i></div><button class="btn" id="fs">מסך מלא ⤢</button></div>
     <div class="thumbs" id="thumbs" role="tablist" aria-label="עמודי הגיליון"></div>
     
   </div>
@@ -315,7 +388,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 <div id="src" hidden>
 
 <!-- 1 COVER -->
-<section class="pg cover" data-t="שער">
+<section class="pg cover" data-id="cover" data-t="שער">
   <div class="ph"></div>
   <div class="lz"><img src="assets/logo.png" alt="עיריית טירת כרמל"></div>
   <div class="mast"><h1>השבוע</h1><div class="m2">בטירת כרמל</div><div>מגזין החדשות השבועי של העירייה</div></div>
@@ -324,27 +397,32 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
     <h2>חונים, קונים, ממשיכים</h2>
     <div class="sub">חניות האקספרס הכתומות יצאו לדרך ברחוב הרצל: עד 30 דקות, יותר מקומות פנויים ויותר לקוחות לעסקים</div>
     <div class="teas">
-      <div><b>עמ' 3</b>אכיפה גלויה וסמויה ברחבי העיר</div>
-      <div><b>עמ' 7</b>106 והגרפיטי: גם לכם יש תפקיד</div>
-      <div><b>עמ' 10</b>כנס המתגייסים: לפני שעולים על מדים</div>
+      <div><b>עמ' <span class="pn" data-to="hadas"></span></b>השירות מתחיל בהקשבה: הדס אשטה מנהלת את המוקד</div>
+      <div><b>עמ' <span class="pn" data-to="biz"></span></b>BIZבעיר: מועדון העסקים של העיר הושק</div>
+      <div><b>עמ' <span class="pn" data-to="darca"></span></b>גאווה עירונית: דרכא שיפמן זוכה בפרס</div>
     </div>
   </div>
 </section>
 
 <!-- 2 TOC -->
-<section class="pg toc" data-t="תוכן עניינים">
+<section class="pg toc" data-id="toc" data-t="תוכן עניינים">
   <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="pad">
     <h1>בגיליון</h1>
     <ol>
-      <li><a data-go="3"><span class="n">3</span><div><h3>נוכחים בשטח, גם כשלא רואים</h3><p>אכיפה מוגברת בגנים ובחניון חרצית</p></div></a></li>
-      <li><a data-go="4"><span class="n">4</span><div><h3>כתבת השער: חניות האקספרס</h3><p>30 דקות שמשנות את מרכז העיר · כולל סרטון</p></div></a></li>
-      <li><a data-go="6"><span class="n">6</span><div><h3>הסופגנייה של סבא</h3><p>הצגת חנוכה בספרייה העירונית</p></div></a></li>
-      <li><a data-go="7"><span class="n">7</span><div><h3>בקצרה: שירות ואכיפה</h3><p>מוקד 106 ומאבק בגרפיטי · שני סרטונים</p></div></a></li>
-      <li><a data-go="8"><span class="n">8</span><div><h3>לפני שזה מסלים</h3><p>סימני אזהרה וקווי סיוע · כולל סרטון</p></div></a></li>
-      <li><a data-go="9"><span class="n">9</span><div><h3>ממציאי העתיד</h3><p>מחנה מצוינות בחנוכה במרכז שבי״ט</p></div></a></li>
-      <li><a data-go="10"><span class="n">10</span><div><h3>כנס המתגייסים תשפ״ז</h3><p>אלי זילברמן וחן מזרחי · 13.12</p></div></a></li>
-      <li><a data-go="11"><span class="n">11</span><div><h3>יומן אירועים</h3><p>כל מה שקורה בעיר בשבועיים הקרובים</p></div></a></li>
+      <li><a data-to="enf"><span class="n pn" data-to="enf"></span><div><h3>נוכחים בשטח, גם כשלא רואים</h3><p>אכיפה גלויה וסמויה</p></div></a></li>
+      <li><a data-to="zuz"><span class="n pn" data-to="zuz"></span><div><h3>כתבת השער: חניות האקספרס</h3><p>30 דקות שמשנות את מרכז העיר</p></div></a></li>
+      <li><a data-to="hadas"><span class="n pn" data-to="hadas"></span><div><h3>השירות מתחיל בהקשבה</h3><p>הדס אשטה מנהלת את המוקד</p></div></a></li>
+      <li><a data-to="biz"><span class="n pn" data-to="biz"></span><div><h3>BIZבעיר הושק</h3><p>מועדון העסקים של העיר</p></div></a></li>
+      <li><a data-to="darca"><span class="n pn" data-to="darca"></span><div><h3>דרכא שיפמן זוכה</h3><p>פרס החינוך המחוזי</p></div></a></li>
+      <li><a data-to="mapo"><span class="n pn" data-to="mapo"></span><div><h3>מה פה?</h3><p>כל הפנאי לילדים ולנוער</p></div></a></li>
+      <li><a data-to="hanukkah"><span class="n pn" data-to="hanukkah"></span><div><h3>אורות חנוכה 2026</h3><p>חמישה מופעים מ־10 ש״ח</p></div></a></li>
+      <li><a data-to="sufganiya"><span class="n pn" data-to="sufganiya"></span><div><h3>הסופגנייה של סבא</h3><p>הצגת חנוכה בספרייה</p></div></a></li>
+      <li><a data-to="brief"><span class="n pn" data-to="brief"></span><div><h3>בקצרה: שירות ואכיפה</h3><p>106 ומאבק בגרפיטי</p></div></a></li>
+      <li><a data-to="psa"><span class="n pn" data-to="psa"></span><div><h3>לפני שזה מסלים</h3><p>סימנים וקווי סיוע</p></div></a></li>
+      <li><a data-to="camp"><span class="n pn" data-to="camp"></span><div><h3>ממציאי העתיד</h3><p>מחנה חנוכה בשבי״ט</p></div></a></li>
+      <li><a data-to="giyus"><span class="n pn" data-to="giyus"></span><div><h3>כנס המתגייסים</h3><p>13.12 · אשכול פיס</p></div></a></li>
+      <li><a data-to="agenda"><span class="n pn" data-to="agenda"></span><div><h3>יומן אירועים</h3><p>השבועיים הקרובים</p></div></a></li>
     </ol>
   </div>
   <div class="nums">
@@ -354,11 +432,11 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
     <div><b>24/7</b><span>זמינות המוקד העירוני 106</span></div>
     <div><b>4</b><span>ימי יצירה במחנה ממציאי העתיד</span></div>
   </div>
-  <div class="foot"><span>השבוע בטירת כרמל · גיליון 1</span><b>2</b></div>
+  <div class="foot"><span>השבוע בטירת כרמל · גיליון 1</span><b class="pgn"></b></div>
 </section>
 
 <!-- 3 ENFORCEMENT -->
-<section class="pg enf" data-t="אכיפה גלויה וסמויה">
+<section class="pg enf" data-id="enf" data-t="אכיפה גלויה וסמויה">
   <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="hero"></div>
   <div class="strip"><i style="background-image:url(assets/enf-a.jpg)"></i><i style="background-image:url(assets/enf-b.jpg)"></i><i style="background-image:url(assets/enf-c.jpg)"></i></div>
@@ -372,11 +450,11 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
       <p class="tagline">נוכחים בשטח. מונעים סכנות. שומרים עליכם.</p>
     </div>
   </div>
-  <div class="foot"><span>אגף ביטחון וחירום</span><b>3</b></div>
+  <div class="foot"><span>אגף ביטחון וחירום</span><b class="pgn"></b></div>
 </section>
 
 <!-- 4 ZUZ A -->
-<section class="pg zuz1" data-t="כתבת השער: חניות האקספרס">
+<section class="pg zuz1" data-id="zuz" data-t="כתבת השער: חניות האקספרס">
   <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="ph"></div>
   <div class="body">
@@ -388,11 +466,11 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
       <p>עבור בעלי העסקים מדובר בבשורה של ממש: יותר רכבים מתחלפים פירושם יותר לקוחות לאורך היום, יותר צריכה מקומית ויותר הזדמנויות לצמיחה.</p>
     </div>
   </div>
-  <div class="foot"><span>כתבת השער</span><b>4</b></div>
+  <div class="foot"><span>כתבת השער</span><b class="pgn"></b></div>
 </section>
 
 <!-- 5 ZUZ B -->
-<section class="pg zuz2" data-t="חניות האקספרס – המשך">
+<section class="pg zuz2" data-id="zuz2" data-t="חניות האקספרס – המשך">
   <div class="pad">
     <div>
       <div class="vid"><video src="assets/vzuz.mp4" poster="assets/vzuz.jpg" controls playsinline preload="none"></video></div>
@@ -401,16 +479,136 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
     </div>
     <div>
       <div class="badge"><div>P<small>30 דק'</small></div><p>מסומנות בכתום, עד חצי שעה, ובקרוב גם באזורי מסחר נוספים</p></div>
-      <div class="q"><p>״העסקים המקומיים הם הלב הפועם של הכלכלה העירונית, והמחויבות שלנו היא להעניק להם את התנאים לצמוח ולהצליח. אנחנו רוצים לראות מרכז עיר שוקק חיים, מזמין ומלא בלקוחות״.</p><cite>ראש העיר, דודו כהן</cite></div>
       <div class="q" style="border-color:var(--cyan)"><p>״באמצעות הגדלת תחלופת כלי הרכב, אנו מאפשרים ליותר תושבים ליהנות מנגישות למרכז העיר ומסייעים לבעלי העסקים להגדיל את מעגל הלקוחות שלהם״.</p><cite>מנכ״לית העירייה, נוגה נחום-דהאן</cite></div>
       <p class="close">מערך המצלמות משמש גם לאכיפת עבירות חניה הפוגעות בבטיחות ובזרימת התנועה. בעירייה מזמינים את הציבור להגיע למרכז העיר, לקנות מקומי ולהקפיד על השילוט בשטח.</p>
     </div>
   </div>
-  <div class="foot"><span>השבוע בטירת כרמל · גיליון 1</span><b>5</b></div>
+  <div class="foot"><span>השבוע בטירת כרמל · גיליון 1</span><b class="pgn"></b></div>
+</section>
+
+<!-- HADAS A -->
+<section class="pg hadas1" data-id="hadas" data-t="מינוי: הדס אשטה">
+  <div class="lz"><img src="assets/logo.png" alt=""></div>
+  <div class="ph"></div>
+  <div class="panel">
+    <span class="kick">מינוי</span>
+    <h1>השירות מתחיל בהקשבה</h1>
+    <p class="dek">הדס אשטה, תושבת העיר, נבחרה לתפקיד מנהלת מרכז השירות והמוקד העירוני של טירת כרמל.</p>
+    <p>אשטה תוביל את מערך השירות לתושב, את פעילות המוקד העירוני ואת פיתוח המענים והשירותים העירוניים, במטרה לשפר את חוויית השירות ולחזק את הקשר בין העירייה לתושבות ולתושבים.</p>
+  </div>
+  <div class="foot"><span>מינויים</span><b class="pgn"></b></div>
+</section>
+
+<!-- HADAS B -->
+<section class="pg hadas2" data-t="הדס אשטה – המשך">
+  <div class="pad">
+    <p class="lead">לאשטה ניסיון מקצועי וניהולי של למעלה מעשור בתחומי השירות, ניהול מוקדים, הובלת צוותים, פיתוח תהליכים ארגוניים, משאבי אנוש, בקרה וניהול פרויקטים אסטרטגיים.</p>
+    <div class="tl">
+      <div><b>2019–2025</b>הקימה וניהלה מרכז בקרה ושליטה ארצי: ניהול מערכי שירות, בקרה על איכות המענה, ניתוח נתונים והטמעת מערכות מידע ובקרה.</div>
+      <div><b>2015–2019</b>ניהלה את מוקד הגיוס ושירות הלקוחות בקבוצת מעוף בטירת כרמל, והובילה צוותים של עשרות עובדים.</div>
+      <div><b>השכלה</b>תואר ראשון (B.A) במשאבי אנוש וקרימינולוגיה מאוניברסיטת בר אילן, ובוגרת לימודי מנהיגות ארגונית באוניברסיטת חיפה.</div>
+    </div>
+    <p>בתפקידה החדש תשים דגש על קיצור זמני המענה והטיפול בפניות, חיזוק התיאום בין אגפי העירייה והרחבת השימוש בכלים דיגיטליים ובמערכות בקרה.</p>
+    <div class="q"><p>״שירות ציבורי איכותי מתחיל בהקשבה אמיתית לתושב. מוקד עירוני הוא הרבה מעבר למקום שאליו פונים לדיווח על מפגע, הוא אחד ממוקדי הקשר המרכזיים בין העירייה לתושבים. יחד עם עובדות ועובדי העירייה נפעל לקצר זמני טיפול ולהעניק לכל תושבת ותושב תחושה שיש מי שמקשיב, מטפל ונותן מענה״.</p><cite>מנהלת מרכז השירות והמוקד העירוני, הדס אשטה</cite></div>
+  </div>
+  <div class="foot"><span>השבוע בטירת כרמל · גיליון 1</span><b class="pgn"></b></div>
+</section>
+
+<!-- BIZ A -->
+<section class="pg biz1" data-id="biz" data-t="BIZבעיר: מועדון העסקים הושק">
+  <div class="lz"><img src="assets/logo.png" alt=""></div>
+  <div class="ph"></div>
+  <div class="body">
+    <span class="kick">עסקים וצמיחה</span>
+    <h1>מחברים עסקים, יוצרים הזדמנויות</h1>
+    <p class="dek">מועדון העסקים והנטוורקינג BIZבעיר הושק בכנס חגיגי של מינהלת העסקים והצמיחה בעירייה.</p>
+    <div class="cols">
+      <p>הכנס נערך במעמד מנכ״לית העירייה נוגה נחום-דהאן ומנהלת המינהלת נעמי אלדס, ובהשתתפות בעלי ובעלות עסקים מהקהילה העסקית המקומית, שנחשפו לחזון המועדון ויצרו קשרים מקצועיים חדשים.</p>
+      <p>המועדון נועד ליצור קהילה עסקית פעילה ותומכת: מפגשי נטוורקינג, הרצאות, סדנאות מקצועיות ופעילויות העשרה, לצד חיבורים ושיתופי פעולה בין עסקים מתחומים שונים.</p>
+    </div>
+  </div>
+  <div class="foot"><span>עסקים וצמיחה</span><b class="pgn"></b></div>
+</section>
+
+<!-- BIZ B -->
+<section class="pg biz2" data-t="BIZבעיר – המשך">
+  <div class="pad">
+    <div class="top">
+      <figure><img src="assets/biz-noga.jpg" alt="נוגה נחום-דהאן ונעמי אלדס בכנס ההשקה"><figcaption>מימין: נוגה נחום-דהאן ונעמי אלדס בכנס ההשקה</figcaption></figure>
+      <div>
+        <div class="q"><p>״העסקים המקומיים הם חלק בלתי נפרד מהחוסן הכלכלי והקהילתי שלנו, וכשהם מצליחים, העיר כולה מרוויחה. השקת BIZבעיר היא נדבך חשוב נוסף במהלך שמטרתו לאפשר לעסקים לצמוח ולהיות שותפים לעתידה הכלכלי של טירת כרמל״.</p><cite>מנכ״לית העירייה, נוגה נחום-דהאן</cite></div>
+        <div class="q" style="border-color:var(--lime)"><p>״BIZבעיר הוא הרבה יותר ממועדון נטוורקינג, הוא בית מקצועי לעסקים המקומיים. המטרה שלנו היא להפוך כל מפגש להזדמנות וכל חיבור לשיתוף פעולה״.</p><cite>מנהלת מינהלת העסקים והצמיחה, נעמי אלדס</cite></div>
+      </div>
+    </div>
+    <h3>המעטפת העירונית לעסקים</h3>
+    <div class="init">
+      <div><b>Shops בעיר</b>מועדון ההטבות העירוני לעידוד קנייה מקומית</div>
+      <div><b>Space בעיר</b>מרחב עבודה משותף, חדרי ישיבות ומפגשים</div>
+      <div><b>BIZבעיר</b>מועדון העסקים והנטוורקינג</div>
+      <div><b>חמישי מקומי</b>מפגשים בעסקים ברחבי העיר</div>
+    </div>
+    <div class="join"><p><b>בעלי ובעלות עסקים בעיר?</b>מתחברים. מתפתחים. צומחים יחד!</p><a class="cta" href="https://www.paykal.co.il/tiratcarmel/product/biz-%d7%91%d7%a2%d7%99%d7%a8/" target="_blank" rel="noopener">להצטרפות למועדון</a></div>
+  </div>
+  <div class="foot"><span>השבוע בטירת כרמל · גיליון 1</span><b class="pgn"></b></div>
+</section>
+
+<!-- DARCA -->
+<section class="pg darca" data-id="darca" data-t="דרכא שיפמן זכה בפרס החינוך המחוזי">
+  <div class="img"></div>
+  <div class="body">
+    <span class="kick" style="background:var(--yellow)">גאווה עירונית</span>
+    <h2>דרכא שיפמן זכה בפרס החינוך המחוזי</h2>
+    <p>מחוז חיפה במשרד החינוך העניק לבית הספר את פרס המוסד החינוכי המצטיין לשנת תשפ״ו, כהוקרה על מצוינות והישגים לימודיים, טיפוח ערכים חברתיים, יזמות וחדשנות פדגוגית. תודה לרשת דרכא ולהורים על השותפות לאורך הדרך.</p>
+  </div>
+  <div class="foot"><span>חינוך</span><b class="pgn"></b></div>
+</section>
+
+<!-- MAPO -->
+<section class="pg mapo" data-id="mapo" data-t="מה פה? כל הפנאי לילדים ולנוער">
+  <div class="lz"><img src="assets/logo.png" alt=""></div>
+  <div class="pad">
+    <div class="hd"><span class="kick" style="background:var(--lime)">חינוך ונוער</span><h2>מה עושים אחר הצהריים? מה פה!</h2></div>
+    <div class="shot"><i></i><i></i><i></i><div></div></div>
+    <p class="dek">אתר חדש שמרכז במקום אחד את כל החוגים, תוכניות ההעשרה, תנועות הנוער והפעילות הקהילתית בעיר, מלידה ועד גיל 18. אפשר לחפש לפי תחומי עניין, וגם לפי ערכים ומיומנויות: ביטחון עצמי, מנהיגות, יצירתיות וכישורי חיים.</p>
+    <div class="q" style="border-color:var(--lime)"><p>״המטרה שלנו היא שכל ילד, ילדה, נער ונערה בעיר יוכלו למצוא את המסגרת שמתאימה להם״.</p><cite>מנהל מחלקת הנוער, טל ששון</cite></div>
+    <a class="cta" href="https://mapo-tc.com/" target="_blank" rel="noopener">לאתר ולהרשמה: mapo-tc.com</a>
+  </div>
+  <div class="foot"><span>אגף החינוך · מחלקת הנוער</span><b class="pgn"></b></div>
+</section>
+
+<!-- HANUKKAH A -->
+<section class="pg han1" data-id="hanukkah" data-t="אורות חנוכה 2026">
+  <div class="lz"><img src="assets/logo.png" alt=""></div>
+  <div class="ph"></div>
+  <div class="body">
+    <span class="kick">תרבות ופנאי</span>
+    <h1>מאירים את החג, חוגגים יחד</h1>
+    <p class="dek">אדיר מילר, הפרויקט של רביבו והצגות לכל המשפחה: "אורות חנוכה – טירת כרמל 2026" יוצא לדרך, במחירים מסובסדים החל מ־10 ש״ח לכרטיס.</p>
+    <p>חמישה ערבים ובקרים של מוזיקה, סטנדאפ והצגות לילדים, קרוב לבית. כל האירועים באולם פיס קהילתי, רחוב ויצמן 21, ומכירת הכרטיסים כבר בעיצומה.</p>
+    <div class="q"><p>״יצרנו תוכנית מגוונת שמחברת בין מוזיקה, הומור, תיאטרון וחוויות משפחתיות, לצד מחירים מסובסדים שיאפשרו למשפחות רבות ליהנות. אני מזמין את כולם להגיע וליהנות מחג מלא באור ובשמחה״.</p><cite>מנהל מחלקת תרבות ופנאי, דור אלקלעי</cite></div>
+  </div>
+  <div class="foot"><span>תרבות ופנאי</span><b class="pgn"></b></div>
+</section>
+
+<!-- HANUKKAH B -->
+<section class="pg han2" data-t="אורות חנוכה – התוכנית">
+  <div class="ph"></div>
+  <div class="pad">
+    <h2>התוכנית</h2>
+    <p class="where">אולם פיס קהילתי, רח׳ ויצמן 21 · פתיחת דלתות חצי שעה עד שעה לפני</p>
+    <div class="hev"><div class="d">6.12<small>ראשון</small></div><div><h3>"ענן על מקל"</h3><p>17:00 | מופע מוזיקלי לילדים ולכל המשפחה · גילאי 4–9</p></div><b>10 ש״ח</b></div>
+<div class="hev"><div class="d">8.12<small>שלישי</small></div><div><h3>הפרויקט של רביבו</h3><p>20:45 | ערב מוזיקלי חגיגי עם הלהיטים האהובים</p></div><b>50 ש״ח</b></div>
+<div class="hev"><div class="d">9.12<small>רביעי</small></div><div><h3>"דירה להשכיר"</h3><p>17:00 | תיאטרון שלנו, על פי לאה גולדברג</p></div><b>10 ש״ח</b></div>
+<div class="hev"><div class="d">10.12<small>חמישי</small></div><div><h3>אדיר מילר</h3><p>20:45 | מופע סטנדאפ</p></div><b>50 ש״ח</b></div>
+<div class="hev"><div class="d">11.12<small>שישי</small></div><div><h3>אבישי שטרית: "המחנה שלנו"</h3><p>10:00 | הצגה חדשה לחנוכה</p></div><b>10 ש״ח</b></div>
+
+    <div class="buy"><p><b>מספר המקומות מוגבל</b>אפשר לרכוש גם במקום, בכפוף לזמינות</p><a class="cta" href="https://matnastc.co.il/events/" target="_blank" rel="noopener">לרכישת כרטיסים</a></div>
+  </div>
+  <div class="foot"><span>אורות חנוכה – טירת כרמל 2026</span><b class="pgn"></b></div>
 </section>
 
 <!-- 6 AD -->
-<section class="pg ad ad1" data-t="מודעה: הסופגנייה של סבא">
+<section class="pg ad ad1" data-id="sufganiya" data-t="מודעה: הסופגנייה של סבא">
   <span class="ad-tag">מודעה</span>
   <div class="img"></div>
   <div class="bar" style="bottom:0">
@@ -420,7 +618,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 </section>
 
 <!-- 7 BRIEFS -->
-<section class="pg brief" data-t="בקצרה: שירות ואכיפה">
+<section class="pg brief" data-id="brief" data-t="בקצרה: שירות ואכיפה">
   <div class="pad">
     <span class="kick">בקצרה</span>
     <h1>העיר שלנו, העיניים שלכם</h1>
@@ -428,7 +626,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
       <div>
         <div class="vid"><video src="assets/v106.mp4" poster="assets/v106.jpg" controls playsinline preload="none"></video></div>
         <h3>נתקלתם במפגע? חייגו 106</h3>
-        <p>פנס שבור, מכסה ביוב פגוע, פח מלא או גזם ברחוב: כל דיווח מגיע לגורם המתאים ומוביל לטיפול מהיר. ״התושבות והתושבים הם העיניים שלנו בשטח״, אומרת הדס אשטה, מנהלת מחלקת שירות לתושב והמוקד העירוני.</p>
+        <p>פנס שבור, מכסה ביוב פגוע, פח מלא או גזם ברחוב: כל דיווח מגיע לגורם המתאים ומוביל לטיפול מהיר. ״התושבות והתושבים הם העיניים שלנו בשטח״, אומרת הדס אשטה, מנהלת מרכז השירות והמוקד העירוני.</p>
         <span class="phone">106 · זמינים 24/7</span>
       </div>
       <div>
@@ -439,11 +637,11 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
       </div>
     </div>
   </div>
-  <div class="foot"><span>שירות לתושב · ביטחון וחירום</span><b>7</b></div>
+  <div class="foot"><span>שירות לתושב · ביטחון וחירום</span><b class="pgn"></b></div>
 </section>
 
 <!-- 8 PSA -->
-<section class="pg psa2" data-t="לפני שזה מסלים">
+<section class="pg psa2" data-id="psa" data-t="לפני שזה מסלים">
   <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="pad">
     <div class="txt">
@@ -460,11 +658,11 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
     </div>
     <div class="vid"><video src="assets/vpsa.mp4" poster="assets/vpsa.jpg" controls playsinline preload="none"></video></div>
   </div>
-  <div class="foot"><span>מרכז תפנית · אגף הרווחה והשירותים החברתיים</span><b>8</b></div>
+  <div class="foot"><span>מרכז תפנית · אגף הרווחה והשירותים החברתיים</span><b class="pgn"></b></div>
 </section>
 
 <!-- 9 AD -->
-<section class="pg ad ad2" data-t="מודעה: ממציאי העתיד">
+<section class="pg ad ad2" data-id="camp" data-t="מודעה: ממציאי העתיד">
   <span class="ad-tag">מודעה</span>
   <div class="img"></div>
   <div class="bar" style="bottom:0">
@@ -474,7 +672,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 </section>
 
 <!-- 10 AD GIYUS -->
-<section class="pg ad ad3" data-t="מודעה: כנס המתגייסים">
+<section class="pg ad ad3" data-id="giyus" data-t="מודעה: כנס המתגייסים">
   <span class="ad-tag">מודעה</span>
   <div class="img"></div>
   <div class="bar">
@@ -484,21 +682,22 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 </section>
 
 <!-- 11 AGENDA -->
-<section class="pg agenda2" data-t="יומן אירועים">
+<section class="pg agenda2" data-id="agenda" data-t="יומן אירועים">
   <div class="lz"><img src="assets/logo.png" alt=""></div>
   <div class="pad">
     <h1>יומן אירועים</h1>
     <p class="sub">מה קורה בעיר בשבועיים הקרובים</p>
-    <div class="ev2" style="--c:var(--yellow)"><div class="d">1.12<small>שלישי</small></div><div><h3>הסופגנייה של סבא</h3><p>16:30 | 20 ש״ח להורה + ילד<br>הספרייה העירונית, רח׳ הפלמ״ח 6</p><a data-go="6">לפרטים בעמ' 6 ←</a></div></div>
-    <div class="ev2" style="--c:var(--cyan)"><div class="d">7–10<small>בדצמבר</small></div><div><h3>ממציאי העתיד: מחנה חנוכה</h3><p>09:00–12:00 | 650 ש״ח לכל ימי המחנה<br>מרכז שבי״ט, רח׳ אלמוג 14</p><a data-go="9">לפרטים בעמ' 9 ←</a></div></div>
-    <div class="ev2" style="--c:var(--lime)"><div class="d">13.12<small>ראשון</small></div><div><h3>כנס המתגייסים תשפ״ז</h3><p>11:00 | הכניסה חופשית<br>אשכול פיס, בי״ס דרכא שיפמן, רח׳ עזרא לניאדו 16</p><a data-go="10">לפרטים בעמ' 10 ←</a></div></div>
+    <div class="ev2" style="--c:var(--yellow)"><div class="d">1.12<small>שלישי</small></div><div><h3>הסופגנייה של סבא</h3><p>16:30 | 20 ש״ח להורה + ילד<br>הספרייה העירונית, רח׳ הפלמ״ח 6</p><a data-to="sufganiya">לפרטים בעמ' <span class="pn" data-to="sufganiya"></span> ←</a></div></div>
+    <div class="ev2" style="--c:#C9A227"><div class="d">6–11<small>בדצמבר</small></div><div><h3>אורות חנוכה 2026</h3><p>אדיר מילר, הפרויקט של רביבו והצגות לילדים | החל מ־10 ש״ח<br>אולם פיס קהילתי, רח׳ ויצמן 21</p><a data-to="hanukkah">לתוכנית המלאה בעמ' <span class="pn" data-to="hanukkah"></span> ←</a></div></div>
+    <div class="ev2" style="--c:var(--cyan)"><div class="d">7–10<small>בדצמבר</small></div><div><h3>ממציאי העתיד: מחנה חנוכה</h3><p>09:00–12:00 | 650 ש״ח לכל ימי המחנה<br>מרכז שבי״ט, רח׳ אלמוג 14</p><a data-to="camp">לפרטים בעמ' <span class="pn" data-to="camp"></span> ←</a></div></div>
+    <div class="ev2" style="--c:var(--lime)"><div class="d">13.12<small>ראשון</small></div><div><h3>כנס המתגייסים תשפ״ז</h3><p>11:00 | הכניסה חופשית<br>אשכול פיס, בי״ס דרכא שיפמן, רח׳ עזרא לניאדו 16</p><a data-to="giyus">לפרטים בעמ' <span class="pn" data-to="giyus"></span> ←</a></div></div>
     <div class="send"><b>יש לכם אירוע לגיליון הבא?</b>שלחו למחלקת הדוברות עד יום שלישי, והוא ייכנס ליומן.</div>
   </div>
-  <div class="foot"><span>השבוע בטירת כרמל · גיליון 1</span><b>11</b></div>
+  <div class="foot"><span>השבוע בטירת כרמל · גיליון 1</span><b class="pgn"></b></div>
 </section>
 
 <!-- 10 BACK -->
-<section class="pg back" data-t="שער אחורי">
+<section class="pg back" data-id="back" data-t="שער אחורי">
   <div class="card"><img src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
   <div class="info">
     <h2>סביבה טובה בין כרמל לים</h2>
@@ -520,6 +719,8 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 const W=600,H=820;
 const src=[...document.querySelectorAll('#src > .pg')];
 const N=src.length;
+const IDX={};src.forEach((p,i)=>{if(p.dataset.id)IDX[p.dataset.id]=i;p.querySelectorAll('.pgn').forEach(b=>b.textContent=i+1)});
+src.forEach(p=>p.querySelectorAll('.pn').forEach(e=>{const k=IDX[e.dataset.to];if(k!=null)e.textContent=k+1}));
 const book=document.getElementById('book'),stage=document.getElementById('stage'),reader=document.getElementById('reader');
 const prevB=document.getElementById('prev'),nextB=document.getElementById('next'),cnt=document.getElementById('cnt'),bar=document.getElementById('bar'),thumbs=document.getElementById('thumbs');
 let mode='',pos=0,leaves=[];
@@ -536,7 +737,7 @@ function build(){
     for(let i=0;i<L;i++){const l=document.createElement('div');l.className='leaf';const a=i*per;l.appendChild(wrap(a,'fr'));
       if(two&&a+1<N)l.appendChild(wrap(a+1,'b'));else{const e=document.createElement('div');e.className='face b e';e.style.background='transparent';e.style.cursor='default';l.appendChild(e)}
       book.appendChild(l);leaves.push(l)}
-    book.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.stopPropagation();go(+a.dataset.go-1)}));
+    book.querySelectorAll('[data-to]').forEach(a=>{if(a.classList.contains('pn'))return;a.addEventListener('click',e=>{e.stopPropagation();const k=IDX[a.dataset.to];if(k!=null)go(k)})});
     book.querySelectorAll('.face').forEach(f=>f.addEventListener('click',e=>{if(e.target.closest('video,a,button'))return;if(f.classList.contains('e'))return;step(f.classList.contains('fr')?1:-1)}));
   }
   const maxH=Math.max(340,innerHeight-(reader.matches(':fullscreen')?190:(two?300:250)));
@@ -566,7 +767,7 @@ function step(d){let mv;
   render(false,mv)}
 function go(p){const k0=flips();if(mode==='two'){const k=p===0?0:Math.floor((p+1)/2);pos=k===0?0:Math.min(2*k-1,N-1)}else pos=p;const k1=flips();render(false,k1!==k0?(k1>k0?k1-1:k1):null)}
 prevB.onclick=()=>step(-1);nextB.onclick=()=>step(1);
-document.querySelectorAll('[data-go]').forEach(b=>{if(b.closest('#book'))return;b.addEventListener('click',()=>go(+b.dataset.go-1))});
+document.querySelectorAll('.meta [data-to]').forEach(b=>b.addEventListener('click',()=>{const k=IDX[b.dataset.to];if(k!=null)go(k)}));
 document.getElementById('fs').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await reader.requestFullscreen()}catch(e){}};
 document.addEventListener('fullscreenchange',()=>setTimeout(build,120));
 document.addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea,video'))return;if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1)});
