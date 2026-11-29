@@ -406,6 +406,40 @@ video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 video{object-fit:contain!important}
 .comm .v2{height:270px}
 .biz2 figure img{object-fit:contain;background:#eef1f3}
+
+/* newspaper front page */
+.np{background:#fff;padding:16px 24px 0;color:var(--ink)}
+.np-top{display:flex;justify-content:space-between;font-size:11.5px;font-weight:700;color:var(--muted);border-bottom:1px solid var(--ink);padding-bottom:4px}
+.np-mast{display:flex;align-items:center;justify-content:space-between;padding:6px 0 2px}
+.np-name{display:flex;align-items:baseline;gap:12px}
+.np-name h1{font-size:76px;line-height:.95;color:var(--navy);letter-spacing:-2px;margin:0}
+.np-name div{font-weight:800;font-size:30px;color:var(--blue)}
+.np-logo{width:136px;display:block}
+.np-rule{height:6px;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:4px}
+.np-tag{display:flex;justify-content:center;font-size:12px;font-weight:700;letter-spacing:.2px;padding:4px 0;border-bottom:1px solid var(--ink);color:var(--navy)}
+.np-k{display:inline-block;font-size:11px;font-weight:800;background:var(--cyan);color:var(--ink);padding:1px 8px;border-radius:3px;margin-bottom:4px}
+.np-lead{padding:8px 0 8px;border-bottom:2px solid var(--ink);cursor:pointer}
+.np-lead .np-k{background:var(--orange);color:#fff}
+.np-lead h2{font-size:40px;line-height:1;color:var(--ink);margin:0 0 8px}
+.np-lg{display:grid;grid-template-columns:1fr 270px;gap:16px}
+.np-lg figure{margin:0}
+.np-lg img{width:100%;aspect-ratio:1448/1086;display:block;object-fit:cover}
+.np-lg figcaption{font-size:10.5px;color:var(--muted);margin-top:3px}
+.np-dek{font-weight:700;font-size:15px;line-height:1.35;margin:0 0 6px}
+.np-lg p{font-size:12.8px;line-height:1.42;margin:0 0 6px}
+.np-more{font-size:12px;font-weight:800;color:var(--navy)}
+.np-cols{display:grid;grid-template-columns:repeat(3,1fr);padding:8px 0;border-bottom:2px solid var(--ink)}
+.np-cols article{padding:0 10px;border-left:1px solid #bbb;cursor:pointer}
+.np-cols article:first-child{padding-right:0}.np-cols article:last-child{border-left:0;padding-left:0}
+.np-cols img{width:100%;display:block;object-fit:cover;margin-bottom:5px;max-height:118px;object-fit:contain;background:#f1f3f5}
+.np-duo{display:flex;gap:4px;margin-bottom:5px;justify-content:center}
+.np-duo img{width:auto;height:118px;margin:0;max-height:none}
+.np-cols h3{font-size:16px;line-height:1.1;margin:0 0 3px}
+.np-cols p{font-size:11.5px;line-height:1.35;margin:0 0 3px;color:#333}
+.np-also{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 0;font-size:11.8px}
+.np-also b{font-weight:800;color:var(--navy);font-size:12.5px}
+.np-also a{cursor:pointer;text-decoration:none;padding:1px 8px;border-right:2px solid var(--yellow);color:var(--ink);font-weight:700}
+.np-106{margin-inline-start:auto;background:var(--navy);color:#fff;font-weight:800;padding:2px 10px;border-radius:4px}
 /* back */
 .back{background:var(--navy);color:#fff;text-align:center}
 .back .card{position:absolute;top:150px;left:90px;right:90px;background:#fff;border-radius:26px;padding:34px 36px}
@@ -440,20 +474,32 @@ video{object-fit:contain!important}
 
 
 <div id="src" hidden>
-<section class="pg cover" data-id="cover" data-t="שער">
-  <div class="ph"></div>
-  <div class="lz"><img src="assets/logo.png" alt="עיריית טירת כרמל"></div>
-  <div class="mast"><h1>השבוע</h1><div class="m2">בטירת כרמל</div><div>מגזין החדשות השבועי של העירייה</div></div>
-  <div class="issue">גיליון 1 · 3.12.2026</div>
-  <div class="panel">
+<section class="pg np" data-id="cover" data-t="שער">
+  <div class="np-top"><span>גיליון 1</span><span>יום חמישי, 3 בדצמבר 2026</span><span>מחלקת דוברות והסברה</span></div>
+  <header class="np-mast">
+    <div class="np-name"><h1>השבוע</h1><div>בטירת כרמל</div></div>
+    <img class="np-logo" src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים">
+  </header>
+  <div class="np-rule"></div>
+  <div class="np-tag">מגזין החדשות השבועי של עיריית טירת כרמל</div>
+  <article class="np-lead" data-to="zuz">
+    <span class="np-k">כתבת השער</span>
     <h2>חונים, קונים, ממשיכים</h2>
-    <div class="sub">חניות האקספרס הכתומות יצאו לדרך ברחוב הרצל: עד 30 דקות, יותר מקומות פנויים ויותר לקוחות לעסקים</div>
-    <div class="teas">
-      <div><b>עמ' <span class="pn" data-to="stadium"></span></b>חוזרים למגרש הביתי: האצטדיון העירוני נחנך</div>
-      <div><b>עמ' <span class="pn" data-to="hadas"></span></b>שני מינויים חדשים: המוקד ויחידת הצעירים</div>
-      <div><b>עמ' <span class="pn" data-to="hanukkah"></span></b>אורות חנוכה: חמישה מופעים מ־10 ש״ח</div>
+    <div class="np-lg">
+      <div>
+        <p class="np-dek">חניות האקספרס הכתומות יצאו לדרך ברחוב הרצל: עד 30 דקות, יותר מקומות פנויים ויותר לקוחות לעסקים המקומיים.</p>
+        <p>הפיילוט העירוני נועד לייצר תחלופה גבוהה של כלי רכב באזורי המסחר, כדי שתושבות ותושבי העיר יוכלו לעצור, לקנות ולהמשיך בלי לחפש חניה. האכיפה נעשית במצלמות לאורך הרצל 1–10.</p>
+        <span class="np-more">המשך בעמ' <b class="pn" data-to="zuz"></b> ←</span>
+      </div>
+      <figure><img src="assets/parking.jpg" alt=""><figcaption>חניית אקספרס ברחוב הרצל</figcaption></figure>
     </div>
+  </article>
+  <div class="np-cols">
+    <article data-to="stadium"><img src="assets/st-crowd.jpg" alt="" style="aspect-ratio:4/3"><span class="np-k" style="background:var(--lime)">ספורט</span><h3>חוזרים למגרש הביתי</h3><p>האצטדיון העירוני המשודרג נחנך במעמד יו״ר הכנסת, עם ותיקי מכבי חיפה על הדשא.</p><span class="np-more">עמ' <b class="pn" data-to="stadium"></b></span></article>
+    <article data-to="hadas"><div class="np-duo"><img src="assets/hadas.jpg" alt="" style="aspect-ratio:760/1148"><img src="assets/batchen.jpg" alt="" style="aspect-ratio:760/1013"></div><span class="np-k">מינויים</span><h3>שתי מנהלות חדשות</h3><p>הדס אשטה למרכז השירות והמוקד העירוני, ובת חן טויטו ליחידת הצעירים.</p><span class="np-more">עמ' <b class="pn" data-to="hadas"></b>, <b class="pn" data-to="batchen"></b></span></article>
+    <article data-to="hanukkah"><img src="assets/adir.jpg" alt="" style="aspect-ratio:3/2"><span class="np-k" style="background:#2A1660;color:#FFD66B">חנוכה</span><h3>אורות חנוכה 2026</h3><p>אדיר מילר, הפרויקט של רביבו והצגות לכל המשפחה, החל מ־10 ש״ח.</p><span class="np-more">עמ' <b class="pn" data-to="hanukkah"></b></span></article>
   </div>
+  <div class="np-also"><b>גם בגיליון</b><a data-to="darca">דרכא שיפמן זוכה בפרס</a><a data-to="biz">BIZבעיר הושק</a><a data-to="mapo">מה פה?</a><a data-to="giyus">כנס המתגייסים</a><span class="np-106">106 · 24/7</span></div>
 </section>
 
 <section class="pg toc" data-id="toc" data-t="תוכן עניינים">
