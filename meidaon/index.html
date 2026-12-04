@@ -127,171 +127,145 @@ a{color:inherit}
 .reader:fullscreen{background:var(--stage);padding:20px;overflow:auto}
 </style>
 <style>
-/* ---------- page design (600×820) ---------- */
-.pg{position:relative;width:600px;height:820px;overflow:hidden;background:#fff;color:var(--ink);font:300 14px/1.45 A,sans-serif;direction:rtl}
-.pg h1,.pg h2,.pg h3{font-weight:800;margin:0;line-height:1.05;text-wrap:balance}
-.pg p{margin:0 0 8px}
+/* ---------- page design (600×820) — text scales with --fs so every page is filled ---------- */
+.pg{--fs:15px;position:relative;width:600px;height:820px;overflow:hidden;background:#fff;color:var(--ink);font:300 var(--fs)/1.46 A,sans-serif;direction:rtl}
+.pg h1,.pg h2,.pg h3{font-weight:800;margin:0;line-height:1.04;text-wrap:balance}
+.pg p{margin:0 0 .55em}
 .pg strong,.pg b{font-weight:700}
-.foot{position:absolute;bottom:0;left:0;right:0;height:34px;display:flex;align-items:center;justify-content:space-between;padding:0 34px;font-size:11px;color:var(--muted);border-top:1px solid #e6e6e6;background:#fff;z-index:2}
+.foot{position:absolute;bottom:0;left:0;right:0;height:34px;display:flex;align-items:center;justify-content:space-between;padding:0 30px;font-size:11px;color:var(--muted);border-top:1px solid #e6e6e6;background:#fff;z-index:4}
 .foot b{color:var(--navy);font-weight:800;font-size:13px}
-.pad{position:absolute;inset:0 0 34px;padding:30px 36px 16px}
-.kick{display:inline-block;font-weight:700;font-size:12.5px;padding:3px 12px;border-radius:14px;background:var(--cyan);color:var(--ink);margin-bottom:8px}
-.h{font-size:38px;color:var(--navy)}
-.dek{font-weight:400;font-size:17px;line-height:1.32;margin:8px 0 12px;color:var(--ink)}
-.cols{columns:2;column-gap:22px}
-.cols p{break-inside:auto}
-.q{border-right:5px solid var(--yellow);padding:2px 12px 2px 0;margin:10px 0;break-inside:avoid}
-.q p{font-weight:400;font-size:14px;margin:0 0 3px;line-height:1.42}
-.q cite{font-style:normal;font-weight:700;font-size:12.5px;color:var(--navy)}
-.cap{font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.3}
+.pad{position:absolute;inset:0 0 34px;padding:26px 30px 12px}
+.rh{display:flex;align-items:center;gap:10px;margin-bottom:.5em;font-size:12px;font-weight:800;color:var(--navy);letter-spacing:.3px}
+.rh:after{content:"";flex:1;height:3px;background:var(--c,var(--cyan));border-radius:2px}
+.rh i{font-style:normal;background:var(--c,var(--cyan));color:var(--kc,var(--ink));padding:3px 11px;border-radius:12px}
+.h{font-size:2.6em;color:var(--navy);letter-spacing:-.3px}
+.dek{font-weight:400;font-size:1.2em;line-height:1.3;margin:.45em 0 .65em;color:var(--ink)}
+.cols{columns:2;column-gap:20px;column-rule:1px solid #e3e9ed}
+.dc:first-letter{float:right;font-size:3.3em;line-height:.82;font-weight:800;color:var(--c,var(--cyan));margin:.06em 0 0 .12em}
+.q{border-right:5px solid var(--yellow);padding:.1em .75em .1em 0;margin:.6em 0;break-inside:avoid}
+.q p{font-weight:400;font-size:1em;margin:0 0 .2em;line-height:1.42}
+.q cite{font-style:normal;font-weight:700;font-size:.86em;color:var(--navy)}
+.pull{font-weight:800;font-size:1.55em;line-height:1.18;color:var(--navy);border-top:4px solid var(--c,var(--cyan));border-bottom:1px solid #d9e3ea;padding:.4em 0 .45em;margin:.5em 0 .7em;break-inside:avoid}
+.pull small{display:block;font-size:.5em;font-weight:700;color:var(--muted);margin-top:.35em}
+.cap{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.3}
 .fig img{display:block;width:100%;height:auto}
-.close{font-weight:400}
-.info{background:var(--soft);border-radius:12px;padding:10px 14px;font-size:13px;line-height:1.4;break-inside:avoid;margin:8px 0}
-.info b{display:block;color:var(--navy);font-weight:800;font-size:14.5px}
-/* cover */
-.bk{background:#fff}
-.bk-city{position:absolute;top:0;left:0;width:200px;height:132px;background:#fff;border-bottom-right-radius:100% 100%;box-shadow:9px 9px 0 0 var(--cyan);padding:14px 50px 38px 16px;z-index:3}
-.bk-city img{width:100%;display:block}
-.mast{position:absolute;top:20px;right:26px;left:236px;color:var(--navy);text-align:right}
-.mast .t{font-size:66px;font-weight:800;line-height:.95;letter-spacing:-1px}
-.mast .s{font-size:14px;font-weight:700;color:var(--blue);margin-top:6px}
-.mast .d{font-size:12.5px;font-weight:700;color:var(--muted);margin-top:3px}
-.stamp{position:absolute;top:138px;right:26px;font-size:11.5px;font-weight:700;background:var(--yellow);color:var(--ink);padding:3px 12px;border-radius:12px}
-.bk-stripe{position:absolute;top:172px;right:24px;left:24px;height:7px;display:grid;grid-template-columns:3fr 1fr 1fr;gap:4px}
-.bk-stripe i{border-radius:4px;background:var(--cyan)}.bk-stripe i:nth-child(2){background:var(--lime)}.bk-stripe i:nth-child(3){background:var(--yellow)}
-.bk-photo{position:absolute;top:190px;right:24px;left:24px;height:311px;overflow:hidden;border-radius:0 0 0 90px}
-.bk-photo img{width:100%;height:100%;display:block}
-.score{position:absolute;top:430px;right:44px;width:128px;height:128px;border-radius:50%;background:var(--yellow);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,40,70,.3);z-index:2;cursor:pointer}
-.score b{font-size:58px;font-weight:800;line-height:.9}
-.score span{font-size:12px;font-weight:700}
-.lead{position:absolute;top:516px;right:24px;left:24px;padding-right:160px;cursor:pointer}
-.lead small{font-size:12.5px;font-weight:700;color:var(--blue)}
-.lead h2{font-size:40px;color:var(--navy);margin:2px 0 4px}
-.lead p{font-size:15px;font-weight:400;margin:0;line-height:1.3}
-.bk-lines{position:absolute;right:24px;left:24px;bottom:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px 12px}
-.bk-lines a{display:flex;align-items:flex-start;gap:8px;cursor:pointer;text-decoration:none;color:var(--ink);border-top:4px solid var(--c);padding-top:6px}
-.bk-lines b{font-size:22px;font-weight:800;color:var(--navy);line-height:1}
-.bk-lines span{font-size:13px;font-weight:800;line-height:1.15}
-/* toc */
-.toc h1{font-size:46px;color:var(--navy);margin:4px 0 8px}
-.toc .intro{font-size:14px;font-weight:400;color:var(--muted);margin-bottom:6px}
-.toc ol{list-style:none;padding:0;margin:0}
-.toc li a{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid #e8e8e8;color:inherit;text-decoration:none;cursor:pointer}
-.toc li a:hover h3{color:var(--blue)}
-.toc .n{font-weight:800;font-size:26px;line-height:1;color:var(--cyan)}
-.toc li:nth-child(3n+2) .n{color:var(--yellow)}.toc li:nth-child(3n) .n{color:var(--lime)}
-.toc h3{font-size:16px;line-height:1.2}
-.toc li p{margin:1px 0 0;font-size:12.5px;color:var(--muted)}
-.nums{position:absolute;left:0;right:0;bottom:34px;background:var(--navy);color:#fff;padding:14px 36px 16px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.nums b{display:block;font-size:30px;font-weight:800;line-height:1;color:var(--yellow)}
-.nums div:nth-child(3) b{color:var(--cyan)}.nums div:nth-child(4) b{color:var(--lime)}
-.nums span{font-size:12px;line-height:1.25;display:block;margin-top:4px}
-.nums .t{grid-column:1/-1;font-weight:700;font-size:13px;opacity:.85}
-/* licensing */
-.lic1 .grid{display:grid;grid-template-columns:1fr 196px;gap:20px}
-.lic2 .row{display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid #e6e6e6}
-.lic2 .row b{font-size:44px;font-weight:800;line-height:1;color:var(--navy);text-align:center}
-.lic2 .row:nth-child(2) b{color:var(--blue)}.lic2 .row:nth-child(3) b{color:#7d8d10}
-.lic2 .row h3{font-size:16px;color:var(--ink)}
-.lic2 .row p{margin:2px 0 0;font-size:13px}
-.lic2 .tot{display:flex;align-items:center;gap:14px;background:var(--navy);color:#fff;border-radius:14px;padding:10px 16px;margin:10px 0 8px}
-.lic2 .tot b{font-size:46px;font-weight:800;color:var(--yellow);line-height:1}
-.lic2 .tot span{font-size:14px;font-weight:400;line-height:1.3}
-/* youth */
-.y1 .grid{display:grid;grid-template-columns:1fr 228px;gap:20px}
-.y2 .grid{display:grid;grid-template-columns:1fr 196px;gap:20px}
-.roles{background:var(--navy);color:#fff;border-radius:14px;padding:12px 16px;margin-bottom:10px}
-.roles h3{font-size:16px;color:var(--yellow);margin-bottom:6px}
-.roles div{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.18)}
-.roles div:last-child{border:0}
-.roles span{opacity:.8}.roles strong{text-align:left}
-/* emergency, zuz */
+.info{background:var(--soft);border-radius:12px;padding:.6em .9em;font-size:.93em;line-height:1.4;break-inside:avoid;margin:.5em 0}
+.info b{display:block;color:var(--navy);font-weight:800;font-size:1.06em}
 .wide{position:absolute;top:0;left:0;right:0}
 .wide img{display:block;width:100%;height:auto}
-.em1 .body,.zuz1 .body,.biz1 .body{position:absolute;top:450px;bottom:34px;left:0;right:0;padding:16px 36px 0}
-.em1 .kick{background:var(--navy);color:#fff}
-.em1 .h,.zuz1 .h{font-size:31px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
-.chips span{font-size:12.5px;font-weight:700;background:var(--soft);color:var(--navy);padding:4px 10px;border-radius:12px;border:1px solid #d6e6ef}
-.zuz1 .kick,.zuz2 .kick{background:var(--orange);color:#fff}
+.below{position:absolute;bottom:34px;left:0;right:0;padding:16px 30px 12px}
+/* cover */
+.cv{background:var(--navy)}
+.cv .bk-city{position:absolute;top:0;left:0;width:196px;height:128px;background:#fff;border-bottom-right-radius:100% 100%;box-shadow:9px 9px 0 0 var(--cyan);padding:13px 50px 36px 15px;z-index:5}
+.cv .bk-city img{width:100%;display:block}
+.cv .mast{position:absolute;top:12px;right:24px;left:226px;color:#fff;text-align:right}
+.cv .mast .t{font-size:108px;font-weight:800;line-height:.86;letter-spacing:-3px}
+.cv .mast .s{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:14px;font-weight:700}
+.cv .mast .s span{color:var(--yellow)}
+.cv .mast .s em{font-style:normal;background:var(--yellow);color:var(--ink);font-size:11.5px;padding:2px 10px;border-radius:10px}
+.cv .ph{position:absolute;overflow:hidden;cursor:pointer}
+.cv .ph img{display:block;width:100%;height:100%}
+.cv .tag{position:absolute;bottom:10px;right:10px;background:#fff;color:var(--ink);border-radius:10px;padding:5px 11px 6px;box-shadow:0 4px 14px rgba(0,30,60,.3);max-width:85%}
+.cv .tag small{display:block;font-size:10.5px;font-weight:800;color:var(--blue)}
+.cv .tag b{display:block;font-size:17px;font-weight:800;line-height:1.08}
+.cv .lead-tag{bottom:12px;right:12px;background:var(--navy);color:#fff;padding:9px 16px 11px;border-radius:14px 0 14px 14px}
+.cv .lead-tag small{color:var(--cyan);font-size:12px}
+.cv .lead-tag b{font-size:34px;line-height:1}
+.cv .score{position:absolute;width:118px;height:118px;border-radius:50%;background:var(--yellow);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,30,60,.45);z-index:4;cursor:pointer;border:4px solid #fff;text-align:center}
+.cv .score b{font-size:50px;font-weight:800;line-height:.85}
+.cv .score span{font-size:11.5px;font-weight:800;line-height:1.1}
+.cv .lines{position:absolute;left:0;right:0;bottom:34px;height:72px;display:grid;grid-template-columns:repeat(4,1fr);background:#fff}
+.cv .lines a{display:flex;gap:7px;align-items:center;padding:0 10px;border-top:5px solid var(--c);cursor:pointer;color:var(--ink);text-decoration:none}
+.cv .lines a+a{border-right:1px solid #e3e9ed}
+.cv .lines b{font-size:24px;font-weight:800;color:var(--navy);line-height:1}
+.cv .lines span{font-size:13px;font-weight:800;line-height:1.12}
+/* toc */
+.toc .pad{display:flex;flex-direction:column;bottom:150px}
+.toc h1{font-size:52px;color:var(--navy);line-height:1}
+.toc .intro{font-size:14.5px;font-weight:400;color:var(--muted);margin:4px 0 10px}
+.toc ol{list-style:none;padding:0;margin:0;flex:1;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;column-gap:18px}
+.toc li a{height:100%;display:grid;grid-template-columns:38px 1fr;gap:8px;align-items:center;border-bottom:1px solid #e3e9ed;color:inherit;text-decoration:none;cursor:pointer}
+.toc li a:hover h3{color:var(--blue)}
+.toc .n{font-weight:800;font-size:28px;line-height:1;color:var(--cyan)}
+.toc li:nth-child(4n+2) .n,.toc li:nth-child(4n+3) .n{color:var(--yellow)}
+.toc h3{font-size:15.5px;line-height:1.15}
+.toc li p{margin:2px 0 0;font-size:12px;color:var(--muted);line-height:1.25}
+.nums{position:absolute;left:0;right:0;bottom:34px;height:116px;background:var(--navy);color:#fff;padding:12px 30px 14px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-content:center}
+.nums b{display:block;font-size:34px;font-weight:800;line-height:1;color:var(--yellow)}
+.nums div:nth-child(3) b{color:var(--cyan)}.nums div:nth-child(4) b{color:var(--lime)}.nums div:nth-child(5) b{color:#fff}
+.nums span{font-size:12px;line-height:1.25;display:block;margin-top:4px}
+.nums .t{grid-column:1/-1;font-weight:700;font-size:13px;opacity:.85}
+/* stories */
+.side{display:grid;grid-template-columns:1fr var(--fw,13em);gap:18px;align-items:start}
+.lic2 .row{display:grid;grid-template-columns:6.2em 1fr;gap:12px;align-items:center;padding:.55em 0;border-bottom:1px solid #e3e9ed}
+.lic2 .row b{font-size:2.9em;font-weight:800;line-height:1;color:var(--navy);text-align:center}
+.lic2 .row:nth-child(2) b{color:var(--blue)}.lic2 .row:nth-child(3) b{color:#7d8d10}
+.lic2 .row h3{font-size:1.1em;color:var(--ink)}
+.lic2 .row p{margin:.15em 0 0;font-size:.9em}
+.tot{display:flex;align-items:center;gap:14px;background:var(--navy);color:#fff;border-radius:14px;padding:.6em 1em;margin:.7em 0 .5em}
+.tot b{font-size:3em;font-weight:800;color:var(--yellow);line-height:1}
+.tot span{font-size:.95em;font-weight:400;line-height:1.3}
+.roles{background:var(--navy);color:#fff;border-radius:14px;padding:.75em 1em;margin-bottom:.6em}
+.roles h3{font-size:1.1em;color:var(--yellow);margin-bottom:.35em}
+.roles div{display:flex;justify-content:space-between;gap:10px;font-size:.9em;padding:.22em 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.roles div:last-child{border:0}
+.roles span{opacity:.8}.roles strong{text-align:left}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin:.3em 0 .1em}
+.chips span{font-size:.86em;font-weight:700;background:#fff;color:var(--navy);padding:.2em .65em;border-radius:12px;border:1px solid #d6e6ef}
+.big30{display:flex;gap:14px;align-items:center;background:var(--orange);color:#fff;border-radius:14px;padding:.7em 1em;margin-bottom:.7em}
+.big30 b{font-size:4em;font-weight:800;line-height:.9}
+.big30 span{font-size:1em;font-weight:400;line-height:1.3}
 .zuz2 .info{background:#FFF1E8}.zuz2 .info b{color:var(--orange)}
-.big30{display:flex;gap:16px;align-items:center;background:var(--orange);color:#fff;border-radius:16px;padding:14px 18px;margin-bottom:12px}
-.big30 b{font-size:64px;font-weight:800;line-height:.9}
-.big30 span{font-size:15px;font-weight:400;line-height:1.3}
-/* biz */
-.biz1 .wide img{height:auto}
-.biz1 .body{top:405px}
-.biz1 .kick,.biz2 .kick{background:var(--lime);color:var(--ink)}
-.biz1 .h{font-size:31px}
-.inits{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 10px}
-.inits div{background:var(--soft);border-radius:12px;padding:9px 12px;font-size:12.5px;line-height:1.35}
-.inits b{display:block;color:var(--navy);font-size:15px;font-weight:800}
-/* posters */
-.darca .fig{width:300px;float:left;margin:0 0 10px 20px}
-.women .grid,.honor .grid{display:grid;grid-template-columns:1fr 228px;gap:18px}
-.women .kick{background:#7B2D9B;color:#fff}
-.women .h{color:#5B1F7A}
-.women .q{border-color:#7B2D9B}
-.honor .kick{background:var(--deep);color:#fff}
-.darca .kick{background:var(--yellow)}
-.motto{font-weight:800;color:#5B1F7A;font-size:15px}
-/* back */
-.back{background:var(--navy);color:#fff;text-align:center}
-.back .card{position:absolute;top:140px;left:90px;right:90px;background:#fff;border-radius:26px;padding:34px 36px}
-.back .card img{width:100%;display:block}
-.back .info2{position:absolute;top:470px;left:40px;right:40px}
-.back h2{font-size:34px;color:#fff}
-.back .info2 p{font-weight:300;font-size:17px;margin:10px 0 18px}
-.back .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.back .row div{border:2px solid rgba(255,255,255,.5);border-radius:14px;padding:12px;font-size:14px}
-.back .row b{display:block;font-size:30px;font-weight:800;color:var(--yellow);line-height:1.1}
-.back .row div:nth-child(2) b{font-size:16px;color:var(--cyan);line-height:1.9}
-.back .note{position:absolute;bottom:40px;left:0;right:0;font-size:14px;font-weight:700;opacity:.85}
-.hanu{background:#0A4FA8}
-.hanu .fig{position:absolute;top:40px;left:0;right:0}
-.hanu .msg{position:absolute;top:660px;left:36px;right:36px;text-align:center;color:#fff}
-.hanu .msg h2{font-size:30px;color:var(--yellow)}
-.hanu .msg p{font-size:16px;font-weight:400;margin-top:8px}
-.hanu .foot{background:#0A4FA8;color:rgba(255,255,255,.7);border-color:rgba(255,255,255,.2)}.hanu .foot b{color:#fff}
-.aw .kick{background:#6A2C9E;color:#fff}
+.inits{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:.3em 0 .6em}
+.inits div{background:var(--soft);border-radius:12px;padding:.6em .8em;font-size:.88em;line-height:1.35}
+.inits b{display:block;color:var(--navy);font-size:1.12em;font-weight:800}
+.float{float:left;width:var(--fw,14em);margin:.2em 0 .6em 18px}
+.float img{border-radius:10px}
+.stat{display:flex;gap:12px;align-items:center;background:var(--navy);color:#fff;border-radius:14px;padding:.5em .9em;margin:.2em 0 .6em}
+.stat b{font-size:3.1em;font-weight:800;color:var(--yellow);line-height:1}
+.stat span{font-size:.95em;font-weight:400;line-height:1.3}
+.vid{border-radius:12px;overflow:hidden;background:#000}
+.vid video{display:block;width:100%;height:100%;object-fit:contain}
+.steps{counter-reset:s;list-style:none;padding:0;margin:.5em 0 0;clear:both;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.steps li{counter-increment:s;background:#F3ECFA;border-radius:12px;padding:.6em .75em;font-size:.9em;line-height:1.35;display:flex;gap:9px;align-items:flex-start}
+.steps li:before{content:counter(s);flex:none;width:1.8em;height:1.8em;border-radius:50%;background:#6A2C9E;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.sig{font-size:.85em;color:var(--muted);margin-top:.6em;font-weight:700}
+.women .h{color:#5B1F7A}.women .q{border-color:#7B2D9B}.women .pull{color:#5B1F7A}
 .aw .h{color:#4B1E78}
-.aw .vid{width:300px;height:300px;float:left;margin:0 0 10px 18px;border-radius:14px;overflow:hidden;background:#000}
-.aw video{display:block;width:100%;height:100%;object-fit:contain}
-.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0 0;clear:both;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.steps li{counter-increment:s;background:#F3ECFA;border-radius:12px;padding:10px 12px 10px 12px;font-size:13px;line-height:1.35;display:flex;gap:10px;align-items:flex-start}
-.steps li:before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:#6A2C9E;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
-.aw .sig{font-size:12px;color:var(--muted);margin-top:10px;font-weight:700}
-.parks .kick{background:#00A887;color:#fff}
-.parks .grid{display:grid;grid-template-columns:1fr 250px;gap:20px}
-.parks .vid{width:250px;height:442px;border-radius:14px;overflow:hidden;background:#000}
-.parks video{display:block;width:100%;height:100%;object-fit:contain}
-.parks .info b{color:#00A887}
-.dec{background:#2A1260;color:#fff}
-.dec .wide{top:0}
-.dec .body{position:absolute;top:330px;bottom:34px;left:0;right:0;padding:18px 36px 0}
-.dec .kick{background:#E0247E;color:#fff}
-.dec .h{color:#fff;font-size:36px}
-.dec .h em{font-style:normal;color:var(--yellow)}
-.dec p{font-size:15.5px;font-weight:300}
-.dec .tags{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 16px}
-.dec .tags div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:9px 12px;font-size:13px;line-height:1.3}
-.dec .tags b{display:block;color:var(--yellow);font-size:15px}
-.dec .cta{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:23px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:16px;text-decoration:none}
-.dec .foot{background:#2A1260;color:rgba(255,255,255,.7);border-color:rgba(255,255,255,.2)}.dec .foot b{color:#fff}
-.cats .kick{background:var(--cyan)}
-.cats .fig{width:262px;float:left;margin:0 0 10px 18px}
-.cats .fig img{border-radius:12px}
-.cats .stat{display:flex;gap:14px;align-items:center;background:var(--navy);color:#fff;border-radius:14px;padding:10px 16px;margin:4px 0 10px}
-.cats .stat b{font-size:48px;font-weight:800;color:var(--yellow);line-height:1}
-.cats .stat span{font-size:14px;font-weight:400;line-height:1.3}
-.bk-lines{bottom:46px}
-.back .foot{background:var(--navy);color:rgba(255,255,255,.7);border-color:rgba(255,255,255,.2)}.back .foot b{color:#fff}
-.back .note{bottom:60px}
-.toc ol{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
-.toc li a{grid-template-columns:34px 1fr;gap:8px;padding:8px 0}
-.toc h3{font-size:15px}
-.mast .t{font-size:60px}
-.stamp{position:static;display:inline-block;margin-top:6px}
+.motto{font-weight:800;color:#5B1F7A;font-size:1.1em;margin-top:.4em}
+.tags{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:.6em 0 .9em}
+.tags div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:.55em .8em;font-size:.9em;line-height:1.3}
+.tags b{display:block;color:var(--yellow);font-size:1.08em}
+.cta{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:23px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:16px;text-decoration:none}
+.dark .foot{background:inherit;color:rgba(255,255,255,.7);border-color:rgba(255,255,255,.2)}.dark .foot b{color:#fff}
+.dec{background:#2A1260;color:#fff}.dec .h{color:#fff}.dec .h em{font-style:normal;color:var(--yellow)}.dec .rh{color:#fff}
+.hanu{background:#0A4FA8;color:#fff;text-align:center}
+.hanu .msg{position:absolute;top:600px;bottom:34px;left:30px;right:30px;display:flex;flex-direction:column;justify-content:center}
+.hanu .msg h2{font-size:46px;color:var(--yellow)}
+.hanu .msg p{font-size:18px;font-weight:400;margin:8px 0 0}
+.back{background:var(--navy);color:#fff;text-align:center}
+.back .in{position:absolute;inset:0 0 34px;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;padding:30px 40px}
+.back .card{background:#fff;border-radius:26px;padding:30px 36px;width:420px}
+.back .card img{width:100%;display:block}
+.back h2{font-size:36px;color:#fff}
+.back .sub{font-size:17px;margin-top:8px}
+.back .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}
+.back .row div{border:2px solid rgba(255,255,255,.5);border-radius:14px;padding:14px 10px;font-size:14px}
+.back .row b{display:block;font-size:32px;font-weight:800;color:var(--yellow);line-height:1.1}
+.back .row div:nth-child(2) b{font-size:15px;color:var(--cyan);line-height:2.3}
+.back .arcs3{display:flex;gap:8px}.back .arcs3 i{width:60px;height:8px;border-radius:4px;background:var(--cyan)}.back .arcs3 i:nth-child(2){background:var(--lime)}.back .arcs3 i:nth-child(3){background:var(--yellow)}
+.back .note{font-size:16px;font-weight:700}
+.bleed{margin:-26px -30px .7em}
+.bleed img{display:block;width:100%;height:auto}
+.inset img{display:block;width:100%;height:auto;border-radius:10px}
+.inset{margin:.2em 0 .7em}
+.mets{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:.5em 0 .6em}
+.mets div{background:var(--soft);border-radius:12px;padding:.5em .7em;font-size:.85em;line-height:1.3;border-top:4px solid var(--cyan)}
+.mets div:nth-child(2){border-color:var(--yellow)}.mets div:nth-child(3){border-color:var(--lime)}
+.mets b{display:block;font-size:2.2em;font-weight:800;color:var(--navy);line-height:1}
+.stack .fig+.fig{margin-top:8px}
+.clear{clear:both}
+.float img{display:block;width:100%;height:auto}.toc{--fs:15px!important}
 
 </style>
 </head>
@@ -313,344 +287,230 @@ a{color:inherit}
 
 
 <div id="src" hidden>
-<section class="pg bk" data-id="cover" data-t="שער">
+<section class="pg cv" data-id="cover" data-t="שער">
   <div class="bk-city"><img src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
-  <div class="mast"><div class="t">מידעון<br>פנימי</div><div class="s">עדכוני העירייה לעובדות ולעובדים</div><div class="d">יום שישי · 4.12.2026</div><div class="stamp">לשימוש פנימי</div></div>
-  <div class="bk-stripe"><i></i><i></i><i></i></div>
-  <div class="bk-photo"><img src="assets/skyline.jpg" alt="מבט על טירת כרמל"></div>
-  <div class="score" data-to="lic"><b>96</b><span>מתוך 100</span></div>
-  <div class="lead" data-to="lic"><small>כתבת השער · עמ' <b class="pn" data-to="lic"></b></small><h2>רישיון למצוינות</h2><p>העירייה קיבלה ציון 96 במדדי רישוי העסקים של משרד הפנים, ותקבל מענק תמרוץ</p></div>
-  <div class="bk-lines">
-    <a data-to="youth" style="--c:var(--cyan)"><b class="pn" data-to="youth"></b><span>בני הנוער ניהלו את העירייה</span></a>
-    <a data-to="em" style="--c:var(--navy)"><b class="pn" data-to="em"></b><span>תרגיל רעידת אדמה</span></a>
-    <a data-to="zuz" style="--c:var(--orange)"><b class="pn" data-to="zuz"></b><span>חניות האקספרס יצאו לדרך</span></a>
-    <a data-to="biz" style="--c:var(--lime)"><b class="pn" data-to="biz"></b><span>BIZבעיר הושק</span></a>
+  <div class="mast"><div class="t">מידעון</div><div class="s"><span>פנימי · עדכוני העירייה לעובדות ולעובדים</span><em>4.12.2026</em></div></div>
+  <div class="ph" data-to="youth" style="top:180px;left:0;width:176.8px;height:314.4px"><img src="assets/youth-meeting.jpg" alt=""><div class="tag" style="top:10px;bottom:auto"><small>עמ' <b class="pn" data-to="youth" style="display:inline;font-size:10.5px;color:inherit"></b></small><b>הנוער<br>בשלטון</b></div></div>
+  <div class="ph" data-to="em" style="top:180px;left:180.8px;width:419.2px;height:314.4px"><img src="assets/emergency.jpg" alt=""><div class="tag lead-tag"><small>כתבת השער · עמ' <b class="pn" data-to="em" style="display:inline;font-size:12px;color:var(--yellow)"></b></small><b>מתרגלים חירום</b></div></div>
+  <div class="ph" data-to="biz" style="top:498.4px;left:0;width:313.9px;height:211.6px"><img src="assets/biz.jpg" alt=""><div class="tag"><small>עמ' <b class="pn" data-to="biz" style="display:inline;font-size:10.5px;color:inherit"></b></small><b>BIZבעיר: מחברים עסקים</b></div></div>
+  <div class="ph" data-to="zuz" style="top:498.4px;left:317.9px;width:282.1px;height:211.6px"><img src="assets/zuz.jpg" alt=""><div class="tag"><small>עמ' <b class="pn" data-to="zuz" style="display:inline;font-size:10.5px;color:inherit"></b></small><b>חונים, קונים, ממשיכים</b></div></div>
+  <div class="score" data-to="lic" style="left:112px;top:440px"><b>96</b><span>רישיון<br>למצוינות</span></div>
+  <div class="lines">
     <a data-to="darca" style="--c:var(--yellow)"><b class="pn" data-to="darca"></b><span>פרס חינוך לדרכא שיפמן</span></a>
+    <a data-to="parks" style="--c:var(--lime)"><b class="pn" data-to="parks"></b><span>הגנים מתחדשים</span></a>
     <a data-to="cats" style="--c:var(--cyan)"><b class="pn" data-to="cats"></b><span>350 חתולים עוקרו</span></a>
+    <a data-to="honor" style="--c:var(--navy)"><b class="pn" data-to="honor"></b><span>מצדיעים לגיבורים</span></a>
   </div>
   <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
 <section class="pg toc" data-id="toc" data-t="תוכן עניינים">
-  <div class="pad">
-    <h1>בגיליון</h1>
-    <div class="intro">מה עשינו בשבועיים האחרונים, ומה קורה בעירייה בחודש הקרוב</div>
-    <ol>
-      <li><a data-to="lic"><span class="n pn" data-to="lic"></span><div><h3>רישיון למצוינות</h3><p>ציון 96 במדדי רישוי העסקים</p></div></a></li>
-      <li><a data-to="youth"><span class="n pn" data-to="youth"></span><div><h3>יום חילופי שלטון</h3><p>מועצת הנוער ניהלה את העירייה</p></div></a></li>
-      <li><a data-to="em"><span class="n pn" data-to="em"></span><div><h3>מתרגלים רעידת אדמה</h3><p>תרגיל נפתי במרכז ההפעלה העירוני</p></div></a></li>
-      <li><a data-to="zuz"><span class="n pn" data-to="zuz"></span><div><h3>חניות האקספרס ZUZ</h3><p>30 דקות חניה ברחוב הרצל</p></div></a></li>
-      <li><a data-to="biz"><span class="n pn" data-to="biz"></span><div><h3>BIZבעיר הושק</h3><p>מועדון העסקים והנטוורקינג העירוני</p></div></a></li>
-      <li><a data-to="darca"><span class="n pn" data-to="darca"></span><div><h3>דרכא שיפמן זכה בפרס</h3><p>פרס החינוך המחוזי לשנת תשפ"ו</p></div></a></li>
-      <li><a data-to="parks"><span class="n pn" data-to="parks"></span><div><h3>הגנים מתחדשים</h3><p>גן הפיל וגן האלה בשדרוג</p></div></a></li>
-      <li><a data-to="cats"><span class="n pn" data-to="cats"></span><div><h3>350 חתולים בחצי שנה</h3><p>מבצע עיקור חתולי רחוב הושלם</p></div></a></li>
-      <li><a data-to="women"><span class="n pn" data-to="women"></span><div><h3>לא שותקים, לא מתעלמים</h3><p>המאבק באלימות כלפי נשים</p></div></a></li>
-      <li><a data-to="aw"><span class="n pn" data-to="aw"></span><div><h3>חודש המודעות</h3><p>דמויות בגודל טבעי ברחבי העיר</p></div></a></li>
-      <li><a data-to="honor"><span class="n pn" data-to="honor"></span><div><h3>שבוע ההוקרה</h3><p>לפצועי צה"ל ולנפגעי פעולות האיבה</p></div></a></li>
-      <li><a data-to="dec"><span class="n pn" data-to="dec"></span><div><h3>לאן יוצאים בדצמבר?</h3><p>לוח האירועים של המתנ"ס</p></div></a></li>
-    </ol>
-  </div>
-  <div class="nums">
-    <div class="t">השבוע במספרים</div>
+  <div class="pad"><h1>בגיליון</h1><div class="intro">מה עשינו בשבועיים האחרונים, ומה קורה בעירייה בחודש הקרוב</div><ol><li><a data-to="lic"><span class="n pn" data-to="lic"></span><div><h3>רישיון למצוינות</h3><p>ציון 96 במדדי רישוי העסקים</p></div></a></li>
+<li><a data-to="youth"><span class="n pn" data-to="youth"></span><div><h3>יום חילופי שלטון</h3><p>מועצת הנוער ניהלה את העירייה</p></div></a></li>
+<li><a data-to="em"><span class="n pn" data-to="em"></span><div><h3>מתרגלים רעידת אדמה</h3><p>תרגיל נפתי במרכז ההפעלה</p></div></a></li>
+<li><a data-to="zuz"><span class="n pn" data-to="zuz"></span><div><h3>חניות האקספרס ZUZ</h3><p>30 דקות חניה ברחוב הרצל</p></div></a></li>
+<li><a data-to="biz"><span class="n pn" data-to="biz"></span><div><h3>BIZבעיר הושק</h3><p>מועדון העסקים העירוני</p></div></a></li>
+<li><a data-to="darca"><span class="n pn" data-to="darca"></span><div><h3>דרכא שיפמן זכה בפרס</h3><p>פרס החינוך המחוזי תשפ"ו</p></div></a></li>
+<li><a data-to="parks"><span class="n pn" data-to="parks"></span><div><h3>הגנים מתחדשים</h3><p>גן הפיל וגן האלה</p></div></a></li>
+<li><a data-to="cats"><span class="n pn" data-to="cats"></span><div><h3>350 חתולים בחצי שנה</h3><p>מבצע העיקור הושלם</p></div></a></li>
+<li><a data-to="dogs"><span class="n pn" data-to="dogs"></span><div><h3>לא שוכחים שקית</h3><p>אכיפה נגד צואת כלבים</p></div></a></li>
+<li><a data-to="women"><span class="n pn" data-to="women"></span><div><h3>לא שותקים, לא מתעלמים</h3><p>המאבק באלימות כלפי נשים</p></div></a></li>
+<li><a data-to="aw"><span class="n pn" data-to="aw"></span><div><h3>חודש המודעות</h3><p>הדמויות שברחבי העיר</p></div></a></li>
+<li><a data-to="honor"><span class="n pn" data-to="honor"></span><div><h3>שבוע ההוקרה</h3><p>לפצועים ולנפגעי האיבה</p></div></a></li>
+<li><a data-to="dec"><span class="n pn" data-to="dec"></span><div><h3>לאן יוצאים בדצמבר?</h3><p>לוח האירועים של המתנ"ס</p></div></a></li>
+<li><a data-to="hanu"><span class="n pn" data-to="hanu"></span><div><h3>חג אורים שמח</h3><p>ברכה לעובדות ולעובדים</p></div></a></li></ol></div>
+  <div class="nums"><div class="t">השבוע במספרים</div>
     <div><b>96</b><span>ציון במדדי רישוי העסקים</span></div>
     <div><b>350</b><span>חתולי רחוב עוקרו בחצי שנה</span></div>
     <div><b>30</b><span>דקות בחניות האקספרס</span></div>
-    <div><b>7</b><span>תפקידים בכירים עברו לנוער</span></div>
-  </div>
+    <div><b>7</b><span>תפקידים בכירים עברו לנוער</span></div></div>
   <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg lic1" data-id="lic" data-t="רישיון למצוינות">
-  <div class="pad">
-    <span class="kick">רישוי עסקים</span>
-    <h1 class="h" style="font-size:44px">רישיון למצוינות</h1>
-    <p class="dek">העירייה קיבלה ציון 96 במדדי רישוי העסקים של משרד הפנים, ותקבל מענק תמרוץ על העמידה ביעדים לשנת 2025</p>
-    <div class="grid">
-      <div>
-        <p>עיריית טירת כרמל קיבלה ציון כולל של 96 מתוך 100 במדדי רישוי העסקים שקבע משרד הפנים לשנת 2025. בעקבות התוצאות, האגף הבכיר לרישוי עסקים במשרד הפנים העניק לעובדי מחלקת רישוי העסקים בעירייה מענק תמרוץ.</p>
-        <p>משרד הפנים בחן את העירייה בשלושה מדדים. במדד המרכזי, שיעור העסקים בעיר הפועלים עם רישיון עסק, נקבע יעד של גידול של 1%. העירייה השיגה גידול של 0.964% וקיבלה ציון 96.4.</p>
-        <p>בתחום הביקורות בעסקים נדרשה העירייה לשמור על ההיקף הקיים, ובפועל הגדילה אותו ב-2%, הישג שזיכה אותה בציון מלא של 100. במדד השלישי, 72% מהרישיונות וההיתרים הזכאים למסלול המזורז הונפקו בו, והעירייה קיבלה במדד זה ציון 91.</p>
-        <p>הביקורות המוגברות שומרות על בטיחות הציבור ובריאותו ועל איכות החיים בעיר. המסלול המזורז מקצר את הזמן שבעל עסק מחכה לרישיון ומאפשר לו להתמקד בפיתוח העסק.</p>
-      </div>
-      <div class="fig"><img src="assets/lic-team.jpg" alt="צוות רישוי העסקים"><div class="cap">רישוי עסקים בשטח, מול כל בעל עסק</div></div>
-    </div>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg lic" data-id="lic" data-t="רישיון למצוינות" style="--fs:17.74px;--c:var(--cyan);--kc:var(--ink)">
+<div class="pad">
+<div class="rh"><i>רישוי עסקים</i></div>
+<h1 class="h">רישיון למצוינות</h1>
+<p class="dek">העירייה קיבלה ציון 96 במדדי רישוי העסקים של משרד הפנים, ותקבל מענק תמרוץ על העמידה ביעדים לשנת 2025</p>
+<div class="side" style="--fw:10.5em"><div>
+<p class="dc">עיריית טירת כרמל קיבלה ציון כולל של 96 מתוך 100 במדדי רישוי העסקים שקבע משרד הפנים לשנת 2025. בעקבות התוצאות, האגף הבכיר לרישוי עסקים במשרד הפנים העניק לעובדי מחלקת רישוי העסקים בעירייה מענק תמרוץ.</p>
+<p>הביקורות המוגברות שומרות על בטיחות הציבור ובריאותו ועל איכות החיים בעיר. המסלול המזורז מקצר את הזמן שבעל עסק מחכה לרישיון ומאפשר לו להתמקד בפיתוח העסק.</p>
+<div class="q"><p>"הציון משקף עבודה יומיומית ועקבית של הצוות, מול כל בעל עסק ובכל ביקורת. ההישג הזה שייך לצוות המחלקה, לגורמי הרישוי שעובדים איתנו בשיתוף פעולה ולבעלי העסקים שבחרו לפעול כחוק".</p><cite>מנהל מחלקת רישוי עסקים, שי מצא</cite></div>
+</div><div class="fig"><img src="assets/lic-team.jpg" alt="רישוי עסקים"></div></div>
+<div class="mets">
+<div><b>96.4</b>עסקים עם רישיון: גידול של 0.964% מול יעד של 1%</div>
+<div><b>100</b>ביקורות בעסקים: גידול של 2% מול יעד של שמירה על ההיקף</div>
+<div><b>91</b>מסלול מזורז: 72% מהרישיונות וההיתרים הזכאים</div>
+</div>
+<p>בעירייה מציינים כי מחלקת רישוי העסקים תמשיך לפעול להגדלת מספר העסקים המורשים, להרחבת המסלולים המזורזים ולשמירה על היקף הפיקוח.</p></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg lic2" data-t="רישיון למצוינות – המדדים">
-  <div class="pad">
-    <span class="kick">המדדים</span>
-    <h2 class="h" style="font-size:32px">שלושה מדדים, ציון אחד</h2>
-    <div style="margin-top:8px">
-      <div class="row"><b>96.4</b><div><h3>עסקים עם רישיון</h3><p>יעד: גידול של 1% · בפועל: גידול של 0.964%</p></div></div>
-      <div class="row"><b>100</b><div><h3>היקף הביקורות בעסקים</h3><p>יעד: שמירה על ההיקף · בפועל: גידול של 2%</p></div></div>
-      <div class="row"><b>91</b><div><h3>המסלול המזורז</h3><p>72% מהרישיונות וההיתרים הזכאים הונפקו בו</p></div></div>
-    </div>
-    <div class="tot"><b>96</b><span>הציון הכולל של עיריית טירת כרמל במדדי משרד הפנים לשנת 2025</span></div>
-    <div class="q"><p>"הציון משקף עבודה יומיומית ועקבית של הצוות, מול כל בעל עסק ובכל ביקורת. שמחתי לראות שהגדלנו את היקף הביקורות וגם הנפקנו את רוב הרישיונות הזכאים במסלול המזורז. ההישג הזה שייך לצוות המחלקה, לגורמי הרישוי שעובדים איתנו בשיתוף פעולה ולבעלי העסקים שבחרו לפעול כחוק. נמשיך ללוות אותם בתהליך ולשפר את השירות".</p><cite>מנהל מחלקת רישוי עסקים, שי מצא</cite></div>
-    <p class="close">בעירייה מציינים כי מחלקת רישוי העסקים תמשיך לפעול להגדלת מספר העסקים המורשים בעיר, להרחבת השימוש במסלולים המזורזים ולשמירה על היקף הפיקוח, לטובת תושבות ותושבי העיר ובעלי העסקים.</p>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg youth" data-id="youth" data-t="יום חילופי שלטון" style="--fs:14.01px;--c:var(--cyan);--kc:var(--ink)">
+<div class="pad">
+<div class="rh"><i>מועצת הנוער</i></div>
+<h1 class="h">ליום אחד: בני הנוער ניהלו את העירייה</h1>
+<p class="dek">ב"יום חילופי שלטון" החליפו חברי מועצת הנוער העירונית את בעלי התפקידים הבכירים בעירייה</p>
+<div class="side" style="--fw:9.5em"><div>
+<p class="dc">היום נפתח במפגש חגיגי בחדר הישיבות המרכזי, שבו סקר ראש העירייה, דודו כהן, תהליכים המתרחשים בעיר. לאחר מכן צוותו בני הנוער לבכירי העירייה, השתתפו בפגישות עבודה ובקבלת החלטות, ובסוף היום ישבו לישיבת סיכום עם ראש העירייה.</p>
+<div class="roles"><h3>מי ניהל מה</h3>
+<div><span>ראש העירייה</span><strong>נועה חמו</strong></div>
+<div><span>סגן ראש העירייה</span><strong>דניאל לוי</strong></div>
+<div><span>מנכ"לית העירייה</span><strong>שליו בורנשטיין</strong></div>
+<div><span>מחלקת התרבות</span><strong>ברק ביגניץ ועדי בוסקילה</strong></div>
+<div><span>אגף שפ"ע</span><strong>בר שרביט</strong></div>
+<div><span>אגף הרווחה</span><strong>רומי דרוקר וגלי זיסו</strong></div>
+<div><span>הייעוץ המשפטי</span><strong>אושרי אברמוב ואיתם לוי</strong></div></div>
+</div><div class="stack"><div class="fig"><img src="assets/youth-meeting.jpg" alt="מפגש הפתיחה"></div><div class="fig"><img src="assets/youth-ceo.jpg" alt="בלשכת המנכ&quot;לית"></div></div></div>
+<div class="q"><p>"חברי מועצת הנוער ראו מקרוב איך העירייה נראית מבפנים, מהדיונים ועד קבלת ההחלטות. אני מודה למנהלים שפתחו בפניהם את הדלת ולצוות מחלקת הנוער".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
+<div class="q"><p>"בני הנוער הגיעו עם רצון אמיתי ללמוד ולהשפיע. זה בדיוק מה שאנחנו מבקשים לטפח: נוער מעורב, אחראי ושותף לעשייה בעיר".</p><cite>מנהל מחלקת הנוער, טל ששון</cite></div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg y1" data-id="youth" data-t="יום חילופי שלטון">
-  <div class="pad">
-    <span class="kick">מועצת הנוער</span>
-    <h1 class="h">ליום אחד: בני הנוער ניהלו את העירייה</h1>
-    <p class="dek">ביום רביעי נערך "יום חילופי שלטון", וחברי מועצת הנוער העירונית החליפו בעלי תפקידים בכירים בעירייה</p>
-    <div class="grid">
-      <div>
-        <p>בטירת כרמל נערך ביום רביעי (2.12) "יום חילופי שלטון", בו כמדי שנה החליפו חברי מועצת הנוער העירונית בעלי תפקידים בכירים בעירייה.</p>
-        <p>היום המיוחד נפתח במפגש חגיגי בחדר הישיבות המרכזי בעירייה, במעמד ראש העירייה, דודו כהן, שסקר בפני חברי מועצת הנוער שורה של תהליכים המתרחשים בעיר בכל תחומי החיים והעשייה.</p>
-        <p>לאחר מכן צוותו חברי מועצת הנוער לבכירי העירייה והתלוו אליהם במהלך היום כולו, השתתפו בקבלת ההחלטות ובפגישות עבודה ולקחו חלק פעיל בלו"ז היומי. בסוף היום השתתפו בישיבת סיכום מיוחדת עם ראש העירייה.</p>
-        <p>"יום חילופי שלטון" מתקיים מדי שנה במטרה לאפשר דיאלוג בין בני הנוער למקבלי ההחלטות בנושאים מהותיים, באמצעות למידה מקרוב של נושאי המשרות הבכירים ותפקידם במערכת.</p>
-      </div>
-      <div class="fig"><img src="assets/youth-meeting.jpg" alt="מפגש הפתיחה בחדר הישיבות"><div class="cap">מפגש הפתיחה בחדר הישיבות המרכזי</div></div>
-    </div>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg em" data-id="em" data-t="תרגיל רעידת אדמה" style="--fs:14.04px;--c:var(--navy);--kc:#fff">
+<div class="pad">
+<div class="bleed"><img src="assets/emergency.jpg" alt="מרכז ההפעלה העירוני בתרגיל"></div>
+<div class="rh"><i>ביטחון וחירום</i></div>
+<h1 class="h" style="font-size:2.1em">טירת כרמל מתרגלת חירום: תרגיל נפתי המדמה רעידת אדמה</h1>
+<div class="cols" style="margin-top:.6em">
+<p class="dc">העירייה קיימה ביום שלישי תרגיל חירום במרכז ההפעלה העירוני, כחלק מתרגיל נפתי של פיקוד העורף בשיתוף המשטרה, מד"א, כבאות והצלה ותאגיד המים. בתרגיל השתתפו ראש העיר, סגנו ומחזיק תיק הביטחון יאיר סיידה, המנכ"לית, מנהלי האגפים ומכלולי החירום.</p>
+<p>במהלך היום התקיימו הערכות מצב, הזרמת תרחישים ועבודת קבוצות תכנון, ונבחנו מערכות התקשורת, אמצעי הקשר והציוד העומדים לרשות העירייה בשעת חירום.</p>
+<div class="info"><b>על מה התאמנו</b><div class="chips"><span>פגיעה בתשתיות</span><span>טיפול באוכלוסייה</span><span>תמונת מצב</span><span>מידע לציבור</span><span>רציפות תפקודית</span></div></div>
+<div class="q"><p>"באמצעות תרגילים כאלה אנו בוחנים את כשירות המכלולים העירוניים ואת ממשקי העבודה מול פיקוד העורף וגורמי החירום, כדי להגיע מוכנים ככל האפשר לכל תרחיש".</p><cite>מנהלת אגף הביטחון והחירום, לי-שי עמור</cite></div>
+</div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg y2" data-t="יום חילופי שלטון – המשך">
-  <div class="pad">
-    <div class="grid">
-      <div>
-        <div class="roles"><h3>מי ניהל מה</h3>
-          <div><span>ראש העירייה</span><strong>נועה חמו</strong></div>
-          <div><span>סגן ראש העירייה</span><strong>דניאל לוי</strong></div>
-          <div><span>מנכ"לית העירייה</span><strong>שליו בורנשטיין</strong></div>
-          <div><span>מנהל מחלקת התרבות</span><strong>ברק ביגניץ ועדי בוסקילה</strong></div>
-          <div><span>מנהל אגף שפ"ע</span><strong>בר שרביט</strong></div>
-          <div><span>מנהלת אגף הרווחה</span><strong>רומי דרוקר וגלי זיסו</strong></div>
-          <div><span>היועץ המשפטי</span><strong>אושרי אברמוב ואיתם לוי</strong></div>
-        </div>
-        <p>כחלק מההכנות ליום המיוחד, הכינו חברי מועצת הנוער סוגיות ושאלות לבעלי התפקידים שאותם החליפו, כדי ללמוד לעומק ולהבין כיצד מתקבלות ההחלטות בכל תחום.</p>
-      </div>
-      <div class="fig"><img src="assets/youth-ceo.jpg" alt="פגישת עבודה בלשכת המנכ&quot;לית"><div class="cap">פגישת עבודה בלשכת המנכ"לית</div></div>
-    </div>
-    <div class="q"><p>"עבודת העירייה מורכבת מעשרות החלטות יומיומיות שמשפיעות על חיי התושבים. חברי מועצת הנוער ראו מקרוב איך זה נראה מבפנים, מהדיונים ועד קבלת ההחלטות. אני מודה למנהלי האגפים והמחלקות שפתחו בפניהם את הדלת, ולצוות מחלקת הנוער על ההכנה וההובלה המקצועית".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
-    <div class="q"><p>"'יום חילופי שלטון' הוא אחד הימים המשמעותיים בשנה של מועצת הנוער. בני הנוער התכוננו אליו ברצינות והגיעו עם רצון אמיתי ללמוד ולהשפיע. הדיאלוג שנוצר הוא בדיוק מה שאנחנו מבקשים לטפח: נוער מעורב, אחראי ושותף לעשייה בעיר".</p><cite>מנהל מחלקת הנוער, טל ששון</cite></div>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg zuz" data-id="zuz" data-t="חניות האקספרס ZUZ" style="--fs:16.23px;--c:var(--orange);--kc:#fff">
+<div class="pad">
+<div class="bleed"><img src="assets/zuz.jpg" alt="חניות האקספרס ברחוב הרצל"></div>
+<div class="rh"><i>מרכז העיר</i></div>
+<h1 class="h" style="font-size:2.2em">יצאנו לדרך: חניות האקספרס ZUZ</h1>
+<div class="cols" style="margin-top:.6em">
+<p class="dc">ביום ראשון (29.11) יצא לדרך ברחוב הרצל פיילוט חניות האקספרס: חניות בצבע כתום לעד 30 דקות. המטרה: יותר חניות זמינות, תחלופה גבוהה של רכבים ויותר לקוחות לעסקים המקומיים.</p>
+<div class="info"><b>איפה ומתי</b>הרצל 4. אכיפה במצלמות מבית 1 עד בית 10, בשני הכיוונים. לפי השילוט: א'–ה' 8:00–20:00, ו' וערבי חג 8:00–15:00.</div>
+<div class="q"><p>"באמצעות הגדלת תחלופת כלי הרכב, אנו מאפשרים ליותר תושבים נגישות למרכז העיר ומסייעים לעסקים להגדיל את מעגל הלקוחות".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
+<p>מדובר בפיילוט ראשון, ובקרוב צפוי המיזם להתרחב לאזורי מסחר נוספים בעיר. מערך המצלמות משמש גם לאכיפת עבירות חניה הפוגעות בבטיחות ובזרימת התנועה.</p>
+</div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg em1" data-id="em" data-t="תרגיל רעידת אדמה">
-  <div class="wide"><img src="assets/emergency.jpg" alt="מרכז ההפעלה העירוני במהלך התרגיל"></div>
-  <div class="body">
-    <span class="kick">ביטחון וחירום</span>
-    <h1 class="h">טירת כרמל מתרגלת חירום: תרגיל נפתי המדמה רעידת אדמה</h1>
-    <p style="margin-top:8px">ביום שלישי (1.12) קיימה העירייה תרגיל חירום נפתי המדמה התמודדות עם רעידת אדמה, במעמד ראש העיר, דודו כהן, סגן ראש העיר ומחזיק תיק הביטחון, יאיר סיידה, מנכ"לית העירייה, נוגה נחום-דהאן, מנהלת אגף הביטחון והחירום, לי-שי עמור, ונציגי פיקוד העורף.</p>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg biz" data-id="biz" data-t="BIZבעיר הושק" style="--fs:15.55px;--c:var(--lime);--kc:var(--ink)">
+<div class="pad">
+<div class="bleed"><img src="assets/biz.jpg" alt="כנס ההשקה של BIZבעיר"></div>
+<div class="rh"><i>מינהלת העסקים והצמיחה</i></div>
+<h1 class="h" style="font-size:2.1em">מחברים עסקים, יוצרים הזדמנויות: BIZבעיר הושק</h1>
+<p style="margin-top:.5em" class="dc">מועדון העסקים והנטוורקינג החדש הושק בכנס חגיגי, במעמד המנכ"לית נוגה נחום-דהאן ומנהלת המינהלת נעמי אלדס: מפגשים, הרצאות, סדנאות וחיבורים בין עסקים מקומיים.</p>
+<div class="inits">
+<div><b>Shops בעיר</b>מועדון ההטבות העירוני</div>
+<div><b>Space בעיר</b>מתחם עבודה ועסקים משותף</div>
+<div><b>BIZבעיר</b>מועדון העסקים והנטוורקינג</div>
+<div><b>חמישי מקומי</b>מפגשים בעסקים ברחבי העיר</div></div>
+<div class="q"><p>"BIZבעיר הוא הרבה יותר ממועדון נטוורקינג, הוא בית מקצועי לעסקים המקומיים. המטרה היא להפוך כל מפגש להזדמנות".</p><cite>מנהלת מינהלת העסקים והצמיחה, נעמי אלדס</cite></div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg em2" data-t="תרגיל רעידת אדמה – המשך">
-  <div class="pad">
-    <div class="cols">
-      <p>התרגיל העירוני התקיים כחלק מתרגיל נפתי רחב היקף בהובלת פיקוד העורף, שבו השתתפו מספר רשויות מקומיות במקביל, בשיתוף משטרת ישראל, מגן דוד אדום, כבאות והצלה לישראל ותאגיד המים.</p>
-      <p>בטירת כרמל התקיים התרגיל במרכז ההפעלה העירוני, בהובלת ראש העיר ומנכ"לית העירייה ובהשתתפות מנהלי האגפים, המחלקות ומכלולי החירום העירוניים, ונועד לבחון את מוכנות העירייה לתרחישי חירום מורכבים ואת יכולתה לפעול בתיאום עם פיקוד העורף ויתר גופי החירום וההצלה.</p>
-      <div class="info"><b>על מה התאמנו</b>
-        <div class="chips"><span>פגיעה בתשתיות</span><span>טיפול באוכלוסייה</span><span>מענה לצורכי התושבים</span><span>תמונת מצב עירונית</span><span>מידע לציבור</span><span>רציפות תפקודית</span><span>החלטות באי-ודאות</span></div>
-      </div>
-      <p>במהלך היום התקיימו הערכות מצב, הזרמת תרחישים, עבודת מכלולי החירום וקבוצות תכנון. נבחנו מערכות התקשורת, אמצעי הקשר, הציוד והמערכות הטכנולוגיות העומדות לרשות העירייה בשעת חירום, ותורגלו ממשקי העבודה עם גורמי החירום וההצלה.</p>
-      <div class="q"><p>"המוכנות לחירום היא חלק בלתי נפרד מאחריותנו כרשות מקומית. התרגיל מאפשר לנו לבחון את יכולותינו, לחדד את נהלי העבודה, לחזק את שיתוף הפעולה בין כלל אגפי העירייה ולוודא כי בשעת אמת נדע לפעול כמערכת עירונית אחת, מתואמת, מקצועית ויעילה".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
-      <div class="q"><p>"רעידת אדמה היא תרחיש המחייב היערכות מקדימה, מוכנות גבוהה ויכולת תגובה מהירה של כלל מערכי החירום. באמצעות תרגילים כאלה אנו בוחנים את כשירות המכלולים העירוניים, את מערכות השליטה והבקרה ואת ממשקי העבודה מול פיקוד העורף וגורמי החירום. המטרה שלנו היא להגיע מוכנים ככל האפשר לכל תרחיש ולצמצם פערים".</p><cite>מנהלת אגף הביטחון והחירום, לי-שי עמור</cite></div>
-      <p class="close">העירייה תמשיך לקיים תרגילים, הכשרות ופעולות להעלאת המוכנות העירונית, בשיתוף פיקוד העורף, משטרת ישראל, גופי החירום וההצלה ויתר השותפים המקצועיים.</p>
-    </div>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg darca" data-id="darca" data-t="דרכא שיפמן זכה בפרס" style="--fs:18.87px;--c:var(--yellow);--kc:var(--ink)">
+<div class="pad">
+<div class="rh"><i>חינוך</i></div>
+<h1 class="h">גאווה עירונית: דרכא שיפמן זכה בפרס החינוך המחוזי</h1>
+<p class="dek">פרס למוסד חינוכי מצטיין לשנת הלימודים תשפ"ו, מטעם משרד החינוך – מחוז חיפה</p>
+<div class="float" style="--fw:15em"><img src="assets/darca.jpg" alt="דרכא שיפמן זכה בפרס החינוך המחוזי"></div>
+<p class="dc">הפרס הוענק כהוקרה על עשייה חינוכית ייחודית, קידום מצוינות והישגים לימודיים, טיפוח ערכים חברתיים, יזמות וחדשנות פדגוגית, לצד מחויבות מתמשכת להתפתחותם האישית והערכית של התלמידות והתלמידים.</p>
+<p>הזכייה משקפת את העבודה החינוכית המקצועית והמסורה הנעשית בבית הספר, ואת המחויבות המשותפת לחינוך איכותי, ערכי ומשמעותי.</p>
+<p>העירייה מודה לרשת דרכא, שצועדת יד ביד עם העיר בשותפות אמיתית ובמחויבות לחינוך ילדות וילדי טירת כרמל, ולהורים על האמון, המעורבות והתמיכה לאורך הדרך.</p>
+<div class="pull clear">ברכות חמות להנהלה, לצוותי החינוך וההוראה, לתלמידות, לתלמידים ולהורים. גאים בכם!</div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg zuz1" data-id="zuz" data-t="חניות האקספרס ZUZ">
-  <div class="wide"><img src="assets/zuz.jpg" alt="חניות האקספרס בצבע כתום ברחוב הרצל"></div>
-  <div class="body">
-    <span class="kick">מרכז העיר</span>
-    <h1 class="h">יצאנו לדרך: חניות האקספרס ZUZ</h1>
-    <p style="margin-top:8px">יותר חניות זמינות, יותר לקוחות לעסקים המקומיים ומרכז עירוני נגיש, תוסס ומזמין: ביום ראשון (29.11) בשעה 08:00 יצא לדרך מיזם חניות האקספרס ברחוב הרצל, במסגרת מהלך עירוני לחיזוק המסחר המקומי ולשיפור השירות לתושבים. החניות מסומנות בצבע כתום ומאפשרות חניה של עד 30 דקות.</p>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg parks" data-id="parks" data-t="הגנים מתחדשים" style="--fs:18.71px;--c:#00A887;--kc:#fff">
+<div class="pad">
+<div class="rh"><i>אגף שפ"ע</i></div>
+<h1 class="h">הגנים מתחדשים</h1>
+<p class="dek">העבודות לשדרוג גן הפיל החלו, ובגן האלה קם מתחם כושר חדש</p>
+<div class="side" style="--fw:15em"><div>
+<p class="dc">העירייה ממשיכה להשקיע בשדרוג המרחב הציבורי ובשיפור איכות החיים של התושבות והתושבים ברחבי העיר.</p>
+<div class="info"><b>גן הפיל</b>ששת הימים פינת כ"ג יורדי הסירה. עבודות השדרוג החלו בימים אלה.</div>
+<div class="info"><b>גן האלה</b>רחוב האלה. מתחם כושר חדש בהקמה, העבודות החלו לפני כחודש.</div>
+<p>העבודות הן חלק ממהלך עירוני רחב לשדרוג, חידוש והקמת גנים ומרחבים ציבוריים.</p>
+<p>ב-2027 התוכנית תתרחב למוקדים נוספים, בדגש על השכונות הוותיקות.</p>
+</div><div><div class="vid" style="aspect-ratio:480/848"><video src="assets/parks.mp4" poster="assets/parks.jpg" controls playsinline preload="none"></video></div><div class="cap">צפו: העבודות בגנים</div></div></div>
+<div class="pull">ממשיכים להשקיע, לחדש ולשדרג, למען התושבים ולמען טירת כרמל</div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg zuz2" data-t="חניות האקספרס – המשך">
-  <div class="pad">
-    <div class="big30"><b>30</b><span>דקות חניה בחניות הכתומות.<br>תחלופה גבוהה, יותר מקום לכולם</span></div>
-    <div class="cols">
-      <p>המהלך נועד להגדיל את זמינות מקומות החניה באזורי המסחר, לייצר תחלופה גבוהה של כלי רכב ולאפשר לתושבות ולתושבים להגיע בנוחות למרכז העיר, לערוך קניות, ליהנות מהעסקים המקומיים ולבצע סידורים, מבלי לבזבז זמן בחיפוש אחר חניה.</p>
-      <p>עבור בעלי העסקים מדובר בבשורה משמעותית: תחלופה גבוהה יותר מאפשרת ליותר לקוחות להגיע לבתי העסק לאורך היום, מעודדת צריכה מקומית ותורמת לחיזוק הכלכלה העירונית.</p>
-      <div class="info"><b>איפה ומתי</b>חניות האקספרס פועלות ברחוב הרצל 4. האכיפה במצלמות נייחות לאורך רחוב הרצל, מבית 1 ועד בית 10, בשני כיווני הנסיעה: מהכיכר בצומת ששת הימים–הרצל ועד צומת הרצל–העצמאות.<br>לפי השילוט: א'–ה' 8:00–20:00, ו' וערבי חג 8:00–15:00.</div>
-      <p>מדובר בפיילוט ראשון, ובקרוב צפוי המיזם להתרחב לאזורי מסחר נוספים בעיר. מערך המצלמות משמש גם לאכיפת עבירות חניה הפוגעות בבטיחות משתמשי הדרך ובזרימת התנועה.</p>
-      <div class="q"><p>"מיזם חניות האקספרס מביא לידי ביטוי את תפיסת השירות העירונית שלנו, המשלבת חדשנות, ניהול יעיל של המרחב הציבורי ומענה לצורכי התושבים והעסקים. באמצעות הגדלת תחלופת כלי הרכב, אנו מאפשרים ליותר תושבים נגישות למרכז העיר ומסייעים לבעלי העסקים להגדיל את מעגל הלקוחות שלהם".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
-    </div>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg cats" data-id="cats" data-t="350 חתולים בחצי שנה" style="--fs:19.29px;--c:var(--cyan);--kc:var(--ink)">
+<div class="pad">
+<div class="rh"><i>השירות הווטרינרי ואגף שפ"ע</i></div>
+<h1 class="h">350 חתולים בחצי שנה: מבצע העיקור הושלם</h1>
+<div class="float" style="--fw:14em;margin-top:.7em"><img src="assets/cats.jpg" alt="350 חתולים בחצי שנה"></div>
+<div class="stat" style="margin-top:.7em"><b>350</b><span>חתולי רחוב עוקרו במבצע שנמשך כחצי שנה</span></div>
+<p class="dc">העירייה, באמצעות השירות הווטרינרי ואגף שפ"ע, השלימה מבצע נרחב לעיקור חתולי רחוב. המבצע הוא חלק ממדיניות לקידום רווחת בעלי החיים, שמירה על בריאות הציבור ואיזון בין אוכלוסיית החתולים לסביבה העירונית.</p>
+<p>עיקור הוא אמצעי יעיל והומני לצמצום התרבות, להפחתת סבל, למניעת נטישת גורים ולצמצום מטרדי רעש וריח.</p>
+<div class="q clear"><p>"עיקור חתולי רחוב הוא אחד הכלים היעילים ביותר לניהול אחראי של אוכלוסיית החתולים. הוא תורם לבריאותם ולרווחתם ומאפשר חיים משותפים טובים יותר לצד התושבים".</p><cite>הווטרינר העירוני, ד"ר עידו שיאון</cite></div>
+<div class="q"><p>"אנו משלבים שמירה על ניקיון המרחב הציבורי, בריאות התושבים ורווחת בעלי החיים, ונמשיך לפעול באופן מקצועי ואחראי".</p><cite>מנהל אגף שפ"ע, אריה וגנר</cite></div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg biz1" data-id="biz" data-t="BIZבעיר הושק">
-  <div class="wide"><img src="assets/biz.jpg" alt="כנס ההשקה של BIZבעיר"></div>
-  <div class="body">
-    <span class="kick">מינהלת העסקים והצמיחה</span>
-    <h1 class="h">מחברים עסקים, יוצרים הזדמנויות: BIZבעיר הושק</h1>
-    <p style="margin-top:8px">מועדון העסקים והנטוורקינג החדש הושק בכנס חגיגי ביוזמת מינהלת העסקים והצמיחה, במעמד מנכ"לית העירייה, נוגה נחום-דהאן, ומנהלת המינהלת, נעמי אלדס, ובהשתתפות בעלי ובעלות עסקים מהקהילה העסקית המקומית.</p>
-    <p>המועדון נועד ליצור קהילה עסקית פעילה ותומכת: מפגשי נטוורקינג, הרצאות, סדנאות מקצועיות ופעילויות העשרה, לצד חיבורים ושיתופי פעולה בין עסקים מתחומים שונים.</p>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg dogs" data-id="dogs" data-t="לא שוכחים שקית" style="--fs:16.16px;--c:var(--navy);--kc:#fff">
+<div class="pad">
+<div class="bleed"><img src="assets/dogs.jpg" alt="פקחים בסיורים בגנים וברחובות"></div>
+<div class="rh"><i>אגף הביטחון והחירום</i></div>
+<h1 class="h" style="font-size:2.2em">ממשיכים לאכוף: מבצע נגד צואת כלבים</h1>
+<p class="dc" style="margin-top:.5em">פקחי סיירת האכיפה העירונית יצאו עם פקחי השיטור המקומי למבצע אכיפה נוסף: סיורים גלויים וסמויים בגנים, בפארקים, ברחובות ובמוקדים שעליהם התקבלו דיווחים. נרשמו דו"חות לבעלי כלבים שלא אספו אחרי כלביהם.</p>
+<p>זה לא מבצע חד-פעמי: האכיפה היא חלק מתוכנית עבודה שבועית וסדורה, ותימשך באופן קבוע.</p>
+<div class="pull">יוצאים לטייל עם הכלב? לא שוכחים שקית!<small>נתקלתם במפגע? המוקד העירוני 106, זמין 24/7</small></div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg biz2" data-t="BIZבעיר – המשך">
-  <div class="pad">
-    <span class="kick">ארבע יוזמות, מעטפת אחת</span>
-    <div class="inits">
-      <div><b>Shops בעיר</b>מועדון ההטבות העירוני: הנחות לתושבים בעסקים מקומיים</div>
-      <div><b>Space בעיר</b>מתחם עבודה משותף, חדרי ישיבות ומרחב למפגשים עסקיים</div>
-      <div><b>BIZבעיר</b>מועדון העסקים והנטוורקינג: מפגשים, הרצאות וסדנאות</div>
-      <div><b>חמישי מקומי</b>מפגשים בעסקים מקומיים, עם האנשים והסיפורים שמאחוריהם</div>
-    </div>
-    <p>באמצעות שילוב היוזמות, המינהלת פועלת ליצירת מעטפת עירונית המחברת בין פיתוח עסקי, חיזוק הקהילה, כלים מקצועיים ועידוד צריכה מקומית. המטרה היא לא רק לסייע לכל עסק להתפתח, אלא גם ליצור רשת של קשרים והזדמנויות שתתרום לחוסנה הכלכלי של העיר כולה.</p>
-    <div class="q"><p>"העסקים המקומיים הם חלק בלתי נפרד מהחוסן הכלכלי והקהילתי שלנו, וכשהם מצליחים, העיר כולה מרוויחה. השקת BIZבעיר היא נדבך חשוב נוסף במהלך שמטרתו לאפשר לעסקים לצמוח, להתפתח ולהיות שותפים לעתידה הכלכלי של טירת כרמל".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
-    <div class="q"><p>"BIZבעיר הוא הרבה יותר ממועדון נטוורקינג, הוא בית מקצועי לעסקים המקומיים. לצד Shops בעיר, Space בעיר ויוזמת חמישי מקומי, אנחנו יוצרים הזדמנויות שמחברות בין בעלי עסקים, תושבים ויזמים. המטרה שלנו היא להפוך כל מפגש להזדמנות וכל עסק מקומי לחלק מקהילה עסקית חזקה ומשגשגת".</p><cite>מנהלת מינהלת העסקים והצמיחה, נעמי אלדס</cite></div>
-    <div class="info"><b>להצטרפות למועדון</b>בעלי ובעלות עסקים בטירת כרמל מוזמנים להצטרף דרך אתר העירייה לתשלומים (paykal.co.il/tiratcarmel).</div>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg women" data-id="women" data-t="לא שותקים, לא מתעלמים" style="--fs:20.28px;--c:#7B2D9B;--kc:#fff">
+<div class="pad">
+<div class="rh"><i>25 בנובמבר</i></div>
+<h1 class="h">לא שותקים, לא מתעלמים</h1>
+<p class="dek">העירייה התגייסה למאבק באלימות כלפי נשים בשורת פעילויות להעלאת המודעות</p>
+<div class="side" style="--fw:14em"><div>
+<p class="dc">ברחבי העיר הוצבו שלטי חוצות עם המסר "לא שותקים, לא מתעלמים", וגשר המיתרים הואר בסגול כאות הזדהות וסולידריות.</p>
+<p>בספרייה העירונית התקיים ערב קהילתי: תערוכת פוסטרים של בני נוער וכיתות הוותיקים מדרכא שיפמן ודרכא אריאל, סדנאות הגנה עצמית, והקרנת "יצאתי בשש" עם הבמאית ליבי קסל. הכנסות דוכן המאפים נתרמו למקלט לנשים נפגעות אלימות ולילדיהן.</p>
+</div><div class="fig"><img src="assets/women-poster.jpg" alt="לא שותקים. לא מתעלמים."></div></div>
+<div class="q"><p>"המאבק באלימות כלפי נשים אינו מסתכם ביום אחד בשנה, אלא מחייב עשייה מתמשכת, חינוך, הסברה ושיתוף פעולה בין כלל הגורמים".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
+<p class="motto">לא שותקים. לא מתעלמים. יחד יוצרים שינוי.</p></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg darca" data-id="darca" data-t="דרכא שיפמן זכה בפרס החינוך המחוזי">
-  <div class="pad">
-    <span class="kick">חינוך</span>
-    <h1 class="h">גאווה עירונית: דרכא שיפמן זכה בפרס החינוך המחוזי</h1>
-    <p class="dek">בית הספר זכה בפרס למוסד חינוכי מצטיין לשנת הלימודים תשפ"ו, מטעם משרד החינוך – מחוז חיפה</p>
-    <div class="fig"><img src="assets/darca.jpg" alt="בית הספר דרכא שיפמן זכה בפרס החינוך המחוזי"></div>
-    <p>הפרס הוענק כהוקרה על עשייה חינוכית ייחודית, קידום מצוינות והישגים לימודיים, טיפוח ערכים חברתיים, יזמות וחדשנות פדגוגית, לצד מחויבות מתמשכת להתפתחותם האישית והערכית של התלמידות והתלמידים.</p>
-    <p>הזכייה משקפת את העבודה החינוכית המקצועית והמסורה הנעשית בבית הספר, ואת המחויבות המשותפת לקידום חינוך איכותי, ערכי ומשמעותי.</p>
-    <p>העירייה מודה לרשת דרכא, שצועדת יד ביד עם העיר בשותפות אמיתית ובמחויבות לחינוך ילדות וילדי טירת כרמל, ולהורי התלמידים על האמון, המעורבות והתמיכה לאורך הדרך.</p>
-    <p class="close"><b>ברכות חמות להנהלת בית הספר, לצוותי החינוך וההוראה, לתלמידות ולתלמידים, להורים ולכל קהילת בית הספר.</b></p>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg aw" data-id="aw" data-t="חודש המודעות" style="--fs:20.53px;--c:#6A2C9E;--kc:#fff">
+<div class="pad">
+<div class="rh"><i>אגף הרווחה והשירותים החברתיים</i></div>
+<h1 class="h">חודש המודעות: פגשתם כבר את הדמויות שלנו?</h1>
+<div class="float" style="--fw:15em;margin-top:.7em"><div class="vid" style="aspect-ratio:1"><video src="assets/awareness.mp4" poster="assets/awareness.jpg" controls playsinline preload="none"></video></div></div>
+<p class="dc" style="margin-top:.7em">לרגל חודש המודעות לזכויות אנשים עם מוגבלות, צוות מוגבלויות באגף הרווחה מזמין את כולנו לדבר אחד פשוט: לשים לב.</p>
+<p>ברחבי העיר מחכות דמויות בגודל טבעי, וכל אחת מייצגת מוגבלות או מצב התפתחותי אחר. כל דמות מזמינה לעצור, להכיר חוויות שונות משלנו ולחשוב איך מקדמים נגישות, הכלה ושייכות.</p>
+<ol class="steps"><li>פוגשים דמות ברחבי העיר</li><li>מצטלמים, מעלים לפייסבוק או לאינסטגרם ומתייגים את העירייה</li><li>סורקים את קוד ה־QR שעל הדמות</li><li>עונים על 3 שאלות ונכנסים להגרלה</li></ol>
+<div class="sig">אגף הרווחה והשירותים החברתיים | צוות מוגבלויות</div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg parks" data-id="parks" data-t="הגנים מתחדשים">
-  <div class="pad">
-    <span class="kick">אגף שפ"ע</span>
-    <h1 class="h">הגנים מתחדשים</h1>
-    <p class="dek">העבודות לשדרוג גן הפיל החלו, ובגן האלה קם מתחם כושר חדש</p>
-    <div class="grid">
-      <div>
-        <p>העירייה ממשיכה להשקיע בשדרוג המרחב הציבורי ובשיפור איכות החיים של התושבות והתושבים ברחבי העיר.</p>
-        <div class="info"><b>גן הפיל</b>רחוב ששת הימים פינת כ"ג יורדי הסירה. עבודות השדרוג החלו בימים אלה.</div>
-        <div class="info"><b>גן האלה</b>רחוב האלה. העבודות להקמת מתחם כושר חדש החלו לפני כחודש.</div>
-        <p>העבודות הן חלק ממהלך עירוני רחב לשדרוג, חידוש והקמת גנים ומרחבים ציבוריים, תוך התאמתם לצורכי התושבים ושיפור חזות העיר.</p>
-        <p>במהלך 2027 צפויה תוכנית שדרוג הגנים להתרחב למוקדים נוספים, בדגש על השכונות הוותיקות, כדי ליצור מרחבים איכותיים ונעימים לפנאי, לספורט ולבילוי משפחתי.</p>
-      </div>
-      <div><div class="vid"><video src="assets/parks.mp4" poster="assets/parks.jpg" controls playsinline preload="none"></video></div><div class="cap">צפו: העבודות בגנים</div></div>
-    </div>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg honor" data-id="honor" data-t="שבוע ההוקרה" style="--fs:20.04px;--c:var(--deep);--kc:#fff">
+<div class="pad">
+<div class="rh"><i>קהילה</i></div>
+<h1 class="h">מצדיעים לגיבורים: שבוע ההוקרה לפצועי צה"ל ולנפגעי פעולות האיבה</h1>
+<div class="side" style="--fw:14em;margin-top:.7em"><div>
+<p class="dc">העירייה, בשיתוף מתנ"ס טירת כרמל, ציינה את שבוע ההוקרה, המוקדש לגבורתם, להקרבתם ולהתמודדותם היומיומית של הפצועים והנפגעים, ולהוקרת בני משפחותיהם.</p>
+<div class="info"><b>"המילה שלא אמרתי"</b>בבית לזרוס התקיים מפגש עם איתן מור, ששב לאחר 738 ימים בשבי חמאס.</div>
+<div class="info"><b>ערכות הוקרה</b>חולקו במזכירות המתנ"ס בימים 23–26 בנובמבר.</div>
+</div><div class="fig"><img src="assets/honor-poster.jpg" alt="שבוע ההוקרה"></div></div>
+<div class="q"><p>"מאחורי כל פצוע ונפגע נמצאת משפחה שלמה שמתמודדת, תומכת ומחזקת. חשוב לנו להזכיר לכל אחת ואחד מהם שהם אינם לבד".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg cats" data-id="cats" data-t="350 חתולים בחצי שנה">
-  <div class="pad">
-    <span class="kick">השירות הווטרינרי ואגף שפ"ע</span>
-    <h1 class="h">350 חתולים בחצי שנה: מבצע העיקור הושלם</h1>
-    <div class="fig" style="margin-top:10px"><img src="assets/cats.jpg" alt="350 חתולים בחצי שנה"></div>
-    <div class="stat" style="margin-top:10px"><b>350</b><span>חתולי רחוב עוקרו במבצע שנמשך כחצי שנה</span></div>
-    <p>העירייה, באמצעות השירות הווטרינרי העירוני ואגף שפ"ע, השלימה מבצע נרחב לעיקור חתולי רחוב ברחבי העיר. המבצע הוא חלק ממדיניות העירייה לקידום רווחת בעלי החיים, שמירה על בריאות הציבור ויצירת איזון בין אוכלוסיית חתולי הרחוב לסביבה העירונית.</p>
-    <p>עיקור הוא אמצעי יעיל והומני לצמצום התרבות בלתי מבוקרת, להפחתת סבלם של בעלי החיים, למניעת נטישת גורים ולצמצום מטרדי רעש וריח.</p>
-    <div class="q" style="clear:both"><p>"עיקור חתולי רחוב הוא אחד הכלים המרכזיים והיעילים ביותר לניהול אחראי של אוכלוסיית החתולים בעיר. מעבר לצמצום ההתרבות, מדובר בפעולה שתורמת לבריאותם ולרווחתם של בעלי החיים ומאפשרת חיים משותפים טובים יותר לצד התושבים".</p><cite>הווטרינר העירוני, ד"ר עידו שיאון</cite></div>
-    <div class="q"><p>"מבצע העיקור הוא חלק ממכלול הפעולות שאנו מקדמים לשיפור איכות החיים והסביבה. אנו משלבים שמירה על ניקיון המרחב הציבורי, בריאות התושבים ורווחת בעלי החיים, ונמשיך לפעול באופן מקצועי ואחראי".</p><cite>מנהל אגף שפ"ע, אריה וגנר</cite></div>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg dec dark" data-id="dec" data-t="לאן יוצאים בדצמבר" style="--fs:19.23px;--c:#E0247E;--kc:#fff">
+<div class="pad">
+<div class="bleed"><img src="assets/december.jpg" alt="לוח אירועים דצמבר 2026"></div>
+<div class="rh"><i>מתנ"ס טירת כרמל</i></div>
+<h1 class="h">חנוכה בטירת כרמל: <em>לאן יוצאים בדצמבר?</em></h1>
+<p style="margin-top:.6em">בין נר ראשון לנר שמיני, וגם בהמשך החודש: מופעי אורות חנוכה, פעילויות לילדים בחופשה, "חמישי משפחתי" וחגיגות נוביגוד. ליד כל אירוע בלוח: תאריך, שעה, מיקום, עלות והרשמה.</p>
+<div class="tags"><div><b>ענן על מקל</b>מופע לכל המשפחה</div><div><b>אתגר האלוף</b>לילדים בחופשה</div><div><b>חמישי משפחתי</b>מפגשים לכל המשפחה</div><div><b>נוביגוד</b>חגיגות סוף השנה</div></div>
+<a class="cta" href="https://matnastc.co.il/לוח-אירועים-דצמבר-2026/" target="_blank" rel="noopener">ללוח האירועים המלא</a></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg women" data-id="women" data-t="לא שותקים, לא מתעלמים">
-  <div class="pad">
-    <span class="kick">25 בנובמבר</span>
-    <h1 class="h">לא שותקים, לא מתעלמים: מתגייסים למאבק באלימות כלפי נשים</h1>
-    <div class="grid" style="margin-top:12px">
-      <div>
-        <p>לרגל היום הבינלאומי למאבק באלימות כלפי נשים, יצאה העירייה בשורת פעילויות להעלאת המודעות ולהעברת מסר ברור: לאלימות אין מקום בחברה שלנו.</p>
-        <p>ברחבי העיר הוצבו שלטי חוצות עם המסר "לא שותקים, לא מתעלמים", וגשר המיתרים הואר בסגול כאות הזדהות וסולידריות.</p>
-        <p>ביום חמישי (26.11) התקיים בספרייה העירונית ערב קהילתי: תערוכת פוסטרים של בני ובנות נוער וכיתות הוותיקים מדרכא שיפמן ודרכא אריאל, סדנאות הגנה עצמית לנערות ולנשים, והקרנת הסרט "יצאתי בשש" ושיח עם הבמאית ליבי קסל. הכנסות דוכן המאפים נתרמו למקלט לנשים נפגעות אלימות ולילדיהן.</p>
-      </div>
-      <div class="fig"><img src="assets/women-poster.jpg" alt="לא שותקים. לא מתעלמים."></div>
-    </div>
-    <div class="q"><p>"המאבק באלימות כלפי נשים אינו מסתכם ביום אחד בשנה, אלא מחייב עשייה מתמשכת, חינוך, הסברה ושיתוף פעולה בין כלל הגורמים העירוניים והקהילתיים. החיבור בין בני ובנות הנוער, האזרחים הוותיקים והקהילה כולה מבטא את האחריות המשותפת שלנו ליצירת שינוי".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
-    <p class="motto">לא שותקים. לא מתעלמים. יחד יוצרים שינוי.</p>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg hanu dark" data-id="hanu" data-t="חג חנוכה שמח">
+<img src="assets/hanukkah.jpg" alt="חג חנוכה שמח" style="display:block;width:600px;height:600px">
+<div class="msg"><h2>חג אורים שמח</h2><p>לכל עובדות ועובדי עיריית טירת כרמל ולבני משפחותיכם</p></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg aw" data-id="aw" data-t="חודש המודעות">
-  <div class="pad">
-    <span class="kick">אגף הרווחה והשירותים החברתיים</span>
-    <h1 class="h">חודש המודעות: פגשתם כבר את הדמויות שלנו?</h1>
-    <div class="vid" style="margin-top:12px"><video src="assets/awareness.mp4" poster="assets/awareness.jpg" controls playsinline preload="none"></video></div>
-    <p style="margin-top:12px">לרגל חודש המודעות לזכויות אנשים עם מוגבלות, צוות מוגבלויות באגף הרווחה מזמין את כולנו לדבר אחד פשוט: לשים לב.</p>
-    <p>ברחבי העיר מחכות דמויות בגודל טבעי, וכל אחת מהן מייצגת מוגבלות או מצב התפתחותי אחר. כל דמות מזמינה אותנו לעצור לרגע, להכיר חוויות שונות משלנו ולחשוב יחד איך מקדמים נגישות, הכלה ותחושת שייכות בטירת כרמל.</p>
-    <ol class="steps">
-      <li>פוגשים אחת מהדמויות ברחבי העיר</li>
-      <li>מצטלמים איתה ומעלים לפייסבוק או לאינסטגרם, עם תיוג של עיריית טירת כרמל</li>
-      <li>סורקים את קוד ה־QR שעל הדמות</li>
-      <li>עונים על 3 שאלות, שולחים ונכנסים להגרלת הפרסים</li>
-    </ol>
-    <div class="sig">אגף הרווחה והשירותים החברתיים | צוות מוגבלויות</div>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
+<section class="pg back dark" data-id="back" data-t="שער אחורי">
+<div class="in"><div class="card"><img src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
+<div><h2>סביבה טובה בין כרמל לים</h2><div class="sub">מידעון פנימי · מחלקת דוברות והסברה</div></div>
+<div class="arcs3"><i></i><i></i><i></i></div>
+<div class="row"><div><b>106</b>המוקד העירוני, 24/7</div><div><b>elada@tirat-carmel.muni.il</b>עדכונים לגיליון הבא</div></div>
+<div class="note">יש לכם עשייה שכדאי שכולם יכירו? שלחו לנו</div></div>
+<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-
-<section class="pg honor" data-id="honor" data-t="שבוע ההוקרה">
-  <div class="pad">
-    <span class="kick">קהילה</span>
-    <h1 class="h">טירת כרמל מצדיעה לגיבורים: שבוע ההוקרה לפצועי צה"ל ולנפגעי פעולות האיבה</h1>
-    <div class="grid" style="margin-top:12px">
-      <div>
-        <p>העירייה, בשיתוף מתנ"ס טירת כרמל, ציינה את שבוע ההוקרה, המוקדש להכרה בגבורתם, בהקרבתם ובהתמודדותם היומיומית של הפצועים והנפגעים, ולהוקרת בני משפחותיהם.</p>
-        <div class="info"><b>"המילה שלא אמרתי"</b>ביום ראשון (22.11) התקיים בבית לזרוס מפגש עם איתן מור, ששב לישראל לאחר 738 ימים בשבי חמאס, ושיתף את סיפורו האישי.</div>
-        <div class="info"><b>ערכות הוקרה</b>בימים 23–26 בנובמבר חולקו במזכירות המתנ"ס ערכות הוקרה לפצועי צה"ל ולנפגעי פעולות האיבה.</div>
-      </div>
-      <div class="fig"><img src="assets/honor-poster.jpg" alt="שבוע ההוקרה לפצועי צה&quot;ל ונפגעי פעולות האיבה"></div>
-    </div>
-    <div class="q"><p>"מאחורי כל פצוע ונפגע נמצאת משפחה שלמה שמתמודדת, תומכת ומחזקת. חשוב לנו לייצר מרחבים של הקשבה, חיבור ותמיכה, ולהזכיר לכל אחת ואחד מהם שהם אינם לבד".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-
-<section class="pg dec" data-id="dec" data-t="לאן יוצאים בדצמבר">
-  <div class="wide"><img src="assets/december.jpg" alt="לוח אירועים דצמבר 2026"></div>
-  <div class="body">
-    <span class="kick">מתנ"ס טירת כרמל</span>
-    <h1 class="h">חנוכה בטירת כרמל: <em>לאן יוצאים בדצמבר?</em></h1>
-    <p style="margin-top:10px">בין נר ראשון לנר שמיני, וגם בהמשך החודש, מחכים ברחבי העיר מופעי אורות חנוכה, פעילויות לילדים בחופשה, מפגשי "חמישי משפחתי" וחגיגות נוביגוד. ליד כל אירוע בלוח: תאריך, שעה, מיקום, עלות ופרטי הרשמה.</p>
-    <div class="tags">
-      <div><b>ענן על מקל</b>מופע לכל המשפחה</div>
-      <div><b>אתגר האלוף</b>לילדים בחופשה</div>
-      <div><b>חמישי משפחתי</b>מפגשים לכל המשפחה</div>
-      <div><b>נוביגוד</b>חגיגות סוף השנה</div>
-    </div>
-    <a class="cta" href="https://matnastc.co.il/לוח-אירועים-דצמבר-2026/" target="_blank" rel="noopener">ללוח האירועים המלא</a>
-  </div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-
-<section class="pg hanu" data-id="hanu" data-t="חג חנוכה שמח">
-  <div class="fig" style="padding:0 30px"><img src="assets/hanukkah.jpg" alt="חג חנוכה שמח" style="border-radius:16px"></div>
-  <div class="msg"><h2>חג אורים שמח</h2><p>לכל עובדות ועובדי עיריית טירת כרמל ולבני משפחותיכם</p></div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-
-<section class="pg back" data-id="back" data-t="שער אחורי">
-  <div class="card"><img src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
-  <div class="info2">
-    <h2>סביבה טובה בין כרמל לים</h2>
-    <p>מידעון פנימי · מחלקת דוברות והסברה</p>
-    <div class="row">
-      <div><b>106</b>המוקד העירוני, 24/7</div>
-      <div><b>elada@tirat-carmel.muni.il</b>עדכונים לגיליון הבא</div>
-    </div>
-  </div>
-  <div class="note">יש לכם עשייה שכדאי שכולם יכירו? שלחו לנו</div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-
 </div>
 
 <script>
