@@ -1,0 +1,109 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:A;font-weight:300;src:url(assets/assistant-hebrew-300-normal.woff2),url(assets/assistant-latin-300-normal.woff2)}
+@font-face{font-family:A;font-weight:400;src:url(assets/assistant-hebrew-400-normal.woff2),url(assets/assistant-latin-400-normal.woff2)}
+@font-face{font-family:A;font-weight:700;src:url(assets/assistant-hebrew-700-normal.woff2),url(assets/assistant-latin-700-normal.woff2)}
+@font-face{font-family:A;font-weight:800;src:url(assets/assistant-hebrew-800-normal.woff2),url(assets/assistant-latin-800-normal.woff2)}
+:root{--cyan:#00BFDD;--yellow:#F5BD17;--lime:#BFD330;--blue:#00A8CB;--navy:#005589;--ink:#1D1D1B;--muted:#6F6F6E;--soft:#F3F8FB;--orange:#FF4E00}
+*{box-sizing:border-box}body{margin:0}
+.c{position:relative;width:800px;height:1131px;overflow:hidden;background:#fff;color:var(--ink);font:300 15px/1.45 A,sans-serif}
+.top{position:absolute;top:0;left:0;right:0;height:210px;background:var(--navy)}
+.lz{position:absolute;top:0;left:0;width:240px;height:156px;background:#fff;border-bottom-right-radius:100% 100%;box-shadow:11px 11px 0 0 var(--cyan);padding:16px 62px 44px 18px;z-index:3}
+.lz img{width:100%;display:block}
+.mast{position:absolute;top:14px;right:36px;left:290px;color:#fff;text-align:right}
+.mast .t{font-size:138px;font-weight:800;line-height:.86;letter-spacing:-4px}
+.mast .s{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:18px;font-weight:700}
+.mast .s span{color:var(--yellow)}
+.mast .s em{font-style:normal;background:var(--yellow);color:var(--ink);font-size:14px;padding:3px 12px;border-radius:12px}
+.stripe{position:absolute;top:210px;left:0;right:0;height:8px;display:grid;grid-template-columns:3fr 1fr 1fr}
+.stripe i{background:var(--cyan)}.stripe i:nth-child(2){background:var(--lime)}.stripe i:nth-child(3){background:var(--yellow)}
+.letter{position:absolute;top:244px;right:36px;left:36px;background:var(--soft);border-radius:20px;padding:22px 30px 20px;border-right:8px solid var(--cyan)}
+.letter .k{font-size:14px;font-weight:800;color:var(--navy);display:flex;align-items:center;gap:10px}
+.letter .k i{font-style:normal;background:var(--cyan);color:var(--ink);padding:2px 12px;border-radius:12px}
+.letter h2{font-size:34px;font-weight:800;color:var(--navy);margin:6px 0 8px;line-height:1}
+.letter p{margin:0 0 8px;font-size:16.5px;line-height:1.5}
+.letter .sig{font-weight:800;color:var(--navy);font-size:17px;margin-top:4px}
+.letter .sig span{font-weight:400;color:var(--muted);font-size:14.5px;margin-right:6px}
+.qm{position:absolute;top:8px;left:26px;font-size:110px;font-weight:800;line-height:1;color:var(--cyan);opacity:.35}
+.topics{position:absolute;top:656px;right:36px;left:36px}
+.topics .k{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--navy);margin-bottom:10px}
+.topics .k:after{content:"";flex:1;height:3px;background:var(--yellow);border-radius:2px}
+.topics .k i{font-style:normal;background:var(--yellow);color:var(--ink);padding:3px 12px;border-radius:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;column-gap:26px}
+.it{display:grid;grid-template-columns:auto 1fr;gap:11px;align-items:center;padding:6px 0;border-bottom:1px solid #e3e9ed;height:56px}
+.it img{height:46px;width:auto;max-width:82px;border-radius:6px;display:block}
+.it b{display:block;font-size:15.5px;font-weight:800;color:var(--navy);line-height:1.1}
+.it span{display:block;font-size:12.5px;color:var(--muted);line-height:1.25;margin-top:1px}
+.bot{position:absolute;left:0;right:0;bottom:40px;height:0}
+.qrbox{position:absolute;bottom:52px;left:36px;right:36px;height:90px;background:var(--navy);border-radius:18px;display:flex;align-items:center;gap:20px;padding:0 22px;color:#fff}
+.qrbox img{height:72px;width:72px;border-radius:8px;background:#fff;padding:3px}
+.qrbox b{display:block;font-size:24px;font-weight:800;line-height:1.1}
+.qrbox span{font-size:15px;color:var(--cyan);font-weight:700;direction:ltr;display:inline-block}
+.qrbox .n{margin-right:auto;text-align:center;border-right:1px solid rgba(255,255,255,.3);padding-right:20px}
+.qrbox .n b{font-size:34px;color:var(--yellow)}
+.qrbox .n small{font-size:12.5px}
+.foot{position:absolute;bottom:0;left:0;right:0;height:40px;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--muted);border-top:1px solid #e6e6e6}
+
+.letter{top:238px;padding:18px 26px 16px}
+.letter h2{font-size:30px;margin:4px 0 10px}
+.letter .body{columns:2;column-gap:24px;column-rule:1px solid #d6e3ea}
+.letter p{font-size:14.2px;line-height:1.45;margin:0 0 6px}
+.letter .sig{font-size:16px}
+.grid{grid-template-columns:1fr 1fr 1fr;column-gap:16px}
+.it{height:54px;gap:8px}
+.it img{height:40px;max-width:64px}
+.it b{font-size:13.5px}
+.it span{font-size:11.5px}
+.qrbox{height:80px;bottom:52px}
+.qrbox img{height:64px;width:64px}
+.qrbox b{font-size:21px}
+.qrbox .n b{font-size:30px}
+.letter .sig{break-inside:avoid;margin-top:10px}
+</style></head><body>
+<div class="c">
+  <div class="top"></div>
+  <div class="lz"><img src="assets/logo.png" alt="עיריית טירת כרמל"></div>
+  <div class="mast"><div class="t">מידעון</div><div class="s"><span>פנימי · עדכוני העירייה לעובדות ולעובדים</span><em>4.12.2026</em></div></div>
+  <div class="stripe"><i></i><i></i><i></i></div>
+
+  <div class="letter">
+    <div class="qm">”</div>
+    <div class="k"><i>דבר המנכ"לית</i></div>
+    <h2>מאירים את העשייה, מחזקים את השותפות</h2>
+<div class="body">
+    <p>עובדות ועובדים, מנהלות ומנהלים יקרים,</p>
+    <p>בחרנו להשיק את המידעון העירוני הראשון שלנו דווקא בחג החנוכה, חג האור, מתוך רצון להאיר את העשייה הרבה המתרחשת מדי יום ברחבי העיר ובין כותלי העירייה.</p>
+    <p>בשגרת העבודה העמוסה, לא תמיד אנחנו מצליחים להכיר את העשייה המתקיימת מעבר למחלקה או לאגף שלנו, לעצור לרגע, להתבונן בתמונה הרחבה ולהעריך את מה שאנחנו מצליחים לעשות יחד.</p>
+    <p>רק בשבועיים האחרונים קיבלנו ציון 96 במדדי רישוי העסקים, תרגלנו רעידת אדמה עם פיקוד העורף, השקנו את חניות האקספרס ואת מועדון BIZ בעיר, פתחנו את העירייה לבני הנוער, שדרגנו גנים והוקרנו את פצועי צה״ל ונפגעי פעולות האיבה.</p>
+    <p>מאחורי כל הישג כזה עומדים אנשים. עובדות ועובדים שמגיעים מדי בוקר עם תחושת אחריות, מקצועיות ומחויבות לעיר ולתושביה.</p>
+    <p>המידעון הזה נועד לתת מקום לאנשים ולעשייה, לחזק את החיבור בינינו, לעודד למידה הדדית ולבסס תרבות ארגונית של שיתוף, שותפות וגאווה.</p>
+    <p>אני מאמינה שככל שנכיר טוב יותר את העשייה של עמיתינו, כך נוכל לפעול טוב יותר כארגון אחד, הפועל למען מטרה משותפת.</p>
+    <p>תודה לכל אחת ואחד מכם על העשייה, על המסירות ועל האור שאתם מביאים איתכם לעבודה מדי יום.</p>
+    <p>חג אורים שמח לכם ולבני משפחותיכם,</p>
+    <div class="sig">נוגה נחום-דהאן<span>מנכ״לית עיריית טירת כרמל</span></div>
+    </div>
+  </div>
+
+  <div class="topics">
+    <div class="k"><i>בגיליון</i></div>
+    <div class="grid">
+      <div class="it"><img src="assets/emergency.jpg" alt=""><div><b>מתרגלים רעידת אדמה</b><span>תרגיל נפתי עם פיקוד העורף</span></div></div>
+      <div class="it"><img src="assets/lic-team.jpg" alt=""><div><b>רישיון למצוינות: 96</b><span>ציון במדדי רישוי העסקים</span></div></div>
+      <div class="it"><img src="assets/youth-meeting.jpg" alt=""><div><b>ליום אחד, הנוער בשלטון</b><span>יום חילופי שלטון בעירייה</span></div></div>
+      <div class="it"><img src="assets/zuz.jpg" alt=""><div><b>חניות האקספרס יצאו לדרך</b><span>30 דקות חניה ברחוב הרצל</span></div></div>
+      <div class="it"><img src="assets/biz.jpg" alt=""><div><b>BIZבעיר הושק</b><span>מועדון העסקים העירוני</span></div></div>
+      <div class="it"><img src="assets/darca.jpg" alt=""><div><b>פרס חינוך לדרכא שיפמן</b><span>פרס החינוך המחוזי תשפ"ו</span></div></div>
+      <div class="it"><img src="assets/parks.jpg" alt=""><div><b>הגנים מתחדשים</b><span>גן הפיל וגן האלה</span></div></div>
+      <div class="it"><img src="assets/cats.jpg" alt=""><div><b>350 חתולים בחצי שנה</b><span>מבצע העיקור הושלם</span></div></div>
+      <div class="it"><img src="assets/dogs.jpg" alt=""><div><b>לא שוכחים שקית</b><span>אכיפה נגד צואת כלבים</span></div></div>
+      <div class="it"><img src="assets/women-poster.jpg" alt=""><div><b>לא שותקים, לא מתעלמים</b><span>המאבק באלימות כלפי נשים</span></div></div>
+      <div class="it"><img src="assets/awareness.jpg" alt=""><div><b>חודש המודעות</b><span>דמויות בגודל טבעי בעיר</span></div></div>
+      <div class="it"><img src="assets/honor-poster.jpg" alt=""><div><b>מצדיעים לגיבורים</b><span>שבוע ההוקרה לפצועים ולנפגעים</span></div></div>
+      <div class="it"><img src="assets/december.jpg" alt=""><div><b>לאן יוצאים בדצמבר?</b><span>לוח האירועים של המתנ"ס</span></div></div>
+      <div class="it"><img src="assets/hanukkah.jpg" alt=""><div><b>חג אורים שמח</b><span>לכל עובדות ועובדי העירייה</span></div></div>
+    </div>
+  </div>
+
+  <div class="qrbox"><img src="assets/qr.png" alt=""><div><b>למידעון המלא</b><span>meidaon-tirat-carmel.vercel.app</span></div><div class="n"><b>96</b><small>ציון רישוי עסקים</small></div><div class="n"><b>350</b><small>חתולים עוקרו</small></div></div>
+  <div class="foot">מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</div>
+</div></body></html>
