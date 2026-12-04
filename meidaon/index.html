@@ -266,6 +266,21 @@ a{color:inherit}
 .stack .fig+.fig{margin-top:8px}
 .clear{clear:both}
 .float img{display:block;width:100%;height:auto}.toc{--fs:15px!important}
+/* ---- 4-page edition ---- */
+.letter .pad{bottom:150px}
+.letter .h{font-size:2.7em}
+.letter .qm{font-size:5em;line-height:.6;color:var(--cyan);font-weight:800;height:.45em;margin-top:.2em}
+.letter .txt p{font-size:1.06em;line-height:1.5}
+.letter .sig{margin-top:.8em;font-size:1em;color:var(--navy);font-weight:800;line-height:1.3}
+.letter .sig span{display:block;font-weight:400;color:var(--muted);font-size:.9em}
+.news .h{font-size:2.2em}
+.brief{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:.42em 0;border-bottom:1px solid #e3e9ed;cursor:default}
+.brief:last-child{border:0}
+.brief img{height:var(--ih,6.4em);width:auto;max-width:13em;display:block;border-radius:8px}
+.brief small{display:inline-block;font-size:.72em;font-weight:800;padding:.1em .7em;border-radius:10px;background:var(--k,var(--cyan));color:var(--kc,var(--ink))}
+.brief h3{font-size:1.12em;color:var(--navy);margin:.2em 0 .15em}
+.brief p{margin:0;font-size:.9em;line-height:1.38}
+.brief a{color:var(--blue);font-weight:700}
 
 </style>
 </head>
@@ -290,225 +305,61 @@ a{color:inherit}
 <section class="pg cv" data-id="cover" data-t="שער">
   <div class="bk-city"><img src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
   <div class="mast"><div class="t">מידעון</div><div class="s"><span>פנימי · עדכוני העירייה לעובדות ולעובדים</span><em>4.12.2026</em></div></div>
-  <div class="ph" data-to="youth" style="top:180px;left:0;width:176.8px;height:314.4px"><img src="assets/youth-meeting.jpg" alt=""><div class="tag" style="top:10px;bottom:auto"><small>עמ' <b class="pn" data-to="youth" style="display:inline;font-size:10.5px;color:inherit"></b></small><b>הנוער<br>בשלטון</b></div></div>
-  <div class="ph" data-to="em" style="top:180px;left:180.8px;width:419.2px;height:314.4px"><img src="assets/emergency.jpg" alt=""><div class="tag lead-tag"><small>כתבת השער · עמ' <b class="pn" data-to="em" style="display:inline;font-size:12px;color:var(--yellow)"></b></small><b>מתרגלים חירום</b></div></div>
-  <div class="ph" data-to="biz" style="top:498.4px;left:0;width:313.9px;height:211.6px"><img src="assets/biz.jpg" alt=""><div class="tag"><small>עמ' <b class="pn" data-to="biz" style="display:inline;font-size:10.5px;color:inherit"></b></small><b>BIZבעיר: מחברים עסקים</b></div></div>
-  <div class="ph" data-to="zuz" style="top:498.4px;left:317.9px;width:282.1px;height:211.6px"><img src="assets/zuz.jpg" alt=""><div class="tag"><small>עמ' <b class="pn" data-to="zuz" style="display:inline;font-size:10.5px;color:inherit"></b></small><b>חונים, קונים, ממשיכים</b></div></div>
-  <div class="score" data-to="lic" style="left:112px;top:440px"><b>96</b><span>רישיון<br>למצוינות</span></div>
+  <div class="ph" data-to="news1" style="top:180px;left:0;width:176.8px;height:314.4px"><img src="assets/youth-meeting.jpg" alt=""><div class="tag" style="top:10px;bottom:auto"><small>עמ' <b class="pn" data-to="news1" style="display:inline;font-size:10.5px;color:inherit"></b></small><b>הנוער<br>בשלטון</b></div></div>
+  <div class="ph" data-to="news1" style="top:180px;left:180.8px;width:419.2px;height:314.4px"><img src="assets/emergency.jpg" alt=""><div class="tag lead-tag"><small>בגיליון · עמ' <b class="pn" data-to="news1" style="display:inline;font-size:12px;color:var(--yellow)"></b></small><b>מתרגלים חירום</b></div></div>
+  <div class="ph" data-to="news1" style="top:498.4px;left:0;width:313.9px;height:211.6px"><img src="assets/biz.jpg" alt=""><div class="tag"><small>עמ' <b class="pn" data-to="news1" style="display:inline;font-size:10.5px;color:inherit"></b></small><b>BIZבעיר: מחברים עסקים</b></div></div>
+  <div class="ph" data-to="news1" style="top:498.4px;left:317.9px;width:282.1px;height:211.6px"><img src="assets/zuz.jpg" alt=""><div class="tag"><small>עמ' <b class="pn" data-to="news1" style="display:inline;font-size:10.5px;color:inherit"></b></small><b>חונים, קונים, ממשיכים</b></div></div>
+  <div class="score" data-to="news1" style="left:112px;top:440px"><b>96</b><span>רישיון<br>למצוינות</span></div>
   <div class="lines">
-    <a data-to="darca" style="--c:var(--yellow)"><b class="pn" data-to="darca"></b><span>פרס חינוך לדרכא שיפמן</span></a>
-    <a data-to="parks" style="--c:var(--lime)"><b class="pn" data-to="parks"></b><span>הגנים מתחדשים</span></a>
-    <a data-to="cats" style="--c:var(--cyan)"><b class="pn" data-to="cats"></b><span>350 חתולים עוקרו</span></a>
-    <a data-to="honor" style="--c:var(--navy)"><b class="pn" data-to="honor"></b><span>מצדיעים לגיבורים</span></a>
+    <a data-to="news1" style="--c:var(--yellow)"><b class="pn" data-to="news1"></b><span>פרס חינוך לדרכא שיפמן</span></a>
+    <a data-to="news1" style="--c:var(--lime)"><b class="pn" data-to="news1"></b><span>הגנים מתחדשים</span></a>
+    <a data-to="news2" style="--c:var(--cyan)"><b class="pn" data-to="news2"></b><span>350 חתולים עוקרו</span></a>
+    <a data-to="news2" style="--c:var(--navy)"><b class="pn" data-to="news2"></b><span>מצדיעים לגיבורים</span></a>
   </div>
   <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-<section class="pg toc" data-id="toc" data-t="תוכן עניינים">
-  <div class="pad"><h1>בגיליון</h1><div class="intro">מה עשינו בשבועיים האחרונים, ומה קורה בעירייה בחודש הקרוב</div><ol><li><a data-to="lic"><span class="n pn" data-to="lic"></span><div><h3>רישיון למצוינות</h3><p>ציון 96 במדדי רישוי העסקים</p></div></a></li>
-<li><a data-to="youth"><span class="n pn" data-to="youth"></span><div><h3>יום חילופי שלטון</h3><p>מועצת הנוער ניהלה את העירייה</p></div></a></li>
-<li><a data-to="em"><span class="n pn" data-to="em"></span><div><h3>מתרגלים רעידת אדמה</h3><p>תרגיל נפתי במרכז ההפעלה</p></div></a></li>
-<li><a data-to="zuz"><span class="n pn" data-to="zuz"></span><div><h3>חניות האקספרס ZUZ</h3><p>30 דקות חניה ברחוב הרצל</p></div></a></li>
-<li><a data-to="biz"><span class="n pn" data-to="biz"></span><div><h3>BIZבעיר הושק</h3><p>מועדון העסקים העירוני</p></div></a></li>
-<li><a data-to="darca"><span class="n pn" data-to="darca"></span><div><h3>דרכא שיפמן זכה בפרס</h3><p>פרס החינוך המחוזי תשפ"ו</p></div></a></li>
-<li><a data-to="parks"><span class="n pn" data-to="parks"></span><div><h3>הגנים מתחדשים</h3><p>גן הפיל וגן האלה</p></div></a></li>
-<li><a data-to="cats"><span class="n pn" data-to="cats"></span><div><h3>350 חתולים בחצי שנה</h3><p>מבצע העיקור הושלם</p></div></a></li>
-<li><a data-to="dogs"><span class="n pn" data-to="dogs"></span><div><h3>לא שוכחים שקית</h3><p>אכיפה נגד צואת כלבים</p></div></a></li>
-<li><a data-to="women"><span class="n pn" data-to="women"></span><div><h3>לא שותקים, לא מתעלמים</h3><p>המאבק באלימות כלפי נשים</p></div></a></li>
-<li><a data-to="aw"><span class="n pn" data-to="aw"></span><div><h3>חודש המודעות</h3><p>הדמויות שברחבי העיר</p></div></a></li>
-<li><a data-to="honor"><span class="n pn" data-to="honor"></span><div><h3>שבוע ההוקרה</h3><p>לפצועים ולנפגעי האיבה</p></div></a></li>
-<li><a data-to="dec"><span class="n pn" data-to="dec"></span><div><h3>לאן יוצאים בדצמבר?</h3><p>לוח האירועים של המתנ"ס</p></div></a></li>
-<li><a data-to="hanu"><span class="n pn" data-to="hanu"></span><div><h3>חג אורים שמח</h3><p>ברכה לעובדות ולעובדים</p></div></a></li></ol></div>
-  <div class="nums"><div class="t">השבוע במספרים</div>
-    <div><b>96</b><span>ציון במדדי רישוי העסקים</span></div>
-    <div><b>350</b><span>חתולי רחוב עוקרו בחצי שנה</span></div>
-    <div><b>30</b><span>דקות בחניות האקספרס</span></div>
-    <div><b>7</b><span>תפקידים בכירים עברו לנוער</span></div></div>
-  <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg lic" data-id="lic" data-t="רישיון למצוינות" style="--fs:17.74px;--c:var(--cyan);--kc:var(--ink)">
+<section class="pg letter" data-id="letter" data-t="דבר המנכ&quot;לית" style="--fs:18.70px;--c:var(--cyan)">
 <div class="pad">
-<div class="rh"><i>רישוי עסקים</i></div>
-<h1 class="h">רישיון למצוינות</h1>
-<p class="dek">העירייה קיבלה ציון 96 במדדי רישוי העסקים של משרד הפנים, ותקבל מענק תמרוץ על העמידה ביעדים לשנת 2025</p>
-<div class="side" style="--fw:10.5em"><div>
-<p class="dc">עיריית טירת כרמל קיבלה ציון כולל של 96 מתוך 100 במדדי רישוי העסקים שקבע משרד הפנים לשנת 2025. בעקבות התוצאות, האגף הבכיר לרישוי עסקים במשרד הפנים העניק לעובדי מחלקת רישוי העסקים בעירייה מענק תמרוץ.</p>
-<p>הביקורות המוגברות שומרות על בטיחות הציבור ובריאותו ועל איכות החיים בעיר. המסלול המזורז מקצר את הזמן שבעל עסק מחכה לרישיון ומאפשר לו להתמקד בפיתוח העסק.</p>
-<div class="q"><p>"הציון משקף עבודה יומיומית ועקבית של הצוות, מול כל בעל עסק ובכל ביקורת. ההישג הזה שייך לצוות המחלקה, לגורמי הרישוי שעובדים איתנו בשיתוף פעולה ולבעלי העסקים שבחרו לפעול כחוק".</p><cite>מנהל מחלקת רישוי עסקים, שי מצא</cite></div>
-</div><div class="fig"><img src="assets/lic-team.jpg" alt="רישוי עסקים"></div></div>
-<div class="mets">
-<div><b>96.4</b>עסקים עם רישיון: גידול של 0.964% מול יעד של 1%</div>
-<div><b>100</b>ביקורות בעסקים: גידול של 2% מול יעד של שמירה על ההיקף</div>
-<div><b>91</b>מסלול מזורז: 72% מהרישיונות וההיתרים הזכאים</div>
+<div class="rh"><i>דבר המנכ"לית</i></div>
+<h1 class="h">תודה שאתם כאן</h1>
+<div class="qm">”</div>
+<div class="txt">
+<p>עובדות ועובדים יקרים,</p>
+<p>המידעון הזה נולד מתוך רצון פשוט: שכל אחת ואחד מאיתנו יכירו את העשייה שמתרחשת בכל אגף ובכל מחלקה, גם מעבר לשולחן העבודה שלנו.</p>
+<p>רק בשבועיים האחרונים קיבלנו ציון 96 במדדי רישוי העסקים, תרגלנו רעידת אדמה עם פיקוד העורף, השקנו את חניות האקספרס ואת מועדון BIZבעיר, פתחנו את העירייה לבני הנוער, שדרגנו גנים והוקרנו את פצועי צה"ל ונפגעי פעולות האיבה.</p>
+<p>מאחורי כל כותרת כזו עומדים אנשים: פקחים שיוצאים לשטח מוקדם בבוקר, צוותים שנשארים אחרי שעות העבודה, ומנהלות ומנהלים שדואגים שכל פרט יהיה במקום. תושבות ותושבי העיר מרגישים את זה ברחוב, בגן ובכל פנייה למוקד.</p>
+<p>תודה לכל אחת ואחד מכם על המקצועיות, על המחויבות ועל הלב שאתם מביאים לעבודה בכל יום. חג אורים שמח לכם ולבני משפחותיכם.</p>
 </div>
-<p>בעירייה מציינים כי מחלקת רישוי העסקים תמשיך לפעול להגדלת מספר העסקים המורשים, להרחבת המסלולים המזורזים ולשמירה על היקף הפיקוח.</p></div>
+<div class="sig">נוגה נחום-דהאן<span>מנכ"לית עיריית טירת כרמל</span></div>
+</div>
+<div class="nums"><div class="t">השבועיים במספרים</div>
+<div><b>96</b><span>ציון במדדי רישוי העסקים</span></div>
+<div><b>350</b><span>חתולי רחוב עוקרו בחצי שנה</span></div>
+<div><b>30</b><span>דקות בחניות האקספרס</span></div>
+<div><b>7</b><span>תפקידים בכירים עברו לנוער</span></div></div>
 <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-<section class="pg youth" data-id="youth" data-t="יום חילופי שלטון" style="--fs:14.01px;--c:var(--cyan);--kc:var(--ink)">
-<div class="pad">
-<div class="rh"><i>מועצת הנוער</i></div>
-<h1 class="h">ליום אחד: בני הנוער ניהלו את העירייה</h1>
-<p class="dek">ב"יום חילופי שלטון" החליפו חברי מועצת הנוער העירונית את בעלי התפקידים הבכירים בעירייה</p>
-<div class="side" style="--fw:9.5em"><div>
-<p class="dc">היום נפתח במפגש חגיגי בחדר הישיבות המרכזי, שבו סקר ראש העירייה, דודו כהן, תהליכים המתרחשים בעיר. לאחר מכן צוותו בני הנוער לבכירי העירייה, השתתפו בפגישות עבודה ובקבלת החלטות, ובסוף היום ישבו לישיבת סיכום עם ראש העירייה.</p>
-<div class="roles"><h3>מי ניהל מה</h3>
-<div><span>ראש העירייה</span><strong>נועה חמו</strong></div>
-<div><span>סגן ראש העירייה</span><strong>דניאל לוי</strong></div>
-<div><span>מנכ"לית העירייה</span><strong>שליו בורנשטיין</strong></div>
-<div><span>מחלקת התרבות</span><strong>ברק ביגניץ ועדי בוסקילה</strong></div>
-<div><span>אגף שפ"ע</span><strong>בר שרביט</strong></div>
-<div><span>אגף הרווחה</span><strong>רומי דרוקר וגלי זיסו</strong></div>
-<div><span>הייעוץ המשפטי</span><strong>אושרי אברמוב ואיתם לוי</strong></div></div>
-</div><div class="stack"><div class="fig"><img src="assets/youth-meeting.jpg" alt="מפגש הפתיחה"></div><div class="fig"><img src="assets/youth-ceo.jpg" alt="בלשכת המנכ&quot;לית"></div></div></div>
-<div class="q"><p>"חברי מועצת הנוער ראו מקרוב איך העירייה נראית מבפנים, מהדיונים ועד קבלת ההחלטות. אני מודה למנהלים שפתחו בפניהם את הדלת ולצוות מחלקת הנוער".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
-<div class="q"><p>"בני הנוער הגיעו עם רצון אמיתי ללמוד ולהשפיע. זה בדיוק מה שאנחנו מבקשים לטפח: נוער מעורב, אחראי ושותף לעשייה בעיר".</p><cite>מנהל מחלקת הנוער, טל ששון</cite></div></div>
+<section class="pg news" data-id="news1" data-t="בקצרה מהעירייה" style="--fs:13.49px;--c:var(--yellow)">
+<div class="pad"><div class="rh"><i>בקצרה מהעירייה</i></div><h1 class="h">מה עשינו השבועיים</h1>
+<div class="brief" style="--k:var(--navy);--kc:#fff"><img src="assets/emergency.jpg" alt=""><div><small>ביטחון וחירום</small><h3>מתרגלים רעידת אדמה</h3><p>מרכז ההפעלה העירוני תרגל עם פיקוד העורף וגופי ההצלה פגיעה בתשתיות, טיפול באוכלוסייה ורציפות תפקודית.</p></div></div>
+<div class="brief" style="--k:var(--cyan);--kc:var(--ink)"><img src="assets/lic-team.jpg" alt=""><div><small>רישוי עסקים</small><h3>רישיון למצוינות: ציון 96</h3><p>העירייה קיבלה ציון 96 במדדי משרד הפנים לשנת 2025, ועובדי מחלקת רישוי העסקים יקבלו מענק תמרוץ.</p></div></div>
+<div class="brief" style="--k:var(--cyan);--kc:var(--ink)"><img src="assets/youth-meeting.jpg" alt=""><div><small>מועצת הנוער</small><h3>ליום אחד, הנוער בשלטון</h3><p>ב"יום חילופי שלטון" החליפו חברי מועצת הנוער את בכירי העירייה והשתתפו בפגישות ובקבלת ההחלטות.</p></div></div>
+<div class="brief" style="--k:var(--orange);--kc:#fff"><img src="assets/zuz.jpg" alt=""><div><small>מרכז העיר</small><h3>חניות האקספרס יצאו לדרך</h3><p>חניות כתומות לעד 30 דקות ברחוב הרצל: יותר תחלופה, יותר מקום ויותר לקוחות לעסקים המקומיים.</p></div></div>
+<div class="brief" style="--k:var(--lime);--kc:var(--ink)"><img src="assets/biz.jpg" alt=""><div><small>עסקים</small><h3>BIZבעיר הושק</h3><p>מינהלת העסקים והצמיחה השיקה מועדון עסקים ונטוורקינג, לצד Shops בעיר, Space בעיר וחמישי מקומי.</p></div></div>
+<div class="brief" style="--k:var(--yellow);--kc:var(--ink)"><img src="assets/darca.jpg" alt=""><div><small>חינוך</small><h3>פרס חינוך לדרכא שיפמן</h3><p>בית הספר זכה בפרס החינוך המחוזי למוסד מצטיין לשנת תשפ"ו מטעם משרד החינוך, מחוז חיפה.</p></div></div>
+<div class="brief" style="--k:#00A887;--kc:#fff"><img src="assets/parks.jpg" alt=""><div><small>שפ"ע</small><h3>הגנים מתחדשים</h3><p>עבודות השדרוג בגן הפיל החלו, ובגן האלה קם מתחם כושר חדש. ב-2027 התוכנית תתרחב לשכונות הוותיקות.</p></div></div>
+</div>
 <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
-<section class="pg em" data-id="em" data-t="תרגיל רעידת אדמה" style="--fs:14.04px;--c:var(--navy);--kc:#fff">
-<div class="pad">
-<div class="bleed"><img src="assets/emergency.jpg" alt="מרכז ההפעלה העירוני בתרגיל"></div>
-<div class="rh"><i>ביטחון וחירום</i></div>
-<h1 class="h" style="font-size:2.1em">טירת כרמל מתרגלת חירום: תרגיל נפתי המדמה רעידת אדמה</h1>
-<div class="cols" style="margin-top:.6em">
-<p class="dc">העירייה קיימה ביום שלישי תרגיל חירום במרכז ההפעלה העירוני, כחלק מתרגיל נפתי של פיקוד העורף בשיתוף המשטרה, מד"א, כבאות והצלה ותאגיד המים. בתרגיל השתתפו ראש העיר, סגנו ומחזיק תיק הביטחון יאיר סיידה, המנכ"לית, מנהלי האגפים ומכלולי החירום.</p>
-<p>במהלך היום התקיימו הערכות מצב, הזרמת תרחישים ועבודת קבוצות תכנון, ונבחנו מערכות התקשורת, אמצעי הקשר והציוד העומדים לרשות העירייה בשעת חירום.</p>
-<div class="info"><b>על מה התאמנו</b><div class="chips"><span>פגיעה בתשתיות</span><span>טיפול באוכלוסייה</span><span>תמונת מצב</span><span>מידע לציבור</span><span>רציפות תפקודית</span></div></div>
-<div class="q"><p>"באמצעות תרגילים כאלה אנו בוחנים את כשירות המכלולים העירוניים ואת ממשקי העבודה מול פיקוד העורף וגורמי החירום, כדי להגיע מוכנים ככל האפשר לכל תרחיש".</p><cite>מנהלת אגף הביטחון והחירום, לי-שי עמור</cite></div>
-</div></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg zuz" data-id="zuz" data-t="חניות האקספרס ZUZ" style="--fs:16.23px;--c:var(--orange);--kc:#fff">
-<div class="pad">
-<div class="bleed"><img src="assets/zuz.jpg" alt="חניות האקספרס ברחוב הרצל"></div>
-<div class="rh"><i>מרכז העיר</i></div>
-<h1 class="h" style="font-size:2.2em">יצאנו לדרך: חניות האקספרס ZUZ</h1>
-<div class="cols" style="margin-top:.6em">
-<p class="dc">ביום ראשון (29.11) יצא לדרך ברחוב הרצל פיילוט חניות האקספרס: חניות בצבע כתום לעד 30 דקות. המטרה: יותר חניות זמינות, תחלופה גבוהה של רכבים ויותר לקוחות לעסקים המקומיים.</p>
-<div class="info"><b>איפה ומתי</b>הרצל 4. אכיפה במצלמות מבית 1 עד בית 10, בשני הכיוונים. לפי השילוט: א'–ה' 8:00–20:00, ו' וערבי חג 8:00–15:00.</div>
-<div class="q"><p>"באמצעות הגדלת תחלופת כלי הרכב, אנו מאפשרים ליותר תושבים נגישות למרכז העיר ומסייעים לעסקים להגדיל את מעגל הלקוחות".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
-<p>מדובר בפיילוט ראשון, ובקרוב צפוי המיזם להתרחב לאזורי מסחר נוספים בעיר. מערך המצלמות משמש גם לאכיפת עבירות חניה הפוגעות בבטיחות ובזרימת התנועה.</p>
-</div></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg biz" data-id="biz" data-t="BIZבעיר הושק" style="--fs:15.55px;--c:var(--lime);--kc:var(--ink)">
-<div class="pad">
-<div class="bleed"><img src="assets/biz.jpg" alt="כנס ההשקה של BIZבעיר"></div>
-<div class="rh"><i>מינהלת העסקים והצמיחה</i></div>
-<h1 class="h" style="font-size:2.1em">מחברים עסקים, יוצרים הזדמנויות: BIZבעיר הושק</h1>
-<p style="margin-top:.5em" class="dc">מועדון העסקים והנטוורקינג החדש הושק בכנס חגיגי, במעמד המנכ"לית נוגה נחום-דהאן ומנהלת המינהלת נעמי אלדס: מפגשים, הרצאות, סדנאות וחיבורים בין עסקים מקומיים.</p>
-<div class="inits">
-<div><b>Shops בעיר</b>מועדון ההטבות העירוני</div>
-<div><b>Space בעיר</b>מתחם עבודה ועסקים משותף</div>
-<div><b>BIZבעיר</b>מועדון העסקים והנטוורקינג</div>
-<div><b>חמישי מקומי</b>מפגשים בעסקים ברחבי העיר</div></div>
-<div class="q"><p>"BIZבעיר הוא הרבה יותר ממועדון נטוורקינג, הוא בית מקצועי לעסקים המקומיים. המטרה היא להפוך כל מפגש להזדמנות".</p><cite>מנהלת מינהלת העסקים והצמיחה, נעמי אלדס</cite></div></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg darca" data-id="darca" data-t="דרכא שיפמן זכה בפרס" style="--fs:18.87px;--c:var(--yellow);--kc:var(--ink)">
-<div class="pad">
-<div class="rh"><i>חינוך</i></div>
-<h1 class="h">גאווה עירונית: דרכא שיפמן זכה בפרס החינוך המחוזי</h1>
-<p class="dek">פרס למוסד חינוכי מצטיין לשנת הלימודים תשפ"ו, מטעם משרד החינוך – מחוז חיפה</p>
-<div class="float" style="--fw:15em"><img src="assets/darca.jpg" alt="דרכא שיפמן זכה בפרס החינוך המחוזי"></div>
-<p class="dc">הפרס הוענק כהוקרה על עשייה חינוכית ייחודית, קידום מצוינות והישגים לימודיים, טיפוח ערכים חברתיים, יזמות וחדשנות פדגוגית, לצד מחויבות מתמשכת להתפתחותם האישית והערכית של התלמידות והתלמידים.</p>
-<p>הזכייה משקפת את העבודה החינוכית המקצועית והמסורה הנעשית בבית הספר, ואת המחויבות המשותפת לחינוך איכותי, ערכי ומשמעותי.</p>
-<p>העירייה מודה לרשת דרכא, שצועדת יד ביד עם העיר בשותפות אמיתית ובמחויבות לחינוך ילדות וילדי טירת כרמל, ולהורים על האמון, המעורבות והתמיכה לאורך הדרך.</p>
-<div class="pull clear">ברכות חמות להנהלה, לצוותי החינוך וההוראה, לתלמידות, לתלמידים ולהורים. גאים בכם!</div></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg parks" data-id="parks" data-t="הגנים מתחדשים" style="--fs:18.71px;--c:#00A887;--kc:#fff">
-<div class="pad">
-<div class="rh"><i>אגף שפ"ע</i></div>
-<h1 class="h">הגנים מתחדשים</h1>
-<p class="dek">העבודות לשדרוג גן הפיל החלו, ובגן האלה קם מתחם כושר חדש</p>
-<div class="side" style="--fw:15em"><div>
-<p class="dc">העירייה ממשיכה להשקיע בשדרוג המרחב הציבורי ובשיפור איכות החיים של התושבות והתושבים ברחבי העיר.</p>
-<div class="info"><b>גן הפיל</b>ששת הימים פינת כ"ג יורדי הסירה. עבודות השדרוג החלו בימים אלה.</div>
-<div class="info"><b>גן האלה</b>רחוב האלה. מתחם כושר חדש בהקמה, העבודות החלו לפני כחודש.</div>
-<p>העבודות הן חלק ממהלך עירוני רחב לשדרוג, חידוש והקמת גנים ומרחבים ציבוריים.</p>
-<p>ב-2027 התוכנית תתרחב למוקדים נוספים, בדגש על השכונות הוותיקות.</p>
-</div><div><div class="vid" style="aspect-ratio:480/848"><video src="assets/parks.mp4" poster="assets/parks.jpg" controls playsinline preload="none"></video></div><div class="cap">צפו: העבודות בגנים</div></div></div>
-<div class="pull">ממשיכים להשקיע, לחדש ולשדרג, למען התושבים ולמען טירת כרמל</div></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg cats" data-id="cats" data-t="350 חתולים בחצי שנה" style="--fs:19.29px;--c:var(--cyan);--kc:var(--ink)">
-<div class="pad">
-<div class="rh"><i>השירות הווטרינרי ואגף שפ"ע</i></div>
-<h1 class="h">350 חתולים בחצי שנה: מבצע העיקור הושלם</h1>
-<div class="float" style="--fw:14em;margin-top:.7em"><img src="assets/cats.jpg" alt="350 חתולים בחצי שנה"></div>
-<div class="stat" style="margin-top:.7em"><b>350</b><span>חתולי רחוב עוקרו במבצע שנמשך כחצי שנה</span></div>
-<p class="dc">העירייה, באמצעות השירות הווטרינרי ואגף שפ"ע, השלימה מבצע נרחב לעיקור חתולי רחוב. המבצע הוא חלק ממדיניות לקידום רווחת בעלי החיים, שמירה על בריאות הציבור ואיזון בין אוכלוסיית החתולים לסביבה העירונית.</p>
-<p>עיקור הוא אמצעי יעיל והומני לצמצום התרבות, להפחתת סבל, למניעת נטישת גורים ולצמצום מטרדי רעש וריח.</p>
-<div class="q clear"><p>"עיקור חתולי רחוב הוא אחד הכלים היעילים ביותר לניהול אחראי של אוכלוסיית החתולים. הוא תורם לבריאותם ולרווחתם ומאפשר חיים משותפים טובים יותר לצד התושבים".</p><cite>הווטרינר העירוני, ד"ר עידו שיאון</cite></div>
-<div class="q"><p>"אנו משלבים שמירה על ניקיון המרחב הציבורי, בריאות התושבים ורווחת בעלי החיים, ונמשיך לפעול באופן מקצועי ואחראי".</p><cite>מנהל אגף שפ"ע, אריה וגנר</cite></div></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg dogs" data-id="dogs" data-t="לא שוכחים שקית" style="--fs:16.16px;--c:var(--navy);--kc:#fff">
-<div class="pad">
-<div class="bleed"><img src="assets/dogs.jpg" alt="פקחים בסיורים בגנים וברחובות"></div>
-<div class="rh"><i>אגף הביטחון והחירום</i></div>
-<h1 class="h" style="font-size:2.2em">ממשיכים לאכוף: מבצע נגד צואת כלבים</h1>
-<p class="dc" style="margin-top:.5em">פקחי סיירת האכיפה העירונית יצאו עם פקחי השיטור המקומי למבצע אכיפה נוסף: סיורים גלויים וסמויים בגנים, בפארקים, ברחובות ובמוקדים שעליהם התקבלו דיווחים. נרשמו דו"חות לבעלי כלבים שלא אספו אחרי כלביהם.</p>
-<p>זה לא מבצע חד-פעמי: האכיפה היא חלק מתוכנית עבודה שבועית וסדורה, ותימשך באופן קבוע.</p>
-<div class="pull">יוצאים לטייל עם הכלב? לא שוכחים שקית!<small>נתקלתם במפגע? המוקד העירוני 106, זמין 24/7</small></div></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg women" data-id="women" data-t="לא שותקים, לא מתעלמים" style="--fs:20.28px;--c:#7B2D9B;--kc:#fff">
-<div class="pad">
-<div class="rh"><i>25 בנובמבר</i></div>
-<h1 class="h">לא שותקים, לא מתעלמים</h1>
-<p class="dek">העירייה התגייסה למאבק באלימות כלפי נשים בשורת פעילויות להעלאת המודעות</p>
-<div class="side" style="--fw:14em"><div>
-<p class="dc">ברחבי העיר הוצבו שלטי חוצות עם המסר "לא שותקים, לא מתעלמים", וגשר המיתרים הואר בסגול כאות הזדהות וסולידריות.</p>
-<p>בספרייה העירונית התקיים ערב קהילתי: תערוכת פוסטרים של בני נוער וכיתות הוותיקים מדרכא שיפמן ודרכא אריאל, סדנאות הגנה עצמית, והקרנת "יצאתי בשש" עם הבמאית ליבי קסל. הכנסות דוכן המאפים נתרמו למקלט לנשים נפגעות אלימות ולילדיהן.</p>
-</div><div class="fig"><img src="assets/women-poster.jpg" alt="לא שותקים. לא מתעלמים."></div></div>
-<div class="q"><p>"המאבק באלימות כלפי נשים אינו מסתכם ביום אחד בשנה, אלא מחייב עשייה מתמשכת, חינוך, הסברה ושיתוף פעולה בין כלל הגורמים".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div>
-<p class="motto">לא שותקים. לא מתעלמים. יחד יוצרים שינוי.</p></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg aw" data-id="aw" data-t="חודש המודעות" style="--fs:20.53px;--c:#6A2C9E;--kc:#fff">
-<div class="pad">
-<div class="rh"><i>אגף הרווחה והשירותים החברתיים</i></div>
-<h1 class="h">חודש המודעות: פגשתם כבר את הדמויות שלנו?</h1>
-<div class="float" style="--fw:15em;margin-top:.7em"><div class="vid" style="aspect-ratio:1"><video src="assets/awareness.mp4" poster="assets/awareness.jpg" controls playsinline preload="none"></video></div></div>
-<p class="dc" style="margin-top:.7em">לרגל חודש המודעות לזכויות אנשים עם מוגבלות, צוות מוגבלויות באגף הרווחה מזמין את כולנו לדבר אחד פשוט: לשים לב.</p>
-<p>ברחבי העיר מחכות דמויות בגודל טבעי, וכל אחת מייצגת מוגבלות או מצב התפתחותי אחר. כל דמות מזמינה לעצור, להכיר חוויות שונות משלנו ולחשוב איך מקדמים נגישות, הכלה ושייכות.</p>
-<ol class="steps"><li>פוגשים דמות ברחבי העיר</li><li>מצטלמים, מעלים לפייסבוק או לאינסטגרם ומתייגים את העירייה</li><li>סורקים את קוד ה־QR שעל הדמות</li><li>עונים על 3 שאלות ונכנסים להגרלה</li></ol>
-<div class="sig">אגף הרווחה והשירותים החברתיים | צוות מוגבלויות</div></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg honor" data-id="honor" data-t="שבוע ההוקרה" style="--fs:20.04px;--c:var(--deep);--kc:#fff">
-<div class="pad">
-<div class="rh"><i>קהילה</i></div>
-<h1 class="h">מצדיעים לגיבורים: שבוע ההוקרה לפצועי צה"ל ולנפגעי פעולות האיבה</h1>
-<div class="side" style="--fw:14em;margin-top:.7em"><div>
-<p class="dc">העירייה, בשיתוף מתנ"ס טירת כרמל, ציינה את שבוע ההוקרה, המוקדש לגבורתם, להקרבתם ולהתמודדותם היומיומית של הפצועים והנפגעים, ולהוקרת בני משפחותיהם.</p>
-<div class="info"><b>"המילה שלא אמרתי"</b>בבית לזרוס התקיים מפגש עם איתן מור, ששב לאחר 738 ימים בשבי חמאס.</div>
-<div class="info"><b>ערכות הוקרה</b>חולקו במזכירות המתנ"ס בימים 23–26 בנובמבר.</div>
-</div><div class="fig"><img src="assets/honor-poster.jpg" alt="שבוע ההוקרה"></div></div>
-<div class="q"><p>"מאחורי כל פצוע ונפגע נמצאת משפחה שלמה שמתמודדת, תומכת ומחזקת. חשוב לנו להזכיר לכל אחת ואחד מהם שהם אינם לבד".</p><cite>מנכ"לית העירייה, נוגה נחום-דהאן</cite></div></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg dec dark" data-id="dec" data-t="לאן יוצאים בדצמבר" style="--fs:19.23px;--c:#E0247E;--kc:#fff">
-<div class="pad">
-<div class="bleed"><img src="assets/december.jpg" alt="לוח אירועים דצמבר 2026"></div>
-<div class="rh"><i>מתנ"ס טירת כרמל</i></div>
-<h1 class="h">חנוכה בטירת כרמל: <em>לאן יוצאים בדצמבר?</em></h1>
-<p style="margin-top:.6em">בין נר ראשון לנר שמיני, וגם בהמשך החודש: מופעי אורות חנוכה, פעילויות לילדים בחופשה, "חמישי משפחתי" וחגיגות נוביגוד. ליד כל אירוע בלוח: תאריך, שעה, מיקום, עלות והרשמה.</p>
-<div class="tags"><div><b>ענן על מקל</b>מופע לכל המשפחה</div><div><b>אתגר האלוף</b>לילדים בחופשה</div><div><b>חמישי משפחתי</b>מפגשים לכל המשפחה</div><div><b>נוביגוד</b>חגיגות סוף השנה</div></div>
-<a class="cta" href="https://matnastc.co.il/לוח-אירועים-דצמבר-2026/" target="_blank" rel="noopener">ללוח האירועים המלא</a></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg hanu dark" data-id="hanu" data-t="חג חנוכה שמח">
-<img src="assets/hanukkah.jpg" alt="חג חנוכה שמח" style="display:block;width:600px;height:600px">
-<div class="msg"><h2>חג אורים שמח</h2><p>לכל עובדות ועובדי עיריית טירת כרמל ולבני משפחותיכם</p></div>
-<div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
-</section>
-<section class="pg back dark" data-id="back" data-t="שער אחורי">
-<div class="in"><div class="card"><img src="assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
-<div><h2>סביבה טובה בין כרמל לים</h2><div class="sub">מידעון פנימי · מחלקת דוברות והסברה</div></div>
-<div class="arcs3"><i></i><i></i><i></i></div>
-<div class="row"><div><b>106</b>המוקד העירוני, 24/7</div><div><b>elada@tirat-carmel.muni.il</b>עדכונים לגיליון הבא</div></div>
-<div class="note">יש לכם עשייה שכדאי שכולם יכירו? שלחו לנו</div></div>
+<section class="pg news" data-id="news2" data-t="בקצרה מהעירייה" style="--fs:15.65px;--c:var(--yellow)">
+<div class="pad"><div class="rh"><i>בקצרה מהעירייה</i></div><h1 class="h">ועוד בעירייה</h1>
+<div class="brief" style="--k:var(--cyan);--kc:var(--ink)"><img src="assets/cats.jpg" alt=""><div><small>השירות הווטרינרי</small><h3>350 חתולים בחצי שנה</h3><p>מבצע עיקור חתולי רחוב הושלם, לטובת רווחת בעלי החיים, בריאות הציבור ומרחב נקי יותר.</p></div></div>
+<div class="brief" style="--k:var(--navy);--kc:#fff"><img src="assets/dogs.jpg" alt=""><div><small>אכיפה</small><h3>לא שוכחים שקית</h3><p>סיירת האכיפה והשיטור העירוני ממשיכים בסיורים שבועיים נגד השארת צואת כלבים. מפגע? מוקד 106.</p></div></div>
+<div class="brief" style="--k:#7B2D9B;--kc:#fff"><img src="assets/women-poster.jpg" alt=""><div><small>25 בנובמבר</small><h3>לא שותקים, לא מתעלמים</h3><p>שלטי חוצות, הארת גשר המיתרים בסגול וערב קהילתי בספרייה לציון המאבק באלימות כלפי נשים.</p></div></div>
+<div class="brief" style="--k:#6A2C9E;--kc:#fff"><img src="assets/awareness.jpg" alt=""><div><small>רווחה</small><h3>חודש המודעות</h3><p>דמויות בגודל טבעי ברחבי העיר מזמינות לעצור ולהכיר. מצטלמים, סורקים את ה-QR ונכנסים להגרלה.</p></div></div>
+<div class="brief" style="--k:var(--deep);--kc:#fff"><img src="assets/honor-poster.jpg" alt=""><div><small>קהילה</small><h3>מצדיעים לגיבורים</h3><p>בשבוע ההוקרה לפצועי צה"ל ולנפגעי פעולות האיבה נפגשנו עם איתן מור וחילקנו ערכות הוקרה.</p></div></div>
+<div class="brief" style="--k:#E0247E;--kc:#fff"><img src="assets/december.jpg" alt=""><div><small>מתנ"ס</small><h3>לאן יוצאים בדצמבר?</h3><p>אורות חנוכה, פעילויות לחופשה, חמישי משפחתי ונוביגוד. <a href="https://matnastc.co.il/לוח-אירועים-דצמבר-2026/" target="_blank" rel="noopener">ללוח האירועים</a></p></div></div>
+</div>
 <div class="foot"><span>מחלקת דוברות והסברה | פנים ארגוני | עיריית טירת כרמל</span><b class="pgn"></b></div>
 </section>
 </div>
