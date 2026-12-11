@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>נוטעים יחד | קטלוג מוצרים וסדנאות תשפ״ז – עיריית טירת כרמל</title>
+<meta name="description" content="קטלוג מוצרי העץ והסדנאות של מרחב ״חיבור נכון״ – תוכנית נוטעים יחד בטירת כרמל">
+<meta property="og:title" content="נוטעים יחד – קטלוג מוצרים וסדנאות תשפ״ז">
+<meta property="og:image" content="img/p-milan.jpg">
+<link rel="icon" href="img/emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cyan:#00BFDD;--yellow:#F5BD17;--lime:#BFD330;--blue:#00A8CB;--navy:#005589;--ink:#1d1d1b;--muted:#6f6f6e;--orange:#ffa300;--green:#91b500}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:"RaananSuper","Assistant",Arial,sans-serif;background:radial-gradient(ellipse at center,#0a6a9e 0%,#003a5e 70%,#002a45 100%);overflow:hidden;color:var(--ink)}
+#stage{position:fixed;top:2vh;bottom:62px;left:72px;right:72px;display:flex;align-items:center;justify-content:center}
+#book{margin:0 auto;width:100%;height:100%}
+.page{background:#fff;overflow:hidden;container-type:size}
+.pg{position:relative;width:100cqw;height:100cqh;font-size:2.05cqw;line-height:1.25;direction:rtl;overflow:hidden;background:#fff}
+/* logo zone – top left, curved corner (brand grid) */
+.lz{position:absolute;top:0;left:0;width:33.333%;height:15cqw;background:#fff;border-bottom-right-radius:9cqw;z-index:5;display:flex;align-items:center;justify-content:center;padding:1.6cqw 2.4cqw 2.4cqw 2cqw;box-shadow:0 0 0 0.9cqw var(--c,var(--lime))}
+.lz img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
+.head{position:absolute;top:0;right:0;left:0;height:15cqw;background:var(--c,var(--lime));display:flex;align-items:center;padding:0 5cqw 0 38%;}
+.head .kick{font-size:.82em;font-weight:700;letter-spacing:.02em;color:var(--ink);opacity:.85}
+.foot{position:absolute;bottom:0;right:0;left:0;height:6cqw;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 5cqw;font-size:.72em;font-weight:400}
+.foot b{font-weight:700}
+.pnum{display:inline-flex;align-items:center;justify-content:center;width:3.6cqw;height:3.6cqw;border-radius:50%;background:var(--yellow);color:var(--ink);font-weight:800}
+h2{font-weight:800;color:var(--navy);font-size:2.6em;line-height:1;letter-spacing:-.01em}
+.sub{font-size:1.15em;font-weight:400;color:var(--navy);margin-top:.35em}
+/* arcs motif */
+.arc{position:absolute;border-radius:50%;border-style:solid;border-color:transparent}
+/* ---------- cover ---------- */
+.cover{background:#fff}
+.cover .lz{box-shadow:none;height:auto;padding:3cqw 3cqw 3cqw 3.5cqw;border-bottom-right-radius:0}
+.cover .top{position:absolute;top:0;right:0;left:0;height:9cqw;background:var(--navy);}
+.cover .emb-wrap{position:absolute;top:16cqh;left:50%;transform:translateX(-50%);width:62cqw;height:62cqw;border-radius:50%;background:radial-gradient(circle,#f4f8e6 0%,#eef6f8 62%,#fff 63%);display:flex;align-items:center;justify-content:center}
+.cover .emb-wrap::before{content:"";position:absolute;inset:-2.2cqw;border-radius:50%;border:1.6cqw solid transparent;border-top-color:var(--yellow);border-left-color:var(--cyan);border-bottom-color:var(--lime);transform:rotate(-20deg)}
+.cover .emb{height:50cqw;width:auto;filter:drop-shadow(0 1.2cqw 1.6cqw rgba(0,40,70,.22))}
+.cover .ttl{position:absolute;top:62cqh;right:0;left:0;text-align:center}
+.cover .ttl .pre{display:inline-block;background:var(--lime);color:var(--ink);font-weight:700;font-size:1.05em;padding:.25em 1em;border-radius:2em}
+.cover .ttl h1{font-size:6.4em;font-weight:800;color:var(--navy);line-height:1;margin-top:.12em;letter-spacing:-.02em}
+.cover .ttl .yr{font-size:1.45em;font-weight:400;color:var(--navy);margin-top:.25em}
+.cover .ttl .yr b{font-weight:800;color:var(--blue)}
+.partners{position:absolute;bottom:6cqw;right:0;left:0;height:12cqw;display:flex;align-items:center;justify-content:center;gap:5cqw;padding:0 6cqw;border-top:.35cqw solid #e6eef2;background:#fff}
+.partners img{height:8.2cqw;width:auto;object-fit:contain}
+.partners .ptxt{font-size:.7em;color:var(--muted);font-weight:600;white-space:nowrap}
+/* ---------- about ---------- */
+.hero{position:absolute;top:15cqw;right:0;left:0;height:52cqw;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,85,137,.5),rgba(0,85,137,.5));}
+.hero h2{position:absolute;bottom:5cqw;right:6cqw;color:#fff;font-size:3.6em;text-shadow:0 .3cqw 1.4cqw rgba(0,0,0,.25)}
+.about-body{position:absolute;top:72cqw;right:6cqw;left:6cqw;bottom:8cqw;display:flex;flex-direction:column;gap:2.6cqw}
+.about-body p{font-weight:300;font-size:1.12em;line-height:1.42}
+.about-body p b{font-weight:700;color:var(--navy)}
+.pull{background:var(--yellow);padding:2.6cqw 4cqw;border-radius:0 0 0 7cqw;font-weight:800;color:var(--ink);font-size:1.5em;line-height:1.15}
+.pull small{display:block;font-size:.55em;font-weight:600;margin-top:.4em}
+.toc{display:grid;grid-template-columns:1fr 1fr;gap:1.6cqw 3cqw;margin-top:auto}
+.toc div{display:flex;align-items:center;gap:2cqw;border-bottom:.3cqw solid #e3ecf0;padding-bottom:1.1cqw;font-weight:700;color:var(--navy);font-size:1.02em}
+.toc span{margin-right:auto;font-weight:800;color:var(--ink);background:var(--lime);border-radius:50%;width:4.4cqw;height:4.4cqw;display:inline-flex;align-items:center;justify-content:center;font-size:.85em}
+.toc i{font-style:normal;width:1.6cqw;height:1.6cqw;border-radius:50%;background:var(--cyan)}
+/* ---------- product ---------- */
+.ph{position:absolute;top:15cqw;right:0;left:0;height:60cqw;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.price{position:absolute;bottom:3.5cqw;right:5cqw;background:#fff;border-radius:3cqw;padding:1.8cqw 3cqw;box-shadow:0 .8cqw 2.4cqw rgba(0,0,0,.18);border-right:1.6cqw solid var(--c)}
+.price .l{font-size:.78em;font-weight:600;color:var(--muted)}
+.price .v{font-size:1.9em;font-weight:800;color:var(--navy);line-height:1.05}
+.price .n{font-size:.7em;font-weight:400;color:var(--ink)}
+.pbody{position:absolute;top:79cqw;right:6cqw;left:6cqw;bottom:8cqw;display:flex;flex-direction:column}
+.pbody .kicker{display:inline-flex;align-self:flex-start;font-size:.78em;font-weight:700;background:var(--c);color:var(--ink);padding:.2em .8em;border-radius:1em;margin-bottom:1.2cqw}
+table{width:100%;border-collapse:separate;border-spacing:0;margin-top:3cqw;font-size:1.02em}
+th{background:var(--navy);color:#fff;font-weight:700;text-align:right;padding:1.5cqw 2.2cqw;font-size:.88em}
+th:first-child{border-top-right-radius:2cqw}th:last-child{border-top-left-radius:2cqw;text-align:left}
+td{padding:1.7cqw 2.2cqw;border-bottom:.3cqw solid #e3ecf0;font-weight:300}
+td:first-child{font-weight:700;color:var(--navy)}
+td.sku{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:400}
+td.pr{text-align:left;font-weight:800;color:var(--ink);white-space:nowrap}
+tr:nth-child(even) td{background:#f5f9fa}
+.feats{margin-top:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;margin-bottom:2.4cqw}
+.feats div{background:#f2f7f9;border-top:.8cqw solid var(--c);padding:1.8cqw 2cqw;font-size:.82em;font-weight:700;color:var(--navy);line-height:1.2}
+.pnote{display:flex;align-items:center;gap:2cqw;font-size:.85em;color:var(--muted);font-weight:600}
+.pnote::before{content:"";width:2cqw;height:2cqw;border-radius:50%;background:var(--c);flex:none}
+.pnote b{color:var(--navy);font-weight:800}
+/* ---------- testimonial ---------- */
+.testi{background:#fff}
+.tphoto{position:absolute;top:21cqw;right:6cqw;width:42cqw;height:42cqw;border-radius:50%;overflow:hidden;border:1.6cqw solid var(--lime)}
+.tphoto img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.tname{position:absolute;top:26cqw;left:6cqw;width:42cqw}
+.tname .k{font-size:.85em;font-weight:700;color:var(--blue)}
+.tname h2{font-size:2.5em;margin-top:.15em}
+.tname .r{font-size:1.05em;font-weight:400;color:var(--navy);margin-top:.3em}
+.tname .qm{font-size:9em;line-height:.6;color:var(--yellow);font-weight:800;margin-top:.15em;font-family:Georgia,serif}
+.tquote{position:absolute;top:69cqw;right:6cqw;left:6cqw;font-size:1.26em;font-weight:300;line-height:1.5;column-count:2;column-gap:5cqw}
+.tquote p+p{margin-top:.6em}
+.tpull{position:absolute;bottom:9cqw;right:6cqw;left:6cqw;background:var(--navy);color:#fff;border-radius:7cqw 0 7cqw 0;padding:3.4cqw 5cqw;font-size:1.32em;font-weight:700;line-height:1.3}
+.tpull small{display:block;font-size:.62em;font-weight:400;opacity:.9;margin-top:.6em}
+/* ---------- back ---------- */
+.back{background:#fff}
+.back .band{position:absolute;top:0;right:0;left:0;height:52cqh;background:var(--navy);overflow:hidden}
+.back .band .arc{width:120cqw;height:120cqw;right:-60cqw;top:-50cqw;border-width:7cqw;border-top-color:var(--yellow);border-left-color:var(--lime);opacity:.9;transform:rotate(15deg)}
+.back .band .arc.b2{width:80cqw;height:80cqw;right:auto;left:-30cqw;top:28cqw;border-width:5cqw;border-color:transparent;border-top-color:var(--cyan);transform:rotate(-30deg)}
+.back .bt{position:absolute;top:12cqh;right:8cqw;left:8cqw;color:#fff;z-index:2}
+.back .bt .k{font-size:1.1em;font-weight:600;color:var(--lime)}
+.back .bt h2{color:#fff;font-size:4.2em;margin-top:.1em}
+.back .bt p{font-size:1.15em;font-weight:300;margin-top:.6em;line-height:1.4;max-width:70cqw}
+.phone{position:absolute;top:44cqh;right:8cqw;left:8cqw;background:var(--yellow);border-radius:0 0 0 8cqw;padding:4cqw 6cqw;z-index:3;display:flex;align-items:center;gap:4cqw;box-shadow:0 1.6cqw 3.6cqw rgba(0,0,0,.18)}
+.phone svg{width:9cqw;height:9cqw;flex:none}
+.phone .l{font-size:1.05em;font-weight:700}
+.phone .v{font-size:3.3em;font-weight:800;direction:ltr;text-align:right;line-height:1;letter-spacing:.01em}
+.back .logos{position:absolute;top:69cqh;right:6cqw;left:6cqw;display:flex;align-items:center;justify-content:center;gap:4cqw}
+.back .logos img{height:9.5cqw;max-width:20cqw;width:auto;object-fit:contain}
+.back .logos .tc{height:12cqw;max-width:24cqw}
+.back .slogan{position:absolute;bottom:9cqw;right:0;left:0;text-align:center;color:var(--navy);font-size:1.05em;font-weight:600}
+.back .slogan img{height:9cqw;display:block;margin:0 auto 1.6cqw}
+/* ---------- UI ---------- */
+.nav{position:fixed;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s;z-index:10}
+.nav:hover{background:rgba(255,255,255,.28)}.nav svg{width:26px;height:26px}
+#next{left:12px}#prev{right:12px}
+.bar{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:14px;color:#fff;font-family:Assistant,sans-serif;font-size:14px;z-index:10}
+.bar .cnt{background:rgba(255,255,255,.14);padding:6px 14px;border-radius:20px;font-weight:600;min-width:110px;text-align:center}
+.bar button{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:20px;padding:6px 14px;font:inherit;cursor:pointer}
+.bar button:hover{background:rgba(255,255,255,.28)}
+@media (max-width:700px){#stage{top:10px;left:8px;right:8px;bottom:58px}.nav{display:none}}
+</style>
+</head>
+<body>
+<div id="stage"><div id="book"></div></div>
+<button class="nav" id="prev" aria-label="עמוד קודם"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+<button class="nav" id="next" aria-label="עמוד הבא"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+<div class="bar"><button id="first">לשער</button><span class="cnt" id="cnt"></span><button id="fs">מסך מלא</button></div>
+
+<template id="pages">
+<!-- 1. COVER -->
+<div class="page" data-density="hard"><div class="pg cover">
+  <div class="top"></div>
+  <div class="lz"><img src="img/tc-logo.png" alt="עיריית טירת כרמל"></div>
+  <div class="emb-wrap"><img class="emb" src="img/emblem.png" alt="סמל העיר טירת כרמל"></div>
+  <div class="ttl">
+    <span class="pre">מרחב היצרנות בעץ ״חיבור נכון״</span>
+    <h1>נוטעים יחד</h1>
+    <div class="yr">קטלוג מוצרים וסדנאות · <b>תשפ״ז 2027</b></div>
+  </div>
+  <div class="partners">
+    <img src="img/kkl.png" alt="קק״ל">
+    <img src="img/lehabit-lalev.png" alt="להביט ללב">
+    <img src="img/hibur-nachon.png" alt="חיבור נכון">
+    <img src="img/noar.png" alt="נוער טירת כרמל">
+  </div>
+  <div class="foot"><span><b>עיריית טירת כרמל</b> · סביבה טובה בין כרמל לים</span><span>www.tirat-carmel.muni.il</span></div>
+</div></div>
+
+<!-- 2. ABOUT -->
+<div class="page"><div class="pg" style="--c:var(--cyan)">
+  <div class="head"><span class="kick">נוטעים יחד · קטלוג תשפ״ז</span></div>
+  <div class="lz"><img src="img/tc-logo.png" alt="עיריית טירת כרמל"></div>
+  <div class="hero"><img src="img/tools.jpg" alt=""><div class="ov"></div><h2>מי אנחנו?</h2></div>
+  <div class="about-body">
+    <p>עמותת <b>להביט ללב</b> מפעילה מרכזי תעסוקה לנוער בסיכוי באמצעות תוכנית <b>נוטעים יחד</b> של קק״ל.</p>
+    <p>בטירת כרמל הוקם מרחב יצרנות בעץ חינוכי לנוער, בשיתוף <b>עיריית טירת כרמל</b>. למרחב קוראים <b>״חיבור נכון״</b>.</p>
+    <div class="pull">כשמזמינים מאיתנו מוצר או סדנה, מביטים ללב בני הנוער בטירת כרמל ונוטעים יחד תקווה ואהבה<small>כל מוצר בקטלוג נבנה בידי בני ובנות הנוער במרחב</small></div>
+    <div class="toc">
+      <div><i></i>פינת גן מילאן<span>3</span></div>
+      <div><i></i>פינת זולה רינה<span>4</span></div>
+      <div><i></i>שולחנות קק״ל<span>5</span></div>
+      <div><i></i>אדניות עץ<span>6</span></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>עיריית טירת כרמל</b> · מחלקת דוברות והסברה</span><span class="pnum">2</span></div>
+</div></div>
+
+<!--PRODUCTS-->
+
+<!-- 7. TESTIMONIAL -->
+<div class="page"><div class="pg testi" style="--c:var(--lime)">
+  <div class="head"><span class="kick">הנוער מספר</span></div>
+  <div class="lz"><img src="img/tc-logo.png" alt="עיריית טירת כרמל"></div>
+  <div class="tphoto"><img src="img/milan.jpg" alt="מילאן אברמוב בנגרייה"></div>
+  <div class="tname">
+    <div class="k">קול מהנגרייה</div>
+    <h2>מילאן אברמוב</h2>
+    <div class="r">חניך מוביל בתוכנית נוטעים יחד</div>
+    <div class="qm">”</div>
+  </div>
+  <div class="tquote">
+    <p>תוכנית נוטעים יחד עבורי זה מקום עבודה, מקום שבו אני לומד לעבוד עם עצים וכלים. העבודה מפתחת לי יכולת חשיבה הגיונית ועוזרת לי לפתח שריר של פתרון בעיות.</p>
+    <p>אני כל הזמן חושב למה אני עושה דברים ומשליך את זה לחיים שלי, אם זה טוב או רע, ואיך אני תמיד יכול לשפר את עצמי.</p>
+    <p>בנוסף אני לומד לעבוד עם אנשים שמסביבי. אני אוהב לעבוד בנגרייה כי זה מקום מאוד מכבד, עם צוות שאני מאוד מעריך, שדואגים לנו שם כל הזמן.</p>
+  </div>
+  <div class="tpull">״התוכנית נועדה בעיניי לשפר את האדם ולתת לנו כלים לחיים שיקחו אותנו לאן שנרצה״<small>מילאן אברמוב, חניך מוביל</small></div>
+  <div class="foot"><span><b>עיריית טירת כרמל</b> · מחלקת דוברות והסברה</span><span class="pnum">7</span></div>
+</div></div>
+
+<!-- 8. BACK -->
+<div class="page" data-density="hard"><div class="pg back">
+  <div class="band"><div class="arc"></div><div class="arc b2"></div></div>
+  <div class="bt">
+    <div class="k">נוטעים יחד · מרחב ״חיבור נכון״</div>
+    <h2>מזמינים ונוטעים<br>יחד תקווה ואהבה</h2>
+    <p>להזמנת מוצרים מהקטלוג, להתאמת מידות ולתיאום סדנאות נגרות לקבוצות</p>
+  </div>
+  <div class="phone">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#005589" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    <div><div class="l">להזמנות</div><div class="v">054-6327213</div></div>
+  </div>
+  <div class="logos">
+    <img class="tc" src="img/tc-logo.png" alt="עיריית טירת כרמל">
+    <img src="img/kkl.png" alt="קק״ל">
+    <img src="img/lehabit-lalev.png" alt="להביט ללב">
+    <img src="img/hibur-nachon.png" alt="חיבור נכון">
+    <img src="img/noar.png" alt="נוער טירת כרמל">
+  </div>
+  <div class="slogan"><img src="img/emblem.png" alt="">סביבה טובה בין כרמל לים</div>
+  <div class="foot"><span><b>עיריית טירת כרמל</b> · הרצל 6, טירת כרמל</span><span>www.tirat-carmel.muni.il</span></div>
+</div></div>
+</template>
+
+<script src="page-flip.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script>
+const products=[
+ {n:3,c:'var(--lime)',img:'p-milan.jpg',k:'פינת ישיבה לגינה',t:'פינת גן מילאן',s:'פינת גן מעץ אורן מלא',pl:'עלות הפינה',pv:'1,500 ₪',
+  rows:[['ספסל יחיד','1001','60 ס״מ אורך','400'],['ספסל זוגי','1002','140 ס״מ אורך','600'],['ספסל שלישייה','1003','160 ס״מ אורך','750'],['שולחן','1004','60×90 ס״מ','300']]},
+ {n:4,c:'var(--cyan)',img:'p-rina.jpg',k:'פינת ישיבה נמוכה',t:'פינת זולה רינה',s:'פינת זולה מעץ אורן מלא',pl:'עלות הפינה',pv:'1,250 ₪',
+  rows:[['ספסל זוגי נמוך','2001','120 ס״מ אורך','400'],['שולחן נמוך','2002','90×60 ס״מ','300']]},
+ {n:5,c:'var(--yellow)',img:'p-tables.jpg',k:'שולחנות פיקניק',t:'שולחנות קק״ל',s:'שולחן מעץ אורן מלא',pl:'עלות המוצר',pv:'מותאמת להזמנה',
+  rows:[['שולחן קק״ל סטנדרט','3001','160 ס״מ אורך','1,000'],['שולחן קק״ל ילדים','3002','1 מטר אורך','400'],['שולחן קק״ל מונגש','3003','180 ס״מ אורך','1,100']]},
+ {n:6,c:'var(--blue)',img:'p-planters.jpg',k:'לגינה ולמרפסת',t:'אדניות עץ',s:'אדניות מעץ אורן מלא',pl:'עלות המוצר',pv:'מותאמת להזמנה',
+  rows:[['ספסל אדניות','4001','180 ס״מ אורך','1,000'],['אדנית סטנדרט','4002','מותאם','400'],['אדנית קיר','4003','מותאם','550']]}
+];
+const prodHTML=products.map(p=>`
+<div class="page"><div class="pg" style="--c:${p.c}">
+  <div class="head"><span class="kick">נוטעים יחד · קטלוג תשפ״ז</span></div>
+  <div class="lz"><img src="img/tc-logo.png" alt="עיריית טירת כרמל"></div>
+  <div class="ph"><img src="img/${p.img}" alt="${p.t}">
+    <div class="price"><div class="l">${p.pl}</div><div class="v">${p.pv}</div><div class="n">צביעה והובלה אינן כלולות</div></div></div>
+  <div class="pbody">
+    <span class="kicker">${p.k}</span>
+    <h2>${p.t}</h2><div class="sub">${p.s}</div>
+    <table><thead><tr><th>מוצר</th><th>מק״ט</th><th>מידה</th><th>מחיר (₪)</th></tr></thead><tbody>
+    ${p.rows.map(r=>`<tr><td>${r[0]}</td><td class="sku">${r[1]}</td><td>${r[2]}</td><td class="pr">${r[3]}</td></tr>`).join('')}
+    </tbody></table>
+    <div class="feats"><div>עץ אורן מלא</div><div>נבנה בידי בני הנוער בטירת כרמל</div><div>צביעה והובלה בתיאום נפרד</div></div>
+    <div class="pnote">להזמנות ולהתאמת מידות:&nbsp;<b dir="ltr">054-6327213</b></div>
+  </div>
+  <div class="foot"><span><b>עיריית טירת כרמל</b> · מחלקת דוברות והסברה</span><span class="pnum">${p.n}</span></div>
+</div></div>`).join('');
+
+const tpl=document.getElementById('pages').innerHTML.replace('<!--PRODUCTS-->',prodHTML);
+const tmp=document.createElement('div');tmp.innerHTML=tpl;
+const pages=[...tmp.querySelectorAll(':scope > .page')];
+const book=document.getElementById('book');
+// Hebrew book: reverse order so the left page turns over to the right
+pages.reverse().forEach(p=>book.appendChild(p));
+const N=pages.length;
+
+const pf=new St.PageFlip(book,{width:560,height:792,size:'stretch',minWidth:280,maxWidth:900,minHeight:396,maxHeight:1273,
+  showCover:true,maxShadowOpacity:.45,mobileScrollSupport:false,usePortrait:true,flippingTime:850,startPage:N-1});
+pf.loadFromHTML(book.querySelectorAll('.page'));
+
+const cnt=document.getElementById('cnt');
+function upd(){const a=N-pf.getCurrentPageIndex();
+  if(pf.getOrientation()==='portrait'||a===1||a===N){cnt.textContent=`עמוד ${a} מתוך ${N}`;return}
+  const b=a%2===0?a+1:a-1;cnt.textContent=`עמודים ${Math.min(a,b)}–${Math.max(a,b)} מתוך ${N}`}
+pf.on('flip',upd);pf.on('changeOrientation',upd);pf.on('init',upd);setTimeout(upd,300);
+const fwd=()=>pf.flipPrev('top'), bwd=()=>pf.flipNext('top');
+document.getElementById('next').onclick=fwd;
+document.getElementById('prev').onclick=bwd;
+document.getElementById('first').onclick=()=>pf.flip(N-1,'top');
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')fwd();if(e.key==='ArrowRight')bwd();});
+document.getElementById('fs').onclick=()=>{if(!document.fullscreenElement)document.documentElement.requestFullscreen?.();else document.exitFullscreen?.()};
+</script>
+</body>
+</html>
