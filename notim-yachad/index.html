@@ -132,6 +132,13 @@ tr:nth-child(even) td{background:#f5f9fa}
 .bar .cnt{background:rgba(255,255,255,.14);padding:6px 14px;border-radius:20px;font-weight:600;min-width:110px;text-align:center}
 .bar button{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:20px;padding:6px 14px;font:inherit;cursor:pointer}
 .bar button:hover{background:rgba(255,255,255,.28)}
+.curl{position:fixed;width:64px;height:64px;z-index:20;pointer-events:none;display:none;filter:drop-shadow(2px -2px 3px rgba(0,0,0,.28));transform-origin:0 100%;animation:peel 2.6s ease-in-out infinite}
+.curl .u{position:absolute;inset:0;clip-path:polygon(0 0,0 100%,100% 100%);background:linear-gradient(45deg,#cfdde3,#eef4f6 60%)}
+.curl .f{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,100% 100%);background:linear-gradient(225deg,#ffffff 0%,#f1f5f7 45%,#d5e0e5 100%)}
+@keyframes peel{0%,100%{transform:scale(.72)}50%{transform:scale(1.08)}}
+.curl-tip{position:fixed;z-index:21;pointer-events:none;background:#F5BD17;color:#1d1d1b;font:700 13px Assistant,sans-serif;padding:5px 12px;border-radius:14px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.25);transition:opacity .6s;display:none}
+.curl-hit{position:fixed;z-index:19;width:90px;height:90px;cursor:pointer;display:none;background:transparent}
+.bar .cnt{white-space:nowrap}.bar button{white-space:nowrap}
 @media (max-width:700px){#stage{top:10px;left:8px;right:8px;bottom:58px}.nav{display:none}}
 </style>
 </head>
@@ -139,6 +146,8 @@ tr:nth-child(even) td{background:#f5f9fa}
 <div id="stage"><div id="book"></div></div>
 <button class="nav" id="prev" aria-label="עמוד קודם"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
 <button class="nav" id="next" aria-label="עמוד הבא"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+<div class="curl" id="curl" aria-hidden="true"><div class="u"></div><div class="f"></div></div>
+<div class="curl-tip" id="tip">גררו את הפינה ימינה לדפדוף</div>
 <div class="bar"><button id="first">לשער</button><span class="cnt" id="cnt"></span><button id="fs">מסך מלא</button></div>
 
 <template id="pages">
@@ -274,10 +283,25 @@ function upd(){const a=N-pf.getCurrentPageIndex();
   if(pf.getOrientation()==='portrait'||a===1||a===N){cnt.textContent=`עמוד ${a} מתוך ${N}`;return}
   const b=a%2===0?a+1:a-1;cnt.textContent=`עמודים ${Math.min(a,b)}–${Math.max(a,b)} מתוך ${N}`}
 pf.on('flip',upd);pf.on('changeOrientation',upd);pf.on('init',upd);setTimeout(upd,300);
-const fwd=()=>pf.flipPrev('top'), bwd=()=>pf.flipNext('top');
+const fwd=()=>pf.flipPrev('bottom'), bwd=()=>pf.flipNext('bottom');
 document.getElementById('next').onclick=fwd;
 document.getElementById('prev').onclick=bwd;
-document.getElementById('first').onclick=()=>pf.flip(N-1,'top');
+// Bottom-left page curl: the reader grabs it and turns the page left→right, like a Hebrew magazine
+const curl=document.getElementById('curl'),tip=document.getElementById('tip');
+let tipShown=false;
+function placeCurl(){
+  const r=pf.getBoundsRect(),b=book.getBoundingClientRect(),i=pf.getCurrentPageIndex();
+  if(!r||i<=0||pf.getState&&pf.getState()!=='read'){curl.style.display='none';tip.style.display='none';return}
+  const x=b.left+r.left+(pf.getOrientation()==='portrait'?r.pageWidth:0), y=b.top+r.top+r.height;
+  curl.style.left=x+'px';curl.style.top=(y-64)+'px';curl.style.display='block';
+  if(!tipShown){tip.style.display='block';tip.style.left=(x+10)+'px';tip.style.top=(y+8)+'px';}
+}
+pf.on('changeState',e=>{if(e.data!=='read'){curl.style.display='none'}else placeCurl()});
+pf.on('flip',()=>{tipShown=true;tip.style.opacity=0;setTimeout(()=>tip.style.display='none',600);placeCurl()});
+pf.on('changeOrientation',()=>setTimeout(placeCurl,50));
+window.addEventListener('resize',()=>setTimeout(placeCurl,120));
+setTimeout(placeCurl,350);setTimeout(()=>{tip.style.opacity=0},6000);
+document.getElementById('first').onclick=()=>pf.flip(N-1,'bottom');
 document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')fwd();if(e.key==='ArrowRight')bwd();});
 document.getElementById('fs').onclick=()=>{if(!document.fullscreenElement)document.documentElement.requestFullscreen?.();else document.exitFullscreen?.()};
 </script>
