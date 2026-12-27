@@ -4,6 +4,7 @@
 <meta name="claude:search" content="משחק עולם פתוח בתלת־ממד שמשחזר את טירת כרמל מנתוני מפה אמיתיים. הולכים ברגל או נוהגים ברכב, אוטובוס, כבאית, אמבולנס וניידת, מגלים מקומות בעיר ויוצאים למשימות. Open-world 3D city driving game of Tirat Carmel in the browser.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;700;800&display=swap">
+<link rel="preload" as="image" href="art1.jpg">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js"}}</script>
 <style>
 :root{--cyan:#00BFDD;--yellow:#F5BD17;--lime:#BFD330;--blue:#00A8CB;--navy:#005589;--ink:#1D1D1B;color-scheme:light;--t:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px)}
@@ -15,9 +16,26 @@ button:hover{background:var(--cyan);color:var(--ink)}button:focus-visible{outlin
 .logo{position:fixed;top:0;left:0;z-index:5;background:#fff;border-bottom-right-radius:100% 100%;box-shadow:9px 9px 0 0 var(--cyan);padding:calc(14px + var(--t)) 88px 66px 18px;pointer-events:none}
 .logo img{display:block;width:clamp(120px,19vw,230px);height:auto}
 .play .logo{padding:calc(8px + var(--t)) 48px 36px 10px;box-shadow:5px 5px 0 0 var(--cyan)}.play .logo img{width:clamp(84px,9vw,124px)}
-#intro{position:fixed;inset:0;display:grid;place-items:center;background:var(--navy);color:#fff;padding:24px;text-align:center;z-index:4}
+#intro{position:fixed;inset:0;z-index:4;overflow:hidden;color:#fff;background:#14110f;cursor:default}
+#art{position:absolute;inset:0;transition:opacity 1.4s}#art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:opacity,transform;animation:art 24s linear infinite both}
+#art img:nth-child(1){animation-name:art1}#art img:nth-child(2){animation-delay:6s}#art img:nth-child(3){animation-delay:12s}#art img:nth-child(4){animation-delay:18s}
+@keyframes art{0%{opacity:0;transform:scale(1.02)}5%,26%{opacity:1}32%,100%{opacity:0;transform:scale(1.13)}}
+@keyframes art1{0%,25%{opacity:1}0%{transform:scale(1.02)}32%{opacity:0;transform:scale(1.13)}33%,94%{opacity:0;transform:scale(1.02)}100%{opacity:1;transform:scale(1.02)}}
+#shade{position:absolute;inset:auto 0 0;height:72%;background:linear-gradient(#00182900,#001829b8 60%,#001829f2)}
+#box{position:absolute;inset:auto 0 0;padding:0 clamp(20px,5vw,72px) calc(clamp(24px,5vh,52px) + var(--b))}
+#box h1{margin:0;font-weight:800;font-size:clamp(58px,11.5vw,150px);line-height:.88;letter-spacing:-.02em;text-shadow:0 2px 18px #00182999}
+#box h2{margin:14px 0 clamp(22px,4vh,40px);font-weight:400;font-size:clamp(19px,2.3vw,30px);line-height:1.2}
+#foot{display:grid}#foot>div{grid-area:1/1;transition:opacity .6s}
+#lrow{display:flex;justify-content:space-between;gap:16px;font-size:17px;margin-bottom:9px}#pc{font-weight:800;font-variant-numeric:tabular-nums}
+#pbar{height:6px;background:#ffffff3d;overflow:hidden}#pb{height:100%;background:var(--yellow);transform:scaleX(0);transform-origin:right;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+#tips{position:relative;height:46px;margin-top:14px;font-size:16px;line-height:1.35}#tips span{position:absolute;inset:0;opacity:0;animation:tp 20s infinite both}#tips span:nth-child(2){animation-delay:5s}#tips span:nth-child(3){animation-delay:10s}#tips span:nth-child(4){animation-delay:15s}@keyframes tp{0%{opacity:0}3%,22%{opacity:1}25%,100%{opacity:0}}
+#gow{opacity:0;visibility:hidden}#go{font-size:24px;font-weight:800;min-height:60px;padding:14px 40px;background:var(--yellow);color:var(--ink)}#go:hover{background:#fff}#gow p{margin:12px 0 0;font-size:16px}
+.ready #art,.ready #ldw{opacity:0;pointer-events:none}.ready #art img,.ready #tips span{animation-play-state:paused}.ready #gow{opacity:1;visibility:visible}.ready #intro{background:none}.ready #shade{height:62%;opacity:.86}
+#cut{position:fixed;inset:0;z-index:9;background:#000;opacity:0;pointer-events:none;transition:opacity .45s}.cut #cut{opacity:1}
+.fly .hud{opacity:0!important}.play .hud{transition:opacity .7s}
+@media(prefers-reduced-motion:reduce){#art img,#tips span{animation:none}#art img:first-child,#tips span:first-child{opacity:1}}
 .play #intro{display:none}body:not(.play) .hud{display:none!important}
-#load{font-weight:700;font-size:22px}small{display:block;margin-top:14px;font-size:13px;color:#4a4a48}
+#load{font-weight:700}small{display:block;margin-top:14px;font-size:13px;color:#4a4a48}
 .hud{position:fixed;z-index:3}
 #top{top:calc(12px + var(--t));right:12px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;max-width:min(400px,58vw)}
 #mis{background:#002a45d9;color:#fff;padding:10px 14px;border-radius:4px}#mt{font-weight:800;font-size:19px;line-height:1.15}#ms{font-weight:400;font-size:15px;font-variant-numeric:tabular-nums}
@@ -42,7 +60,7 @@ button:hover{background:var(--cyan);color:var(--ink)}button:focus-visible{outlin
 #adr{display:grid;grid-template-columns:1fr 92px auto;gap:10px;align-items:end;margin-bottom:8px}#adr label{font-weight:700;color:var(--navy);font-size:15px}#adr input{display:block;width:100%;box-sizing:border-box;min-height:46px;font:400 18px Assistant,Arial,sans-serif;border:2px solid var(--navy);border-radius:4px;padding:4px 10px;background:#fff;color:var(--ink)}#adr button{width:auto;min-height:46px;text-align:center}#aer:empty{display:none}#aer{color:#a3140f;font-weight:700;margin:0 0 8px}
 @media(max-width:600px){#adr{grid-template-columns:1fr 84px}#adr button{grid-column:1/-1}}
 #joy{display:none;bottom:calc(20px + var(--b));left:20px;width:128px;height:128px;border-radius:50%;background:#ffffff55;border:3px solid #fff;touch-action:none}#knob{position:absolute;inset:34px;border-radius:50%;background:#fff;pointer-events:none}
-@media(pointer:coarse){#joy{display:block}#mini{bottom:auto;top:calc(92px + var(--t));left:12px;width:132px;height:86px;border-width:3px}#spd{left:164px;bottom:calc(20px + var(--b));padding:4px 10px}#kmh{font-size:28px}#btns{max-width:52vw;justify-content:flex-start}#btns button{padding:9px 11px;font-size:15px}#tip{bottom:auto;top:40%}#bs{display:none}#bx{display:block}#btns:not(.open) :is(#bm,#bc,#bk,#bp,#bt,#bn){display:none}}
+@media(pointer:coarse){#joy{display:block}#mini{bottom:auto;top:calc(92px + var(--t));left:12px;width:132px;height:86px;border-width:3px}#spd{left:164px;bottom:calc(20px + var(--b));padding:4px 10px}#kmh{font-size:28px}#btns{max-width:52vw;justify-content:flex-start}#btns button{padding:9px 11px;font-size:15px}#tip{bottom:auto;top:54%}#toast{top:38%}#bs{display:none}#bx{display:block}#btns:not(.open) :is(#bm,#bc,#bk,#bp,#bt,#bn){display:none}}
 @media(max-width:600px){#area{font-size:16px}#mt{font-size:16px}#btns{gap:0}}
 #pz{background:var(--yellow);color:var(--ink);padding:8px 12px;font-variant-numeric:tabular-nums}
 .panel h3{margin:18px 0 8px;color:var(--navy);font-size:20px;line-height:1.1}.panel p{margin:0 0 10px}#chm{min-height:22px;font-weight:700;color:var(--navy)}
@@ -54,7 +72,10 @@ button:hover{background:var(--cyan);color:var(--ink)}button:focus-visible{outlin
 </style></head><body>
 <canvas id="c" aria-label="העיר בתלת־ממד"></canvas>
 <div class="logo"><img id="lg" src="logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
-<section id="intro"><div id="load" role="status">טוענים את העיר…</div></section>
+<section id="intro"><div id="art" aria-hidden="true"><img src="art1.jpg" alt=""><img src="art2.jpg" alt=""><img src="art3.jpg" alt=""><img src="art4.jpg" alt=""></div><div id="shade"></div>
+<div id="box"><h1>טירת כרמל</h1><h2>כל העיר, רחוב אחרי רחוב, בתלת־ממד</h2><div id="foot"><div id="ldw"><div id="lrow"><span id="load" role="status">טוענים את העיר…</span><span id="pc">0%</span></div><div id="pbar" role="progressbar" aria-label="טעינת המשחק" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="pb"></div></div>
+<div id="tips" aria-hidden="true"><span>17 מקומות מחכים לזיהוי בסיור. מכירים את כולם?</span><span>40 כוכבים מפוזרים בעיר. כל כמה כוכבים נפתח פרס.</span><span>אפשר לעלות על קו 49 ולעצור בתחנות האמיתיות.</span><span>קריאת חירום? בחרו כבאית, אמבולנס או ניידת.</span></div></div>
+<div id="gow"><button id="go" disabled>התחלת המשחק</button><p>או נגיעה בכל מקום במסך</p></div></div></div></section><div id="cut"></div>
 <div class="hud" id="top"><div id="mis" hidden><div id="mt"></div><div id="ms"></div></div><button id="pz" title="הפרסים שלי"></button><button id="stop" hidden>סיום משימה</button><div id="area"></div></div>
 <div class="hud" id="toast" role="status"><div id="th"></div><div id="ts"></div></div>
 <canvas class="hud" id="mini" width="320" height="208" aria-label="מפה קטנה"></canvas>

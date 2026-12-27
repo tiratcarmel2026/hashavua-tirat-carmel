@@ -37,7 +37,7 @@ export function makeLook(R,S,cam,Q){
   const mF=M({t:main.texture,a:ao2.texture,b0:b[0][0].texture,b1:b[1][0].texture,b2:b[2][0].texture,td:main.depthTexture,ip:new THREE.Matrix4,cw:new THREE.Matrix4,cp:new THREE.Vector3,sd:new THREE.Vector3,hz:new THREE.Color,su:new THREE.Color,ex:1,ng:0,tm:0,on:1},DP+`uniform sampler2D t,a,b0,b1,b2;uniform mat4 cw;uniform vec3 cp,sd,hz,su;uniform float ex,ng,tm,on;
     vec3 aces(vec3 c){c=mat3(.59719,.076,.0284,.35458,.90834,.13383,.04823,.01566,.83777)*c;vec3 p=c*(c+.0245786)-.000090537,q=c*(.983729*c+.432951)+.238081;return clamp(mat3(1.60475,-.10208,-.00327,-.53108,1.10813,-.07276,-.07367,-.00605,1.07602)*(p/q),0.,1.);}
     void main(){vec3 c=texture2D(t,v).rgb;float z=texture2D(td,v).r;vec3 p=vp(v),w=(cw*vec4(p,1.)).xyz-cp;float d=length(w);vec3 vd=w/d;float sg=pow(max(dot(vd,sd),0.),6.);
-    if(z<.99999){float k=mix(1.,texture2D(a,v).r,on);c*=mix(vec3(k*k*.55+k*.45),vec3(pow(k,.75),k*.98,k*1.02),k*k);
+    if(z<.9999995){float k=mix(1.,texture2D(a,v).r,on);c*=mix(vec3(k*k*.55+k*.45),vec3(pow(k,.75),k*.98,k*1.02),k*k);
       float hf=exp(-max(0.,cp.y+w.y*.5)*.0035),f=1.-exp(-pow(d*.00052*(.55+.6*hf),1.25));c=mix(c,mix(hz,hz*.7+su*.55,sg*(1.-ng)),min(f,.985));}
     c+=(texture2D(b0,v).rgb*.35+texture2D(b1,v).rgb*.3+texture2D(b2,v).rgb*.3)/ex*(.32+.5*ng)*on;
     c=aces(c*ex/.6);
