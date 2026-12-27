@@ -9,8 +9,7 @@
 :root{--cyan:#00BFDD;--yellow:#F5BD17;--lime:#BFD330;--blue:#00A8CB;--navy:#005589;--ink:#1D1D1B;color-scheme:light;--t:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html,body{margin:0;height:100%;overflow:hidden;background:var(--navy);color:var(--ink);font:400 16px/1.4 Assistant,Arial,sans-serif;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
-#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block;filter:contrast(1.07) saturate(1.06)}
-body::after{content:'';position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 58%,#00101c59)}
+#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block}
 button{font:700 16px/1.1 Assistant,Arial,sans-serif;min-height:44px;padding:10px 16px;border:0;border-radius:4px;background:#fff;color:var(--navy);cursor:pointer;touch-action:manipulation}
 button:hover{background:var(--cyan);color:var(--ink)}button:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
 .logo{position:fixed;top:0;left:0;z-index:5;background:#fff;border-bottom-right-radius:100% 100%;box-shadow:9px 9px 0 0 var(--cyan);padding:calc(14px + var(--t)) 88px 66px 18px;pointer-events:none}
@@ -21,13 +20,16 @@ button:hover{background:var(--cyan);color:var(--ink)}button:focus-visible{outlin
 #load{font-weight:700;font-size:22px}small{display:block;margin-top:14px;font-size:13px;color:#4a4a48}
 .hud{position:fixed;z-index:3}
 #top{top:calc(12px + var(--t));right:12px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;max-width:min(400px,58vw)}
-#mis{background:var(--navy);color:#fff;padding:10px 14px;border-radius:4px}#mt{font-weight:800;font-size:19px;line-height:1.15}#ms{font-weight:400;font-size:15px;font-variant-numeric:tabular-nums}
-#area{color:#fff;font-weight:800;font-size:24px;line-height:1.1;padding-inline-start:10px;border-inline-start:4px solid var(--yellow);text-shadow:0 0 6px #00304f,0 1px 3px #00304f;opacity:0}
-#area.on{animation:ar 5s both}@keyframes ar{0%{opacity:0;clip-path:inset(0 0 0 100%)}10%,80%{opacity:1;clip-path:inset(-9px)}100%{opacity:0;clip-path:inset(-9px)}}
+#mis{background:#002a45d9;color:#fff;padding:10px 14px;border-radius:4px}#mt{font-weight:800;font-size:19px;line-height:1.15}#ms{font-weight:400;font-size:15px;font-variant-numeric:tabular-nums}
+#area{color:#fff;font-weight:700;font-size:18px;line-height:1.1;text-shadow:0 0 5px #00203a,0 1px 3px #00203a}
+#area.on{animation:ar .9s both}@keyframes ar{0%{opacity:0}100%{opacity:1}}
 #mini{bottom:calc(14px + var(--b));left:14px;width:252px;height:164px;border-radius:6px;border:3px solid #fff;background:var(--blue)}
 #spd{bottom:calc(26px + var(--b));left:280px;background:#fff;color:var(--navy);padding:6px 14px;border-radius:4px;font-weight:700}#kmh{font-size:38px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
 #btns{bottom:calc(14px + var(--b));right:12px;display:flex;flex-wrap:wrap;gap:8px;max-width:min(780px,68vw)}
-#btns button{background:var(--navy);color:#fff}#btns button:hover{background:var(--cyan);color:var(--ink)}
+#btns{gap:0;background:#002a45c9;border-radius:4px;padding:0 4px}#btns button{background:none;color:#fff;padding:10px 12px;text-shadow:0 1px 2px #00203a}#btns #br{border-radius:4px;text-shadow:none}
+#bx{display:none}
+#vw{left:50%;bottom:calc(22% + var(--b));transform:translateX(-50%);color:#fff;font-weight:700;font-size:20px;text-shadow:0 0 6px #00203a,0 1px 3px #00203a;opacity:0;pointer-events:none}#vw.on{animation:vw 2s both}@keyframes vw{0%,100%{opacity:0}12%,75%{opacity:1}}
+.clean .hud:not(#joy):not(#unc):not(#vw){display:none!important}#unc{bottom:calc(14px + var(--b));right:12px;background:#002a45c9;color:#fff}#btns button:hover{background:var(--cyan);color:var(--ink)}
 #clk{font-variant-numeric:tabular-nums}
 #toast{top:22%;left:50%;width:min(620px,92vw);transform:translateX(-50%);text-align:center;color:#fff;opacity:0;pointer-events:none;transition:opacity .35s;text-shadow:0 0 8px #00304f,0 2px 5px #00304f}#toast.on{opacity:1}
 #th{font-weight:800;font-size:clamp(34px,6vw,58px);line-height:1}#ts{font-weight:700;font-size:19px;margin-top:8px}
@@ -40,8 +42,8 @@ button:hover{background:var(--cyan);color:var(--ink)}button:focus-visible{outlin
 #adr{display:grid;grid-template-columns:1fr 92px auto;gap:10px;align-items:end;margin-bottom:8px}#adr label{font-weight:700;color:var(--navy);font-size:15px}#adr input{display:block;width:100%;box-sizing:border-box;min-height:46px;font:400 18px Assistant,Arial,sans-serif;border:2px solid var(--navy);border-radius:4px;padding:4px 10px;background:#fff;color:var(--ink)}#adr button{width:auto;min-height:46px;text-align:center}#aer:empty{display:none}#aer{color:#a3140f;font-weight:700;margin:0 0 8px}
 @media(max-width:600px){#adr{grid-template-columns:1fr 84px}#adr button{grid-column:1/-1}}
 #joy{display:none;bottom:calc(20px + var(--b));left:20px;width:128px;height:128px;border-radius:50%;background:#ffffff55;border:3px solid #fff;touch-action:none}#knob{position:absolute;inset:34px;border-radius:50%;background:#fff;pointer-events:none}
-@media(pointer:coarse){#joy{display:block}#mini{bottom:auto;top:calc(92px + var(--t));left:12px;width:132px;height:86px;border-width:3px}#spd{left:164px;bottom:calc(20px + var(--b));padding:4px 10px}#kmh{font-size:28px}#btns{max-width:52vw;justify-content:flex-start}#btns button{padding:9px 11px;font-size:15px}#tip{bottom:auto;top:40%}#bs{display:none}}
-@media(max-width:600px){#area{font-size:20px}#mt{font-size:16px}#btns{gap:6px}}
+@media(pointer:coarse){#joy{display:block}#mini{bottom:auto;top:calc(92px + var(--t));left:12px;width:132px;height:86px;border-width:3px}#spd{left:164px;bottom:calc(20px + var(--b));padding:4px 10px}#kmh{font-size:28px}#btns{max-width:52vw;justify-content:flex-start}#btns button{padding:9px 11px;font-size:15px}#tip{bottom:auto;top:40%}#bs{display:none}#bx{display:block}#btns:not(.open) :is(#bm,#bc,#bk,#bp,#bt,#bn){display:none}}
+@media(max-width:600px){#area{font-size:16px}#mt{font-size:16px}#btns{gap:0}}
 #pz{background:var(--yellow);color:var(--ink);padding:8px 12px;font-variant-numeric:tabular-nums}
 .panel h3{margin:18px 0 8px;color:var(--navy);font-size:20px;line-height:1.1}.panel p{margin:0 0 10px}#chm{min-height:22px;font-weight:700;color:var(--navy)}
 #chl{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}#chl .ch{background:#e6eef2;color:var(--ink);text-align:center;padding:6px 6px 10px;border:3px solid transparent}#chl .ch[aria-pressed=true]{border-color:var(--cyan);background:#fff}#chl img{display:block;width:auto;height:130px;margin:0 auto 4px}#chl strong{display:block;font-weight:800;font-size:17px}#chl span{display:block;font-weight:400;font-size:14px;line-height:1.25;margin-top:3px}#chl .lk img{filter:brightness(0) opacity(.28)}
@@ -58,7 +60,8 @@ button:hover{background:var(--cyan);color:var(--ink)}button:focus-visible{outlin
 <canvas class="hud" id="mini" width="320" height="208" aria-label="מפה קטנה"></canvas>
 <div class="hud" id="spd" hidden><span id="kmh">0</span> קמ"ש</div>
 <div class="hud" id="joy" aria-label="ג׳ויסטיק תנועה"><div id="knob"></div></div>
-<div class="hud" id="btns"><button id="br" hidden style="background:var(--yellow);color:var(--ink)">חזרה לכביש (R)</button><button id="be">כניסה לרכב</button><button id="bh" hidden>צופר</button><button id="bm">משימות</button><button id="bc">רכבים</button><button id="bk">דמויות</button><button id="bp">מפה</button><button id="bv">מבט</button><button id="bt" title="קידום השעה">שעה <span id="clk">16:12</span></button><button id="bs">צליל</button></div>
+<div class="hud" id="btns"><button id="br" hidden style="background:var(--yellow);color:var(--ink)">חזרה לכביש (R)</button><button id="be">כניסה לרכב</button><button id="bh" hidden>צופר</button><button id="bx" aria-expanded="false">תפריט</button><button id="bm">משימות</button><button id="bc">רכבים</button><button id="bk">דמויות</button><button id="bp">מפה</button><button id="bv">מבט</button><button id="bt" title="קידום השעה">שעה <span id="clk">16:12</span></button><button id="bn">מסך נקי</button><button id="bs">צליל</button></div>
+<div class="hud" id="vw" role="status"></div><button class="hud" id="unc" hidden>הצגת הכפתורים</button>
 <div class="hud" id="tip" hidden></div>
 <section class="panel" id="miss" hidden><h2>משימות</h2><div><button data-m="tour">סיור בעיר<span>17 מקומות מוכרים. עקבו אחרי המסלול ונסו לזהות לפני שהשם מופיע.</span></button><button data-m="call">קריאת חירום<span>כבאית, אמבולנס או ניידת. הגיעו לרחוב לפני שהזמן נגמר.</span></button><button data-m="bus">קו 49<span>שמונה תחנות אמיתיות. עצרו בעיגול ואספו נוסעים.</span></button><button data-m="clean">עיר נקייה<span>אספו שמונה פריטי פסולת ברחובות שסביבכם, ברגל.</span></button></div><p id="prog"></p><button data-x>חזרה למשחק</button></section>
 <section class="panel" id="cars" hidden><h2>במה נוסעים?</h2><div></div><h3>צבע הרכב הפרטי</h3><p id="pal"></p><button data-x>חזרה למשחק</button></section>
