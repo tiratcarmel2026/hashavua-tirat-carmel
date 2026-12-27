@@ -11,7 +11,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem('tira3d-'+k))??
 const img=s=>new Promise((r,j)=>{const i=new Image;i.onload=()=>r(i);i.onerror=j;i.src=s});
 const say=(t,p)=>{$('load').textContent=t;bar(p);return new Promise(r=>setTimeout(r,60))},bar=p=>{$('pc').textContent=Math.round(p)+'%';$('pb').style.transform=`scaleX(${p/100})`;$('pbar').setAttribute('aria-valuenow',Math.round(p))};
 // city data with real download progress
-const city=async()=>{const r=await fetch('city.json');if(!r.body?.getReader)return r.json();const d=r.body.getReader(),a=[];let n=0;for(;;){const{done,value}=await d.read();if(done)break;a.push(value);n+=value.length;bar(4+Math.min(1,n/1923629)*30)}return JSON.parse(await new Blob(a).text())};
+const city=async()=>{const r=await fetch('city.json');if(!r.body?.getReader)return r.json();const d=r.body.getReader(),a=[];let n=0;for(;;){const{done,value}=await d.read();if(done)break;a.push(value);n+=value.length;bar(4+Math.min(1,n/1935476)*30)}return JSON.parse(await new Blob(a).text())};
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),lerp=(a,b,t)=>a+(b-a)*t,ang=a=>Math.atan2(Math.sin(a),Math.cos(a));
 
 async function boot(){
