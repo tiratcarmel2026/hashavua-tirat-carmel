@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="מסכמים 2026: האנשים, הארגון והדרך ל־2027 – מידעון מיוחד לעובדות ולעובדי עיריית טירת כרמל">
+<meta property="og:title" content="מסכמים 2026 – עיריית טירת כרמל">
+<title>מסכמים 2026 – סיכום שנה לעובדות ולעובדי עיריית טירת כרמל</title>
+<style>
+/*
+VOICE: official-warm municipal news site, proud and clean
+IDEA: the city's weekly printed magazine, set on a news site you page through like a Hebrew book
+PICTURE: the open flipbook on a navy stage with the three brand arcs behind it
+COLOUR and TYPE: white site, navy stage, cyan/yellow/lime accents; Assistant 300/400/700/800
+LAYOUT: header, reader band (intro + book + thumbnails), story cards, videos, issues, footer
+*/
+@font-face{font-family:A;font-weight:300;src:url(../assets/assistant-hebrew-300-normal.woff2) format("woff2"),url(../assets/assistant-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:A;font-weight:400;src:url(../assets/assistant-hebrew-400-normal.woff2) format("woff2"),url(../assets/assistant-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:A;font-weight:700;src:url(../assets/assistant-hebrew-700-normal.woff2) format("woff2"),url(../assets/assistant-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:A;font-weight:800;src:url(../assets/assistant-hebrew-800-normal.woff2) format("woff2"),url(../assets/assistant-latin-800-normal.woff2) format("woff2")}
+:root{--cyan:#00BFDD;--yellow:#F5BD17;--lime:#BFD330;--blue:#00A8CB;--navy:#005589;--deep:#0F1C70;--ink:#1D1D1B;--muted:#6F6F6E;--coral:#F26649;--orange:#FF4E00;--stage:#004A78;--soft:#F3F8FB;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+html,body{height:100%}body{margin:0;background:var(--stage);color:var(--ink);font:300 17px/1.55 A,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 0 #e7eef2}
+.hdr .wrap{display:flex;align-items:center;gap:24px;height:72px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;margin-inline-end:auto}
+.brand b{font-weight:800;font-size:22px;color:var(--navy);line-height:1}
+.brand small{display:block;font-size:13px;color:var(--muted);font-weight:400;margin-top:3px}
+.hdr nav{display:flex;gap:6px;flex-wrap:wrap}
+.hdr nav a{text-decoration:none;font-weight:700;font-size:15px;padding:8px 12px;border-radius:20px}
+.hdr nav a:hover{background:var(--soft);color:var(--navy)}
+.hdr .logo{order:9;height:46px}
+.hdr .logo img{height:100%;display:block}
+.stripe{height:5px;display:grid;grid-template-columns:2fr 1fr 1fr}
+.stripe i:nth-child(1){background:var(--cyan)}.stripe i:nth-child(2){background:var(--lime)}.stripe i:nth-child(3){background:var(--yellow)}
+@media(max-width:820px){.hdr nav{display:none}.brand b{font-size:19px}}
+/* reader band */
+.band-reader{position:relative;flex:1;background:var(--stage);color:#fff;overflow:hidden;padding:12px 0;display:flex;flex-direction:column;justify-content:center}
+.band-reader .reader{flex:1;display:flex;flex-direction:column;justify-content:center;width:100%}
+.iss{font-weight:700;font-size:14px;color:var(--navy);background:var(--soft);padding:5px 14px;border-radius:16px}
+@media(max-width:600px){.iss{display:none}.meta .btn{padding:0 12px;font-size:13px}.meta{gap:8px;flex-wrap:wrap}}
+.band-reader .arcs{position:absolute;inset:auto auto -120px -120px;width:620px;height:620px;opacity:.16;pointer-events:none}
+.band-reader .arcs2{position:absolute;top:-180px;right:-160px;width:480px;height:480px;opacity:.1;pointer-events:none;transform:scaleX(-1)}
+.intro{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:18px}
+.intro .k{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:14px;background:var(--yellow);color:var(--ink);border-radius:16px;padding:4px 14px}
+.intro h1{font-weight:800;font-size:clamp(28px,3.6vw,42px);line-height:1.05;margin:8px 0 4px;text-wrap:balance}
+.intro p{margin:0;font-size:18px;opacity:.9;max-width:560px}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:22px;font:700 15px A,sans-serif;cursor:pointer;border:2px solid rgba(255,255,255,.75);background:transparent;color:#fff;text-decoration:none}
+.btn:hover{background:#fff;color:var(--navy)}
+.btn.solid{background:var(--cyan);border-color:var(--cyan);color:var(--ink)}
+.btn:focus-visible,.arrow:focus-visible,.th:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.stage{position:relative;display:flex;align-items:center;justify-content:center;perspective:2800px}
+.book{flex:none;position:relative;transition:transform .8s cubic-bezier(.45,.05,.3,1);transform-style:preserve-3d;filter:drop-shadow(0 26px 34px rgba(0,20,45,.45))}
+.leaf{position:absolute;top:0;left:0;width:50%;height:100%;transform-origin:right center;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.45,.05,.3,1)}
+.leaf.f{transform:rotateY(-180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;background:#fff;cursor:pointer}
+.face.b{transform:rotateY(180deg)}
+.face .sh{position:absolute;inset:0;pointer-events:none;transition:opacity .5s}
+.face.fr .sh{background:linear-gradient(to left,rgba(0,0,0,.22),rgba(0,0,0,.05) 4%,transparent 9%)}
+.face.b .sh{background:linear-gradient(to right,rgba(0,0,0,.22),rgba(0,0,0,.05) 4%,transparent 9%)}
+.leaf.turning .face.fr .sh{background:linear-gradient(to left,rgba(0,0,0,.35),rgba(0,0,0,.08) 50%,rgba(255,255,255,.15))}
+.leaf.turning .face.b .sh{background:linear-gradient(to right,rgba(0,0,0,.35),rgba(0,0,0,.08) 50%,rgba(255,255,255,.15))}
+.single .face .sh{display:none}
+.curl{position:absolute;left:0;bottom:0;width:44px;height:44px;z-index:5;background:linear-gradient(45deg,var(--stage) 0 50%,#cfd8de 50%,#f7f9fa 72%,#e3e9ed);box-shadow:3px -3px 8px rgba(0,0,0,.18);transition:width .25s,height .25s;pointer-events:none}
+.face.fr:hover .curl{width:76px;height:76px}
+.face.b .curl,.face.e .curl{display:none}
+.scaler{position:absolute;top:0;left:0;width:600px;height:820px;transform-origin:0 0}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:20;width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:var(--navy);font:800 24px A,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center}
+.arrow:hover{background:var(--yellow)}
+.arrow[disabled]{opacity:0;pointer-events:none}
+.arrow.next{left:0}.arrow.prev{right:0}
+@media(max-width:759px){.arrow{width:42px;height:42px;font-size:20px;opacity:.92}.arrow.next{left:-6px}.arrow.prev{right:-6px}}
+.meta{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:16px;font-size:15px}
+.meta output{font-weight:700;min-width:8em;text-align:center}
+.prog{height:4px;background:rgba(255,255,255,.2);border-radius:2px;flex:1;max-width:420px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--yellow);width:0;transition:width .6s;margin-inline-start:0}
+.thumbs{display:flex;gap:10px;overflow-x:auto;padding:14px 2px 6px;scroll-snap-type:x mandatory;justify-content:safe center}
+.th{flex:none;scroll-snap-align:center;width:72px;height:98px;border-radius:5px;overflow:hidden;position:relative;border:2px solid transparent;cursor:pointer;background:#fff;padding:0;opacity:.6;transition:opacity .2s,transform .2s}
+.th:hover{opacity:1;transform:translateY(-3px)}
+.th.on{opacity:1;border-color:var(--yellow)}
+.th .scaler{transform:scale(.12)}
+.th span{position:absolute;bottom:0;left:0;right:0;background:rgba(0,40,70,.85);color:#fff;font:700 11px A,sans-serif;padding:1px 0;z-index:2}
+.hint{text-align:center;font-size:13px;opacity:.7;margin-top:4px}
+/* sections */
+.sec{padding:clamp(40px,6vw,72px) 0}
+.sec.soft{background:var(--soft)}
+.sec h2.t{font-weight:800;font-size:clamp(28px,3.4vw,40px);color:var(--navy);margin:0 0 6px;line-height:1.1}
+.sec .lead{margin:0 0 26px;color:var(--muted);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 0 #e3ecf1,0 12px 30px rgba(0,60,100,.08);display:flex;flex-direction:column;text-decoration:none;cursor:pointer;transition:transform .2s;border:0;padding:0;text-align:inherit;font:inherit;color:inherit}
+.card:hover{transform:translateY(-4px)}
+.card .im{aspect-ratio:16/10;background:center/cover;position:relative}
+.card .im em{position:absolute;bottom:12px;right:12px;font-style:normal;font-weight:700;font-size:13px;padding:3px 12px;border-radius:14px;background:var(--cyan);color:var(--ink)}
+.card .tx{padding:16px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{margin:0;font-weight:800;font-size:21px;line-height:1.2;color:var(--ink)}
+.card p{margin:0;font-size:15.5px;color:var(--muted)}
+.card .go{margin-top:auto;padding-top:8px;font-weight:700;font-size:14px;color:var(--navy)}
+.card.big{grid-column:span 2}
+@media(max-width:640px){.card.big{grid-column:auto}}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px}
+.vcard{background:var(--navy);border-radius:18px;overflow:hidden;color:#fff}
+.vcard video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+.vcard div{padding:12px 16px 16px}
+.vcard b{display:block;font-size:18px;font-weight:800}
+.vcard span{font-size:14px;opacity:.85}
+.issues{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:22px}
+.issue{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 2px 0 #e3ecf1;text-decoration:none}
+.issue .cv{aspect-ratio:600/820;background:url(../assets/parking.jpg) center/cover;position:relative}
+.issue .cv b{position:absolute;bottom:0;left:0;right:0;background:var(--navy);color:#fff;font-weight:800;padding:10px 14px;font-size:17px;line-height:1.2}
+.issue .cv.soon{background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--navy);font-weight:800;font-size:20px;border:2px dashed #b9d3e2;border-radius:16px}
+.issue p{margin:0;padding:10px 14px;font-size:14px;color:var(--muted)}
+/* footer */
+.ftr{background:var(--navy);color:#fff;padding:44px 0 30px}
+.ftr .wrap{display:grid;grid-template-columns:260px 1fr auto;gap:32px;align-items:center}
+.ftr .lg{background:#fff;border-radius:18px;padding:18px 22px}
+.ftr .lg img{width:100%;display:block}
+.ftr h3{margin:0 0 6px;font-weight:800;font-size:24px}
+.ftr p{margin:0;opacity:.88;font-size:15px}
+.ftr .hot{text-align:center;border:2px solid rgba(255,255,255,.4);border-radius:16px;padding:12px 22px}
+.ftr .hot b{display:block;font-size:40px;font-weight:800;color:var(--yellow);line-height:1}
+@media(max-width:820px){.ftr .wrap{grid-template-columns:1fr}.ftr .lg{max-width:240px}}
+@media(prefers-reduced-motion:reduce){.leaf,.book{transition:none}html{scroll-behavior:auto}}
+.reader:fullscreen{background:var(--stage);padding:20px;overflow:auto}
+</style>
+<style>
+:root{--ch:var(--cyan)}
+.pg{position:relative;width:600px;height:820px;background:#fff;overflow:hidden;font:300 15px/1.55 A,sans-serif;color:var(--ink)}
+.pg .pad{position:absolute;inset:0 0 46px 0;padding:40px 44px 0}
+.foot{position:absolute;left:0;right:0;bottom:0;height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 44px;font-size:12px;color:var(--muted);border-top:1px solid #E6EEF3}
+.foot b{font-weight:800;color:var(--navy);font-size:14px}
+/* chapter header */
+.chn{display:flex;align-items:flex-end;gap:14px;margin-bottom:10px}
+.chn .no{font-weight:800;font-size:64px;line-height:.8;color:transparent;-webkit-text-stroke:2px var(--ch)}
+.chn .lbl{font-weight:800;font-size:13px;letter-spacing:.02em;color:var(--ch);padding-bottom:4px}
+.pg h1{font-weight:800;font-size:36px;line-height:1.08;color:var(--deep);margin:0 0 10px;text-wrap:balance}
+.lead{font-size:16.5px;line-height:1.55;font-weight:400;color:#33414d;margin:0 0 16px;padding-bottom:14px;border-bottom:3px solid var(--ch)}
+.pg p{margin:0 0 10px}
+.pg h3{font-weight:800;font-size:18px;color:var(--navy);margin:16px 0 8px}
+ul.ck{list-style:none;margin:0 0 10px;padding:0}
+ul.ck li{position:relative;padding:0 26px 0 0;margin-bottom:10px;line-height:1.5;font-size:15.5px}
+ul.ck li::before{content:"";position:absolute;right:0;top:.32em;width:15px;height:15px;border-radius:50%;background:var(--ch)}
+ul.ck li::after{content:"";position:absolute;right:5px;top:calc(.32em + 3px);width:4px;height:7px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.look{background:var(--deep);color:#fff;border-radius:16px;padding:18px 22px;margin-top:16px;position:relative}
+.look b.t{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:800;font-size:13px;border-radius:12px;padding:2px 12px;margin-bottom:6px}
+.look p{margin:0;font-size:15px;line-height:1.5;font-weight:400}
+.box{background:var(--soft);border-radius:16px;padding:16px 20px}
+.ico{width:46px;height:46px;border-radius:14px;background:var(--ch);display:flex;align-items:center;justify-content:center;flex:none}
+.ico svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ph{border-radius:14px;overflow:hidden;background:#eef3f6}
+.ph img{display:block;width:100%;height:auto}
+.cap{font-size:12px;color:var(--muted);margin-top:4px}
+/* cover */
+.cv{background:var(--deep);color:#fff}
+.cv .logo{position:absolute;top:0;left:0;width:200px;height:150px;background:#fff;border-bottom-right-radius:100% 100%;box-shadow:10px 10px 0 0 var(--cyan);padding:18px 52px 40px 20px}
+.cv .logo img{width:100%;display:block}
+.cv .yr{position:absolute;top:34px;right:44px;text-align:left;direction:ltr;font-weight:800;font-size:128px;line-height:.8;color:transparent;-webkit-text-stroke:3px var(--cyan)}
+.cv .k{position:absolute;top:150px;right:44px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:14px;border-radius:14px;padding:4px 14px}
+.cv h1.big{position:absolute;top:186px;right:44px;left:44px;font-size:76px;line-height:.95;color:#fff;margin:0}
+.cv .sub{position:absolute;top:340px;right:44px;left:44px;font-size:20px;font-weight:400;color:#cfe6f2;margin:0}
+.cv .pic{position:absolute;top:386px;right:44px;left:44px;border-radius:18px 18px 18px 90px;overflow:hidden;border:4px solid #fff}
+.cv .pic img{display:block;width:100%;height:auto}
+.cv .arcs{position:absolute;bottom:22px;right:44px;display:flex;gap:8px}
+.cv .arcs i{display:block;width:60px;height:8px;border-radius:4px}
+.cv .ft{position:absolute;bottom:12px;left:44px;font-size:13px;color:#cfe6f2;font-weight:700}
+/* toc */
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:c}
+.toc li a{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #E6EEF3;text-decoration:none;cursor:pointer}
+.toc li a i{font-style:normal;font-weight:800;font-size:22px;color:transparent;-webkit-text-stroke:1.4px var(--c,var(--cyan))}
+.toc li a span{font-weight:700;font-size:16px;line-height:1.3;color:var(--ink)}
+.toc li a span small{display:block;font-weight:300;font-size:12.5px;line-height:1.3;color:var(--muted)}
+.toc li a b{font-weight:800;color:var(--navy);font-size:16px}
+/* numbers */
+.stats{display:grid;grid-template-columns:1fr;gap:12px;margin:6px 0 14px}
+.st{display:grid;grid-template-columns:220px 1fr;align-items:center;gap:18px;border-radius:18px;padding:36px 26px;background:var(--soft)}
+.st b{font-weight:800;font-size:82px;line-height:1;color:var(--deep);direction:ltr;text-align:right}
+.st span{font-weight:700;font-size:21px;color:var(--navy);line-height:1.25}
+.st:nth-child(1){background:var(--deep)}.st:nth-child(1) b{color:#fff}.st:nth-child(1) span{color:#bfe9f4}
+.st:nth-child(2) b{color:var(--blue)}
+.st:nth-child(3) b{color:#8a9aa6}
+/* grids */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pg .card{background:var(--soft);border-radius:16px;padding:16px 18px;box-shadow:none;cursor:auto;display:block}.pg .card:hover{transform:none}
+.card h4{margin:10px 0 4px;font-weight:800;font-size:17px;color:var(--navy);line-height:1.25}
+.card p{margin:0;font-size:14.6px;line-height:1.5}
+.rowi{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
+.rowi h4{margin:0 0 2px;font-weight:800;font-size:16.5px;color:var(--navy)}
+.rowi p{margin:0;font-size:15.2px;line-height:1.55}
+/* reward */
+.bars{display:flex;gap:10px;align-items:flex-end;height:132px;margin:10px 0 8px;padding:0 6px;border-bottom:2px solid #d6e3ea}
+.bars div{flex:1;border-radius:10px 10px 0 0;background:var(--ch);display:flex;flex-direction:column;justify-content:flex-start;align-items:center;color:#fff;font-weight:800;padding-top:8px;font-size:15px}
+.bars div small{font-weight:400;font-size:11.5px;opacity:.9}
+.blab{display:flex;gap:10px;padding:0 6px;font-size:12.5px;color:var(--muted);text-align:center}.blab span{flex:1}
+.big2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.big2 div{border-radius:16px;padding:14px 16px;background:var(--deep);color:#fff}
+.big2 div:nth-child(2){background:var(--navy)}
+.big2 b{display:block;font-weight:800;font-size:38px;line-height:1;color:var(--yellow)}
+.big2 span{font-size:13.6px;line-height:1.4;display:block;margin-top:6px}
+.note{font-size:12px;color:var(--muted);line-height:1.45}
+/* managers channels */
+.chan{border-radius:18px;padding:18px 20px;margin-bottom:16px;border:2px solid var(--ch)}
+.chan .h{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.chan h4{margin:0;font-weight:800;font-size:17px;color:var(--navy)}
+.chan .pills{display:flex;gap:6px}
+.chan .pills em{font-style:normal;background:var(--ch);color:var(--ink);font-weight:800;font-size:13px;border-radius:12px;padding:3px 10px;white-space:nowrap}
+.chan p{margin:8px 0 0;font-size:15px;line-height:1.55}
+/* roadmap */
+.road{list-style:none;margin:6px 0 0;padding:0;position:relative}
+.road::before{content:"";position:absolute;right:19px;top:8px;bottom:8px;width:3px;background:linear-gradient(var(--cyan),var(--lime),var(--yellow))}
+.road li{position:relative;display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.road li i{flex:none;width:41px;height:41px;border-radius:50%;background:#fff;border:3px solid var(--cyan);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;color:var(--deep);font-size:16px;position:relative;z-index:1}
+.road li:nth-child(n+4) i{border-color:var(--lime)}.road li:nth-child(n+7) i{border-color:var(--yellow)}
+.road li span{background:var(--soft);border-radius:14px;padding:12px 16px;flex:1;font-size:16px;line-height:1.35;font-weight:400}
+/* ceo */
+.ceo{background:#FFF8E6}
+.ceo .q{font-weight:800;font-size:90px;line-height:.6;color:var(--yellow);margin-top:20px;height:44px}
+.ceo p{font-size:18.4px;line-height:1.85;font-weight:400;color:#2a3540}
+.ceo .sig{margin-top:18px;padding-top:14px;border-top:3px solid var(--yellow)}
+.ceo .sig b{display:block;font-weight:800;font-size:21px;color:var(--navy)}
+.ceo .sig span{font-size:14px;color:var(--muted)}
+/* back */
+.bk{background:var(--deep);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px}
+.bk .yr{font-weight:800;font-size:150px;line-height:.85;color:transparent;-webkit-text-stroke:3px var(--cyan);direction:ltr}
+.bk h2{font-weight:800;font-size:34px;margin:18px 0 8px}
+.bk p{margin:0;color:#cfe6f2;font-size:17px}
+.bk .lg{margin-top:40px;background:#fff;border-radius:18px;padding:16px 26px;width:230px}
+.bk .lg img{width:100%;display:block}
+.pend{border:2px dashed #b9d3e2;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--navy);font-weight:700;font-size:13px;text-align:center;background:var(--soft)}
+.pend .ico{background:var(--ch)}
+/* ===== festive theme ===== */
+:root{--pink:#FF4676;--gold:#F5BD17}
+.hd{position:relative;margin:-40px -44px 14px;padding:28px 44px 18px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22160%22%20viewBox%3D%220%200%20300%20160%22%3E%3Cg%20opacity%3D%22.95%22%3E%3Crect%20x%3D%2220%22%20y%3D%2218%22%20width%3D%2210%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23F5BD17%22%20transform%3D%22rotate%2830%2025%2020%29%22/%3E%3Crect%20x%3D%22250%22%20y%3D%2230%22%20width%3D%2212%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%2300BFDD%22%20transform%3D%22rotate%28-40%20256%2032%29%22/%3E%3Crect%20x%3D%22140%22%20y%3D%22120%22%20width%3D%2210%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23BFD330%22%20transform%3D%22rotate%2860%20145%20122%29%22/%3E%3Crect%20x%3D%2280%22%20y%3D%2270%22%20width%3D%229%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23FF4676%22%20transform%3D%22rotate%28-20%2084%2072%29%22/%3E%3Crect%20x%3D%22200%22%20y%3D%2296%22%20width%3D%2211%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23F5BD17%22%20transform%3D%22rotate%2875%20205%2098%29%22/%3E%3Crect%20x%3D%22275%22%20y%3D%22130%22%20width%3D%229%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23FF4676%22%20transform%3D%22rotate%2815%20279%20132%29%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22130%22%20r%3D%223%22%20fill%3D%22%2300BFDD%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%2240%22%20r%3D%222.6%22%20fill%3D%22%23FF4676%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%2222%22%20r%3D%222.2%22%20fill%3D%22%23BFD330%22/%3E%3Ccircle%20cx%3D%22230%22%20cy%3D%2270%22%20r%3D%222%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2290%22%20r%3D%221.8%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22160%22%20cy%3D%2280%22%20r%3D%221.6%22%20fill%3D%22%23F5BD17%22/%3E%3Cpath%20d%3D%22M100%20140%20l3%20-7%20l3%207%20l-7%20-4%20h8%20z%22%20fill%3D%22%23F5BD17%22/%3E%3Cpath%20d%3D%22M290%2060%20l2%20-5%20l2%205%20l-5%20-3%20h6%20z%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(135deg,#0F1C70 0%,#1B2A8C 60%,#2a1f7a 100%);background-size:300px 160px,auto;color:#fff}
+.hd::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:6px;background:linear-gradient(90deg,var(--pink),var(--gold),var(--lime),var(--cyan))}
+.hd .chn .no{-webkit-text-stroke:0;color:var(--gold);text-shadow:0 0 18px rgba(245,189,23,.45)}
+.hd .chn .lbl{color:#fff!important;background:rgba(255,255,255,.14);border-radius:12px;padding:3px 12px;margin-bottom:6px}
+.hd h1{color:#fff!important;margin:0!important;text-shadow:0 2px 8px rgba(10,20,80,.6)}
+.pg .lead{border-bottom:0;padding-bottom:0}
+.toc .hd .lbl{background:var(--pink)!important}
+.toc li a i{-webkit-text-stroke:0;color:var(--c,var(--pink))}
+.look{background:linear-gradient(135deg,var(--pink),#C9336B)!important}
+.look b.t{background:#fff!important;color:#C9336B!important}
+.st:nth-child(1){background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22160%22%20viewBox%3D%220%200%20300%20160%22%3E%3Cg%20opacity%3D%22.95%22%3E%3Crect%20x%3D%2220%22%20y%3D%2218%22%20width%3D%2210%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23F5BD17%22%20transform%3D%22rotate%2830%2025%2020%29%22/%3E%3Crect%20x%3D%22250%22%20y%3D%2230%22%20width%3D%2212%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%2300BFDD%22%20transform%3D%22rotate%28-40%20256%2032%29%22/%3E%3Crect%20x%3D%22140%22%20y%3D%22120%22%20width%3D%2210%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23BFD330%22%20transform%3D%22rotate%2860%20145%20122%29%22/%3E%3Crect%20x%3D%2280%22%20y%3D%2270%22%20width%3D%229%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23FF4676%22%20transform%3D%22rotate%28-20%2084%2072%29%22/%3E%3Crect%20x%3D%22200%22%20y%3D%2296%22%20width%3D%2211%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23F5BD17%22%20transform%3D%22rotate%2875%20205%2098%29%22/%3E%3Crect%20x%3D%22275%22%20y%3D%22130%22%20width%3D%229%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23FF4676%22%20transform%3D%22rotate%2815%20279%20132%29%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22130%22%20r%3D%223%22%20fill%3D%22%2300BFDD%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%2240%22%20r%3D%222.6%22%20fill%3D%22%23FF4676%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%2222%22%20r%3D%222.2%22%20fill%3D%22%23BFD330%22/%3E%3Ccircle%20cx%3D%22230%22%20cy%3D%2270%22%20r%3D%222%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2290%22%20r%3D%221.8%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22160%22%20cy%3D%2280%22%20r%3D%221.6%22%20fill%3D%22%23F5BD17%22/%3E%3Cpath%20d%3D%22M100%20140%20l3%20-7%20l3%207%20l-7%20-4%20h8%20z%22%20fill%3D%22%23F5BD17%22/%3E%3Cpath%20d%3D%22M290%2060%20l2%20-5%20l2%205%20l-5%20-3%20h6%20z%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(135deg,#0F1C70,#2a1f7a)!important;background-size:300px 160px,auto!important}
+.st:nth-child(1) b{color:var(--gold)!important}
+.st:nth-child(2) b{color:var(--pink)!important}
+.st:nth-child(3) b{color:var(--blue)!important}
+.bars div:first-child{background:var(--pink)!important}
+.road::before{background:linear-gradient(var(--pink),var(--gold),var(--cyan))!important}
+.road li i{border-color:var(--pink)!important;color:var(--pink)!important}
+.road li:nth-child(n+4) i{border-color:var(--gold)!important;color:#b88700!important}
+.road li:nth-child(n+7) i{border-color:var(--cyan)!important;color:var(--blue)!important}
+.cv{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22160%22%20viewBox%3D%220%200%20300%20160%22%3E%3Cg%20opacity%3D%22.95%22%3E%3Crect%20x%3D%2220%22%20y%3D%2218%22%20width%3D%2210%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23F5BD17%22%20transform%3D%22rotate%2830%2025%2020%29%22/%3E%3Crect%20x%3D%22250%22%20y%3D%2230%22%20width%3D%2212%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%2300BFDD%22%20transform%3D%22rotate%28-40%20256%2032%29%22/%3E%3Crect%20x%3D%22140%22%20y%3D%22120%22%20width%3D%2210%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23BFD330%22%20transform%3D%22rotate%2860%20145%20122%29%22/%3E%3Crect%20x%3D%2280%22%20y%3D%2270%22%20width%3D%229%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23FF4676%22%20transform%3D%22rotate%28-20%2084%2072%29%22/%3E%3Crect%20x%3D%22200%22%20y%3D%2296%22%20width%3D%2211%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23F5BD17%22%20transform%3D%22rotate%2875%20205%2098%29%22/%3E%3Crect%20x%3D%22275%22%20y%3D%22130%22%20width%3D%229%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23FF4676%22%20transform%3D%22rotate%2815%20279%20132%29%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22130%22%20r%3D%223%22%20fill%3D%22%2300BFDD%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%2240%22%20r%3D%222.6%22%20fill%3D%22%23FF4676%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%2222%22%20r%3D%222.2%22%20fill%3D%22%23BFD330%22/%3E%3Ccircle%20cx%3D%22230%22%20cy%3D%2270%22%20r%3D%222%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2290%22%20r%3D%221.8%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22160%22%20cy%3D%2280%22%20r%3D%221.6%22%20fill%3D%22%23F5BD17%22/%3E%3Cpath%20d%3D%22M100%20140%20l3%20-7%20l3%207%20l-7%20-4%20h8%20z%22%20fill%3D%22%23F5BD17%22/%3E%3Cpath%20d%3D%22M290%2060%20l2%20-5%20l2%205%20l-5%20-3%20h6%20z%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(120% 80% at 80% 0%,#2a3fb8 0%,#0F1C70 55%,#0a1450 100%)!important;background-size:300px 160px,auto!important}
+.cv .yr{-webkit-text-stroke:0!important;color:var(--gold)!important;text-shadow:0 0 30px rgba(245,189,23,.55)}
+.cv .k{background:var(--pink)!important;color:#fff!important}
+.cv .sub{color:#fff!important}
+.cv .pic{border-color:var(--gold)!important;box-shadow:0 0 0 6px rgba(255,70,118,.35)}
+.cv .ft{color:var(--gold)!important}
+.bk{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22160%22%20viewBox%3D%220%200%20300%20160%22%3E%3Cg%20opacity%3D%22.95%22%3E%3Crect%20x%3D%2220%22%20y%3D%2218%22%20width%3D%2210%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23F5BD17%22%20transform%3D%22rotate%2830%2025%2020%29%22/%3E%3Crect%20x%3D%22250%22%20y%3D%2230%22%20width%3D%2212%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%2300BFDD%22%20transform%3D%22rotate%28-40%20256%2032%29%22/%3E%3Crect%20x%3D%22140%22%20y%3D%22120%22%20width%3D%2210%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23BFD330%22%20transform%3D%22rotate%2860%20145%20122%29%22/%3E%3Crect%20x%3D%2280%22%20y%3D%2270%22%20width%3D%229%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23FF4676%22%20transform%3D%22rotate%28-20%2084%2072%29%22/%3E%3Crect%20x%3D%22200%22%20y%3D%2296%22%20width%3D%2211%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23F5BD17%22%20transform%3D%22rotate%2875%20205%2098%29%22/%3E%3Crect%20x%3D%22275%22%20y%3D%22130%22%20width%3D%229%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23FF4676%22%20transform%3D%22rotate%2815%20279%20132%29%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22130%22%20r%3D%223%22%20fill%3D%22%2300BFDD%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%2240%22%20r%3D%222.6%22%20fill%3D%22%23FF4676%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%2222%22%20r%3D%222.2%22%20fill%3D%22%23BFD330%22/%3E%3Ccircle%20cx%3D%22230%22%20cy%3D%2270%22%20r%3D%222%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2290%22%20r%3D%221.8%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22160%22%20cy%3D%2280%22%20r%3D%221.6%22%20fill%3D%22%23F5BD17%22/%3E%3Cpath%20d%3D%22M100%20140%20l3%20-7%20l3%207%20l-7%20-4%20h8%20z%22%20fill%3D%22%23F5BD17%22/%3E%3Cpath%20d%3D%22M290%2060%20l2%20-5%20l2%205%20l-5%20-3%20h6%20z%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(120% 80% at 50% 30%,#2a3fb8 0%,#0F1C70 60%,#0a1450 100%)!important;background-size:300px 160px,auto!important}
+.bk .yr{-webkit-text-stroke:0!important;color:var(--gold)!important;text-shadow:0 0 34px rgba(245,189,23,.6)}
+.bk h2{font-size:40px!important}
+.ceo{background:#FFF6E0!important}
+
+.dig .rowi.box{padding:22px 22px}.dig .rowi p{font-size:16px;line-height:1.65}
+.proc .rowi.box{padding:22px}.proc .rowi p{font-size:16px;line-height:1.65}.proc ul.ck li{font-size:16.5px;margin-bottom:14px}
+.resp .rowi{margin-bottom:22px}.resp .rowi p{font-size:16px}
+.flow{display:flex;gap:8px;margin:14px 0 4px}
+.flow div{flex:1;background:var(--deep);color:#fff;border-radius:14px;padding:14px 8px;text-align:center;font-weight:700;font-size:14px;line-height:1.3;position:relative}
+.flow div b{display:block;font-size:26px;color:var(--gold);line-height:1;margin-bottom:6px}
+.flow div:nth-child(2){background:#1B2A8C}.flow div:nth-child(3){background:#2a3fb8}.flow div:nth-child(4){background:var(--pink)}
+.flow div:nth-child(4) b{color:#fff}
+
+.road li{margin-bottom:24px!important}.road li span{padding:14px 18px!important;font-size:16.5px!important}
+.ceo .pad{display:flex;flex-direction:column;justify-content:center;padding-top:20px}
+.resp .rowi{margin-bottom:30px}
+.c10p .chan{padding:20px 22px;margin-bottom:16px}.c10p .chan p{font-size:16px;line-height:1.65}
+.svc .card{padding:22px 20px}.svc .card p{font-size:15.5px}
+.dig .rowi.box{padding:28px 24px}
+.wa .card{padding:20px}
+.mgr .chan{padding:22px}.mgr .card{padding:20px}
+</style>
+</head>
+<body>
+
+
+<section class="band-reader" id="top">
+  <div class="reader" id="reader" style="max-width:none;padding:0 10px">
+    <div class="stage" id="stage">
+      <button class="arrow prev" id="prev" aria-label="לעמוד הקודם">→</button>
+      <div class="book" id="book"></div>
+      <button class="arrow next" id="next" aria-label="לעמוד הבא">←</button>
+    </div>
+    <div hidden><output id="cnt"></output><i id="bar"></i><button id="fs"></button></div>
+    <div id="thumbs" hidden></div>
+    
+  </div>
+</section>
+
+
+
+
+
+<!-- ICONS (reused via <svg><use>) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-ppl" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M15.5 14.2c3 .2 5.5 2.6 5.5 5.8"/></symbol>
+<symbol id="i-org" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></symbol>
+<symbol id="i-pc" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 18l1.3-3.6A7.5 7.5 0 1 1 9 19z"/><path d="M9 11h6M9 14h4"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M3 12l4-4 5 4 3-2 6 5-4 4-5-3-3 2z"/><path d="M7 8l3-3 4 3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol>
+<symbol id="i-road" viewBox="0 0 24 24"><path d="M5 21L9 3M19 21L15 3M12 6v2M12 11v2M12 16v2"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+<symbol id="i-acc" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8l7 1.5L19 8M12 9.5V14l-3 7M12 14l3 7"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19l7-7"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-data" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/></symbol>
+</defs>
+</svg>
+
+<div id="src" hidden>
+
+<section class="pg cv" data-id="cover" data-t="שער">
+  <div class="logo"><img src="../assets/logo.png" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
+  <div class="yr">2026</div>
+  <span class="k">מידעון מיוחד לעובדות ולעובדי העירייה</span>
+  <h1 class="big">מסכמים<br>שנה</h1>
+  <p class="sub">האנשים, הארגון והדרך ל־2027</p>
+  <div class="pic"><img src="assets/building.jpg" alt="בניין עיריית טירת כרמל"></div>
+    <span class="ft">עיריית טירת כרמל · סיכום שנת 2026</span>
+</section>
+
+<section class="pg toc" data-id="toc" data-t="תוכן עניינים">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="lbl" style="color:var(--navy)">בחוברת הזאת</span></div>
+    <h1 style="font-size:30px;margin-bottom:4px">מה עשינו השנה, ולאן ממשיכים</h1></header>
+    <ol>
+      <li><a data-to="c1" style="--c:var(--cyan)"><i>01</i><span>ההון האנושי שלנו במספרים<small>עובדים, קליטה ופרישה</small></span><b class="pn" data-to="c1"></b></a></li>
+      <li><a data-to="c2" style="--c:var(--lime)"><i>02</i><span>ארגון שמתפתח ומשתנה<small>מבנה ארגוני, יחידות חדשות</small></span><b class="pn" data-to="c2"></b></a></li>
+      <li><a data-to="c3" style="--c:var(--yellow)"><i>03</i><span>לומדים, מתפתחים ומתקדמים<small>הכשרות והסכם ההכשרות החדש</small></span><b class="pn" data-to="c3"></b></a></li>
+      <li><a data-to="c4" style="--c:var(--cyan)"><i>04</i><span>משקיעים במנהלים שלנו<small>מנהלי הביניים, המטה וההנהלה</small></span><b class="pn" data-to="c4"></b></a></li>
+      <li><a data-to="c5" style="--c:var(--lime)"><i>05</i><span>סביבת עבודה טובה יותר<small>מתחמים ומבנים מחודשים</small></span><b class="pn" data-to="c5"></b></a></li>
+      <li><a data-to="c6" style="--c:var(--yellow)"><i>06</i><span>עושים סדר<small>נהלים, זכויות ותהליכי עבודה</small></span><b class="pn" data-to="c6"></b></a></li>
+      <li><a data-to="c8" style="--c:var(--cyan)"><i>07</i><span>מחזקים את השירות<small>שירות ועבודה משותפת</small></span><b class="pn" data-to="c8"></b></a></li>
+      <li><a data-to="c7" style="--c:var(--lime)"><i>08</i><span>עירייה דיגיטלית ומתקדמת<small>Microsoft 365, האתר החדש, 106 בוואטסאפ</small></span><b class="pn" data-to="c7"></b></a></li>
+      <li><a data-to="c9" style="--c:var(--yellow)"><i>09</i><span>ניהול אחראי, בקרה והתייעלות</span><b class="pn" data-to="c9"></b></a></li>
+      <li><a data-to="c10" style="--c:var(--cyan)"><i>10</i><span>עוד יוזמות שקודמו השנה</span><b class="pn" data-to="c10"></b></a></li>
+      <li><a data-to="y27" style="--c:var(--lime)"><i>11</i><span>2027: ממשיכים להתפתח יחד</span><b class="pn" data-to="y27"></b></a></li>
+      <li><a data-to="ceo" style="--c:var(--yellow)"><i>✦</i><span>דבר המנכ"לית</span><b class="pn" data-to="ceo"></b></a></li>
+    </ol>
+  </div>
+  <div class="foot"><span>מסכמים 2026 · עיריית טירת כרמל</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg" data-id="c1" data-t="ההון האנושי שלנו במספרים" style="--ch:var(--pink)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">01</span><span class="lbl">2026 במספרים</span></div>
+    <h1>ההון האנושי שלנו במספרים</h1></header>
+    <div class="stats">
+      <div class="st"><b>1,038</b><span>עובדות ועובדים בעירייה</span></div>
+      <div class="st"><b>170</b><span>עובדות ועובדים חדשים הצטרפו לארגון</span></div>
+      <div class="st"><b>17</b><span>עובדות ועובדים פרשו במהלך השנה</span></div>
+    </div>
+    <div class="box" style="display:flex;gap:16px;align-items:center">
+      <div class="ico"><svg><use href="#i-ppl"/></svg></div>
+      <p style="margin:0;font-size:16px;line-height:1.55;font-weight:400">מעבר למספרים, השנה התאפיינה בתהליכי קליטה, בשינויים בתפקידים ובמבנה הארגוני, ובהמשך חיזוק התשתית המקצועית של העירייה.</p>
+    </div>
+  </div>
+  <div class="foot"><span>ההון האנושי במספרים</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg" data-id="c2" data-t="ארגון שמתפתח ומשתנה" style="--ch:var(--lime)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">02</span><span class="lbl" style="color:#7d8f00">מבנה ארגוני</span></div>
+    <h1>ארגון שמתפתח ומשתנה</h1></header>
+    <p class="lead">בשנת 2026 המשכנו להתאים את המבנה הארגוני לצרכים המשתנים של העיר ושל הרשות.</p>
+    <div class="g2">
+      <div class="card"><div class="ico"><svg><use href="#i-hand"/></svg></div><h4>מינהלת העסקים והצמיחה</h4><p>הוקמה כדי לקדם את הכלכלה המקומית, את העסקים הקטנים והבינוניים ואת היזמות העירונית. המינהלת כבר פועלת בכמה ערוצים: חללי עבודה, מועדון עסקים ונטוורקינג, מועדון הטבות עירוני וקידום מיזמים מקומיים.</p></div>
+      <div class="card"><div class="ico"><svg><use href="#i-doc"/></svg></div><h4>מחלקת רכש והתקשרויות</h4><p>הוקמה לחיזוק תהליכי הרכש ולקידום מנהל תקין.</p>
+        <h4 style="margin-top:14px">מחלקת הנכסים העירונית</h4><p>התבססה, כחלק מחיזוק ניהול נכסי הרשות.</p></div>
+      <div class="card"><div class="ico"><svg><use href="#i-data"/></svg></div><h4>מערך החשבות</h4><p>התבסס באגפים ובמינהל הכספים, לחיזוק הבקרה והניהול התקציבי.</p></div>
+      <div class="card"><div class="ico"><svg><use href="#i-ppl"/></svg></div><h4>פנים חדשות</h4><p>חילופי בעלי תפקידים מרכזיים, ומנהלים ובעלי תפקידים חדשים שנכנסו לארגון.</p></div>
+    </div>
+    <div class="look"><b class="t">מבט ל־2027</b><p>לאגף הגבייה צפויה להצטרף חברת מילגם, שזכתה במכרז שירותי הגבייה. המהלך נועד לחזק את מערך הגבייה, האכיפה והשירות.</p></div>
+  </div>
+  <div class="foot"><span>ארגון שמתפתח ומשתנה</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg" data-id="c3" data-t="לומדים, מתפתחים ומתקדמים" style="--ch:var(--yellow)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">03</span><span class="lbl" style="color:#b88700">למידה והתפתחות</span></div>
+    <h1>לומדים, מתפתחים ומתקדמים</h1></header>
+    <p class="lead">השנה הרחבנו את ההשקעה בלמידה ובהתפתחות המקצועית של העובדות והעובדים.</p>
+    <h3 style="margin-top:0">מה עשינו בשנת 2026?</h3>
+    <ul class="ck" style="columns:2;column-gap:18px;margin-bottom:12px"><li>הכשרות בניהול מבוסס נתונים</li><li>הכשרות והדרכות בבינה מלאכותית</li><li>סדנאות שירות לעובדים</li><li>לומדות חובה לעובדי העירייה</li><li>למידה והכשרה מקצועית בהתאם לצורכי התפקידים השונים</li></ul>
+    <div class="ph"><img src="assets/ai.jpg" alt="עובדות ועובדי העירייה בהכשרה בתחום הבינה המלאכותית"></div>
+    <p class="cap">עובדות ועובדי העירייה בהכשרת בינה מלאכותית</p>
+  </div>
+  <div class="foot"><span>לומדים, מתפתחים ומתקדמים</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg" data-t="הזדמנויות חדשות להתפתחות מקצועית" style="--ch:var(--yellow)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="lbl" style="color:#b88700">למידה והתפתחות</span></div>
+    <h1>הזדמנויות חדשות להתפתחות מקצועית</h1></header>
+    <p class="lead">השנה הכנו והנגשנו לעובדים מדריך מפורט להסכם ההכשרות המקצועיות החדש. המדריך מסביר איך משתלבים במסלולי למידה מוכרים, מתקדמים ברמות מקצועיות ונהנים מתוספות שכר בהתאם לתנאי ההסכם.</p>
+    <div class="big2">
+      <div><b>180</b><span>שעות לימוד לכל רמה מקצועית</span></div>
+      <div><b>3</b><span>תחומים: הכשרה בתחום העיסוק, כלים דיגיטליים ומיומנויות בין־אישיות</span></div>
+    </div>
+    <h3>התגמול: תוספת חודשית מצטברת</h3>
+    <div class="bars">
+      <div style="height:80%">עד 1,200 ₪<small>תוספת חודשית</small></div>
+      <div style="height:100%;background:var(--deep)">עד 1,500 ₪<small>בדירוג המח"ר</small></div>
+    </div>
+    <div class="blab"><span>דירוגים כלליים</span><span>דירוג המח"ר</span></div>
+    <p class="note" style="margin-top:8px">התגמול כפוף לתנאי הזכאות ולמועדי התשלום שנקבעו בהסכמים.</p>
+    <div class="look"><b class="t">מבט ל־2027</b><p>נפעל להנגשת כיתות לימוד והכשרות לעובדים, כולל מסלולי גמול השתלמות וההסדרים המקצועיים החדשים, כדי לאפשר לכם להעשיר את הידע ולממש זכויות לקידום בשכר.</p></div>
+  </div>
+  <div class="foot"><span>לומדים, מתפתחים ומתקדמים</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg mgr" data-id="c4" data-t="משקיעים במנהלים שלנו" style="--ch:var(--pink)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">04</span><span class="lbl">פיתוח ניהולי</span></div>
+    <h1>משקיעים במנהלים שלנו</h1></header>
+    <p class="lead">בשנת 2027 נרחיב משמעותית את תהליכי הפיתוח הניהולי בעירייה, ונבנה שפה ניהולית משותפת וראייה עירונית רחבה.</p>
+    <h3 style="margin-top:4px">תוכנית לפיתוח מנהלי הביניים, בשני ערוצים משלימים</h3>
+    <div class="chan"><div class="h"><h4>ערוץ 1: מיומנויות ניהול אישיות</h4><div class="pills"><em>30 משתתפים</em><em>8 מפגשים</em></div></div>
+      <p>ניהול עובדים, ניהול משימות, עבודת צוות, שותפויות, תקשורת והתמודדות עם קונפליקטים.</p></div>
+    <div class="chan" style="--ch:var(--lime)"><div class="h"><h4>ערוץ 2: פורום מנהלי הביניים העירוני</h4><div class="pills"><em>כלל מנהלי הביניים</em><em>8 מפגשים</em></div></div>
+      <p>היכרות עם פעילות האגפים, למידה ממומחי תוכן מתוך העירייה וחיזוק העבודה המשותפת בין היחידות.</p></div>
+    <div class="g2" style="margin-top:2px">
+      <div class="card"><div class="ico"><svg><use href="#i-org"/></svg></div><h4>פיתוח המטה האדמיניסטרטיבי</h4><p>תוכנית ייעודית לעובדי המטה: חיזוק המיומנויות המקצועיות, שיפור תהליכי העבודה ופיתוח השירות הפנים־ארגוני.</p></div>
+      <div class="card"><div class="ico"><svg><use href="#i-star"/></svg></div><h4>ההנהלה הבכירה</h4><p>מפגשי הפיתוח של צוות ההנהלה הבכירה יימשכו, תוך חיזוק החיבור בין דרגי הניהול השונים.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>משקיעים במנהלים שלנו</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg" data-id="c5" data-t="סביבת עבודה טובה יותר" style="--ch:var(--lime)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">05</span><span class="lbl" style="color:#7d8f00">סביבת עבודה</span></div>
+    <h1>סביבת עבודה טובה יותר</h1></header>
+    <p class="lead" style="margin-bottom:12px">השנה השקענו משאבים משמעותיים בחידוש סביבת העבודה העירונית.</p>
+    <div class="g2" style="align-items:start">
+      <div>
+        <div class="ph"><img src="assets/edu.jpg" alt="המבנה החדש של אגף החינוך"></div>
+        <p class="cap">אגף החינוך במבנה החדש</p>
+        <div class="ph" style="margin-top:8px"><img src="assets/shefach.jpg" alt="פעילות בשירות הפסיכולוגי החינוכי"></div>
+        <p class="cap">השירות הפסיכולוגי החינוכי (שפ"ח)</p>
+      </div>
+      <div>
+        <h3 style="margin-top:0">מתחמים ששופצו וחודשו</h3>
+        <ul class="ck"><li>מתחם אגף הביטחון</li><li>מתחם משאבי קהילה וקליטת עלייה</li><li>מתחם השירות הפסיכולוגי החינוכי, השפ"ח</li></ul>
+        <h3>ובנוסף</h3>
+        <ul class="ck"><li>אגף החינוך עבר למבנה חדש ומשופר, שמתאים יותר לפעילות האגף.</li><li>השקעה נרחבת בשיפוץ, בחידוש ובהיערכות של מבני החינוך, בתי הספר וגני הילדים לקראת שנת הלימודים תשפ"ז.</li></ul>
+      </div>
+    </div>
+    <div class="look"><b class="t">מבט ל־2027</b><p>אגף הרווחה צפוי להתרחב למבנה נוסף, שיאפשר להרחיב ולשפר את סביבת העבודה ואת המענה המקצועי.</p></div>
+  </div>
+  <div class="foot"><span>סביבת עבודה טובה יותר</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg proc" data-id="c6" data-t="עושים סדר: נהלים, זכויות ותהליכי עבודה" style="--ch:var(--yellow)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">06</span><span class="lbl" style="color:#b88700">נהלים וזכויות</span></div>
+    <h1>עושים סדר: נהלים, זכויות ותהליכי עבודה</h1></header>
+    <p class="lead">בשנת 2026 עדכנו והסדרנו נהלים ותהליכים פנים־ארגוניים, כדי לייצר כללי עבודה ברורים, אחידים ושקופים ולהנגיש מידע לעובדים ולמנהלים.</p>
+    <ul class="ck" style="columns:2;column-gap:20px;margin-bottom:12px"><li>הסדרת עבודת ועדת הלימודים העירונית</li><li>נוהל סיוע לעובדים בלימודים ובהכשרות</li><li>הסדרת לוח החופשות והנהלים הנלווים</li><li>מדריך ההכשרות המקצועיות החדש</li><li>אוגדן עבודה מקצועי לתומכות החינוך</li></ul>
+    <div class="rowi box" style="margin-bottom:12px"><div class="ico"><svg><use href="#i-book"/></svg></div><div><h4>אוגדן חדש לתומכות החינוך</h4><p>מרכז במקום אחד את כל המידע: זכויות וחובות, שעות עבודה, נוכחות, חופשות, שיבוצים, בטיחות, התנהלות מקצועית, קשר עם הורים והכשרות. האוגדן כולל גם תשובות מעשיות למצבים יומיומיים, ומבהיר את חלוקת האחריות בין המסגרות החינוכיות, אגף החינוך ומשאבי אנוש.</p></div></div>
+    <div class="rowi box"><div class="ico"><svg><use href="#i-doc"/></svg></div><div><h4>נוהל סיוע בלימודים</h4><p>גובשה מסגרת להסדרת בקשות של עובדים לסיוע בלימודים: איך מגישים בקשה, איך נבחנת הזכאות, איך עובדת ועדת הלימודים ואילו מסלולי סיוע אפשריים.</p></div></div>
+  </div>
+  <div class="foot"><span>עושים סדר</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg svc" data-id="c8" data-t="מחזקים את השירות ואת העבודה המשותפת" style="--ch:var(--cyan)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">07</span><span class="lbl">שירות</span></div>
+    <h1>מחזקים את השירות ואת העבודה המשותפת</h1></header>
+    <p class="lead">במהלך השנה השקענו בשיפור השירות לתושבים ובחיזוק תפיסת השירות בתוך הארגון.</p>
+    <div class="g2">
+      <div class="card"><div class="ico"><svg><use href="#i-hand"/></svg></div><h4>סדנאות שירות</h4><p>קיימנו סדנאות שירות לעובדים.</p></div>
+      <div class="card"><div class="ico"><svg><use href="#i-data"/></svg></div><h4>החלטות מבוססות נתונים</h4><p>קידמנו שימוש בנתונים ככלי לקבלת החלטות ולשיפור תהליכים.</p></div>
+      <div class="card"><div class="ico"><svg><use href="#i-org"/></svg></div><h4>עבודה משותפת</h4><p>חיזקנו את החשיבות של שיתוף פעולה בין אגפים ומחלקות.</p></div>
+      <div class="card"><div class="ico"><svg><use href="#i-pc"/></svg></div><h4>דיגיטציה</h4><p>קידמנו תהליכים שנועדו לצמצם עבודה ידנית ולייעל את השירות.</p></div>
+    </div>
+    <div class="look" style="margin-top:16px;padding:22px 24px"><b class="t">המטרה שלנו ל־2027</b><p style="font-size:18px;line-height:1.5;font-weight:700">לחזק תרבות ארגונית שבה כל יחידה רואה את עצמה כחלק ממערך שירות עירוני אחד, כלפי התושבים וכלפי העובדים האחרים בארגון.</p></div>
+  </div>
+  <div class="foot"><span>מחזקים את השירות</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg dig" data-id="c7" data-t="עירייה דיגיטלית ומתקדמת" style="--ch:var(--lime)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">08</span><span class="lbl" style="color:#7d8f00">דיגיטל</span></div>
+    <h1>עירייה דיגיטלית ומתקדמת</h1></header>
+    <p class="lead">בשנת 2026 עשינו צעדים משמעותיים בקידום התשתיות הדיגיטליות של העירייה.</p>
+    <div class="rowi box" style="margin-bottom:12px"><div class="ico"><svg><use href="#i-pc"/></svg></div><div><h4>עוברים לסביבת עבודה מתקדמת</h4><p>מרבית הארגון עבר לסביבת Microsoft 365. המעבר מאפשר שימוש בכלי עבודה וניהול מתקדמים, שיתוף מידע ועבודה משותפת בין יחידות, לצד יכולות מתקדמות של אבטחת מידע. במקביל נמשכת העבודה על הסדרת רישיונות, ציוד מחשוב, הרשאות ופתרונות גיבוי.</p></div></div>
+    <div class="rowi box"><div class="ico"><svg><use href="#i-web"/></svg></div><div><h4>אתר עירוני חדש</h4><p>בימים הקרובים צפוי לעלות לאוויר האתר העירוני החדש. האתר יציע לתושבים שירותים דיגיטליים מתקדמים, כדי להנגיש מידע, לאפשר ביצוע פעולות באופן עצמאי ולצמצם את הצורך בפניות ידניות.</p><p style="margin-top:6px">למהלך צפויה להיות השפעה גם על עבודת האגפים: פחות עומסים ותהליכי שירות טובים יותר.</p></div></div>
+    <div class="box" style="margin-top:12px;background:var(--deep);color:#fff;display:flex;justify-content:space-between;align-items:center"><p style="margin:0;font-weight:700;font-size:16px">ובעמוד הבא: 106 עובר לוואטסאפ</p><b style="font-size:26px;color:var(--yellow)">←</b></div>
+  </div>
+  <div class="foot"><span>עירייה דיגיטלית</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg wa" data-t="WhatsApp חדש למוקד 106" style="--ch:var(--lime)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="lbl" style="color:#7d8f00">דיגיטל</span></div>
+    <h1>WhatsApp חדש למוקד 106</h1></header>
+    <p class="lead">בשנת 2027 צפויה להיכנס למוקד העירוני מערכת WhatsApp חדשה. מעבר להנגשת השירות לתושבים, המערכת מתוכננת לשמש גם תשתית לשיפור השירות הפנים־ארגוני.</p>
+    <div style="display:grid;grid-template-columns:170px 1fr;gap:18px;align-items:center;margin:6px 0 16px">
+      <div style="background:var(--deep);border-radius:24px;padding:22px 10px;text-align:center;color:#fff"><b style="display:block;font-size:64px;font-weight:800;line-height:1;color:var(--yellow)">106</b><span style="font-weight:700;font-size:15px">עכשיו גם בוואטסאפ</span></div>
+      <div><h3 style="margin-top:0">מה המשמעות לעובדים?</h3><p style="font-size:15.5px;font-weight:400">פניות בין מחלקות ויחידות העירייה יוכלו להיפתח ולהתנהל דרך המערכת, עם תיעוד, ניתוב ומעקב אחר הטיפול.</p></div>
+    </div>
+    <h3>איך זה יעבוד?</h3>
+    <div class="flow"><div><b>1</b>פתיחת פנייה במערכת</div><div><b>2</b>ניתוב ליחידה המטפלת</div><div><b>3</b>מעקב אחר הטיפול</div><div><b>4</b>מענה ותיעוד</div></div>
+    <h3>המטרה</h3>
+    <div class="g2">
+      <div class="card"><div class="ico"><svg><use href="#i-chat"/></svg></div><h4>אף פנייה לא הולכת לאיבוד</h4><p>כל פנייה מתועדת ונשארת במעקב עד לסיום הטיפול.</p></div>
+      <div class="card"><div class="ico"><svg><use href="#i-org"/></svg></div><h4>תיאום טוב יותר</h4><p>שיפור התיאום בין היחידות וחיזוק האחריות למתן מענה.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>עירייה דיגיטלית</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg resp" data-id="c9" data-t="ניהול אחראי, בקרה והתייעלות" style="--ch:var(--yellow)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">09</span><span class="lbl" style="color:#b88700">בקרה</span></div>
+    <h1>ניהול אחראי, בקרה והתייעלות</h1></header>
+    <p class="lead">לצד ההשקעה בעובדים ובסביבת העבודה, שנת 2026 התאפיינה גם בחיזוק הבקרה והניהול האחראי של משאבי העירייה.</p>
+    <div class="rowi"><div class="ico"><svg><use href="#i-clock"/></svg></div><div><h4>שעות נוספות וכוננויות</h4><p>בחינה והסדרה של מסגרות השעות הנוספות והכוננויות.</p></div></div>
+    <div class="rowi"><div class="ico"><svg><use href="#i-shield"/></svg></div><div><h4>הוצאות שכר</h4><p>חיזוק הבקרה על הוצאות השכר.</p></div></div>
+    <div class="rowi"><div class="ico"><svg><use href="#i-doc"/></svg></div><div><h4>רכש והתקשרויות</h4><p>שיפור תהליכי הרכש וההתקשרויות.</p></div></div>
+    <div class="rowi"><div class="ico"><svg><use href="#i-data"/></svg></div><div><h4>ניהול תקציבי</h4><p>חיזוק תהליכי הבקרה והניהול התקציבי באגפים.</p></div></div>
+    <div class="rowi"><div class="ico"><svg><use href="#i-ppl"/></svg></div><div><h4>דיווחי נוכחות</h4><p>קידום הסדרה של דיווחי נוכחות ושגרות בקרה.</p></div></div>
+    <div class="box"><p style="margin:0;font-size:14.6px;font-weight:400">במסגרת ההיערכות לשנת 2027 קודמו שינויים בהסדרי השעות הנוספות והכוננויות, לצד בחינה פרטנית של צרכים תפעוליים ושל ההוראות החלות על העובדים. המטרה: ניהול אחראי של המשאבים הציבוריים, תוך שמירה על רציפות העבודה ועל איכות השירות.</p></div>
+  </div>
+  <div class="foot"><span>ניהול אחראי</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg c10p" data-id="c10" data-t="עוד יוזמות פנים־ארגוניות שקודמו השנה" style="--ch:var(--pink)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">10</span><span class="lbl">ועוד</span></div>
+    <h1>עוד יוזמות פנים־ארגוניות שקודמו השנה</h1></header>
+    <p class="lead">ולצד המהלכים הגדולים, עוד כמה צעדים שיורגשו בעבודה היומיומית.</p>
+    <div class="chan"><div class="h"><h4>נגישות לכולם</h4><div class="ico" style="width:40px;height:40px"><svg><use href="#i-acc"/></svg></div></div>
+      <p>הוכן אוגדן נגישות עירוני שמרכז חובות, הנחיות וכלי עבודה למנהלים ולעובדים. האוגדן נועד לסייע בהטמעת נגישות השירות, נגישות המבנים ותהליכי בקרה שוטפים.</p></div>
+    <div class="chan" style="--ch:var(--lime)"><div class="h"><h4>למידה מקצועית באגפי השטח</h4><div class="ico" style="width:40px;height:40px"><svg><use href="#i-leaf"/></svg></div></div>
+      <p>קודמו הכשרות ייעודיות לעובדי אגף שפ"ע, ובהן קורס גינון בר־קיימא וקורס מנהל משק בכיר. ההשתתפות בהם מתוכננת לתחילת 2027.</p></div>
+    <div class="chan" style="--ch:var(--yellow)"><div class="h"><h4>שעוני נוכחות</h4><div class="ico" style="width:40px;height:40px"><svg><use href="#i-clock"/></svg></div></div>
+      <p>קודמה היערכות למעבר לשעוני נוכחות פיזיים, כולל גיבוש תהליך רישום, בקרה והטמעה ביחידות העירייה. מועד המעבר המתוכנן הוא 1 בינואר 2027, בכפוף לאישור ולהשלמת ההיערכות.</p></div>
+  </div>
+  <div class="foot"><span>עוד יוזמות</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg" data-id="y27" data-t="2027: ממשיכים להתפתח יחד" style="--ch:var(--lime)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">2027</span></div>
+    <h1>ממשיכים להתפתח יחד</h1></header>
+    <p class="lead" style="margin-bottom:12px">השנה הקרובה מביאה איתה שורה של מהלכים משמעותיים:</p>
+    <ol class="road">
+      <li><i>1</i><span>פיתוח מנהלי הביניים: תוכנית הכשרה ופורום עירוני</span></li>
+      <li><i>2</i><span>תוכנית מקצועית ייעודית לפיתוח המטה האדמיניסטרטיבי</span></li>
+      <li><i>3</i><span>המשך פיתוח ההנהלה הבכירה וחיזוק השפה הניהולית המשותפת</span></li>
+      <li><i>4</i><span>הנגשת מסלולי לימוד והכשרות לקידום מקצועי ולמימוש זכויות שכר</span></li>
+      <li><i>5</i><span>הרחבת אגף הרווחה למבנה נוסף</span></li>
+      <li><i>6</i><span>מערכת WhatsApp חדשה לשירות התושבים ולשירות הפנים־ארגוני</span></li>
+      <li><i>7</i><span>המשך קידום הדיגיטציה ושיפור תהליכי העבודה</span></li>
+      <li><i>8</i><span>כניסת חברת הגבייה וחיזוק מערך הגבייה העירוני</span></li>
+    </ol>
+  </div>
+  <div class="foot"><span>2027: ממשיכים יחד</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg ceo" data-id="ceo" data-t="דבר המנכ״לית" style="--ch:var(--yellow)">
+  <div class="pad">
+    <div class="q">”</div>
+    <h1>החוזק שלנו הוא האנשים</h1>
+    <p style="font-weight:800;color:var(--navy);font-size:17px">עובדות ועובדים יקרים,</p>
+    <p>אנחנו מסיימים שנה של עשייה משמעותית, התחדשות ושינויים רבים בארגון.</p>
+    <p>השנה השקענו לא מעט בשיפור סביבת העבודה, בפיתוח המקצועי, בהסדרת תהליכים ובבניית תשתיות שיאפשרו לנו לעבוד טוב יותר. חלק מהשינויים כבר מורגשים בשטח, וחלקם יבשילו במהלך השנה הקרובה.</p>
+    <p>אני מאמינה שהחוזק של העירייה שלנו נמצא קודם כול באנשים שלה: בידע, בניסיון, במסירות וביכולת של כולנו לעבוד יחד למען מטרה משותפת.</p>
+    <p>בשנת 2027 נמשיך להשקיע בכם, לפתח את יכולות הניהול והעבודה שלנו, לשפר את השירות ולבנות ארגון מקצועי, מתקדם ומחובר יותר.</p>
+    <p>תודה לכל אחת ואחד מכם על העשייה לאורך השנה.</p>
+    <div class="sig"><span>שלכם,</span><b>נוגה נחום-דהאן</b><span>מנכ"לית עיריית טירת כרמל</span></div>
+  </div>
+  <div class="foot"><span>דבר המנכ"לית</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg bk" data-id="back" data-t="שער אחורי">
+  <div class="yr">2027</div>
+  <h2>שנה טובה ומוצלחת</h2>
+  <p>תודה לכל העובדות והעובדים על שנה של עשייה</p>
+  <div class="lg"><img src="../assets/logo.png" alt="עיריית טירת כרמל"></div>
+</section>
+
+</div>
+
+<script>
+{
+const W=600,H=820;
+const src=[...document.querySelectorAll('#src > .pg')];
+const N=src.length;
+const IDX={};src.forEach((p,i)=>{if(i%2===1)p.classList.add('lp');if(p.dataset.id)IDX[p.dataset.id]=i;p.querySelectorAll('.pgn').forEach(b=>b.textContent=i+1)});
+src.forEach(p=>p.querySelectorAll('.pn').forEach(e=>{const k=IDX[e.dataset.to];if(k!=null)e.textContent=k+1}));
+const book=document.getElementById('book'),stage=document.getElementById('stage'),reader=document.getElementById('reader');
+const prevB=document.getElementById('prev'),nextB=document.getElementById('next'),cnt=document.getElementById('cnt'),bar=document.getElementById('bar'),thumbs=document.getElementById('thumbs');
+let mode='',pos=0,kk=1,leaves=[];
+function wrap(i,cls){const f=document.createElement('div');f.className='face '+cls;if(i==null||i<0||i>=N){f.className+=' e';f.style.background='transparent';f.style.cursor='default';return f}
+  const s=document.createElement('div');s.className='scaler';s.appendChild(src[i].cloneNode(true));f.appendChild(s);const sh=document.createElement('div');sh.className='sh';f.appendChild(sh);const c=document.createElement('div');c.className='curl';f.appendChild(c);f.dataset.p=i;return f}
+/* two-page mode: a virtual blank page sits before the cover, so the book opens on [cover | contents] */
+const maxK=()=>Math.floor((N+1)/2);
+function build(){
+  const sw=stage.clientWidth;const two=sw>=760;const m=two?'two':'one';
+  if(m!==mode){
+    if(mode==='two')pos=Math.max(0,2*kk-2);
+    mode=m;book.innerHTML='';leaves=[];book.className='book '+(two?'spread':'single');
+    if(two){kk=Math.floor(pos/2)+1;const L=Math.ceil((N+1)/2);
+      for(let i=0;i<L;i++){const l=document.createElement('div');l.className='leaf';l.appendChild(wrap(2*i-1,'fr'));l.appendChild(wrap(2*i,'b'));book.appendChild(l);leaves.push(l)}}
+    else{for(let i=0;i<N;i++){const l=document.createElement('div');l.className='leaf';l.appendChild(wrap(i,'fr'));l.appendChild(wrap(-1,'b'));book.appendChild(l);leaves.push(l)}}
+    book.querySelectorAll('[data-to]').forEach(a=>{if(a.classList.contains('pn'))return;a.addEventListener('click',e=>{e.stopPropagation();const k=IDX[a.dataset.to];if(k!=null)go(k)})});
+    book.querySelectorAll('.face').forEach(f=>f.addEventListener('click',e=>{if(e.target.closest('video,a,button'))return;if(f.classList.contains('e'))return;step(f.classList.contains('fr')?1:-1)}));
+  }
+  const maxH=Math.max(320,innerHeight-(two?24:70));
+  const pw=Math.min((sw-(two?120:20))/(two?2:1),maxH/H*W);
+  const sc=pw/W;stage.style.height=(H*sc)+'px';
+  book.style.width=pw*2+'px';book.style.height=H*sc+'px';
+  book.querySelectorAll('.scaler').forEach(s=>s.style.transform=`scale(${sc})`);
+  render(true);
+}
+const flips=()=>mode==='two'?kk:pos;
+function render(instant,moving){
+  const k=flips();
+  leaves.forEach((l,i)=>{const f=i<k;if(instant)l.style.transition='none';l.classList.toggle('f',f);l.style.zIndex=f?i+1:leaves.length-i;if(instant){void l.offsetWidth;l.style.transition=''}});
+  book.style.transform=mode==='two'?`translateX(${2*k-1>=N?-25:0}%)`:'translateX(25%)';
+  if(moving!=null&&leaves[moving]){const l=leaves[moving];l.style.zIndex=999;l.classList.add('turning');clearTimeout(l._t);l._t=setTimeout(()=>{l.classList.remove('turning');l.style.zIndex=l.classList.contains('f')?moving+1:leaves.length-moving},1000)}
+  document.querySelectorAll('#book video').forEach(v=>v.pause());
+  prevB.disabled=mode==='two'?k<=1:pos===0;nextB.disabled=mode==='two'?k>=maxK():pos>=N-1;
+}
+function step(d){let mv;
+  if(mode==='two'){const k0=kk;const k=Math.max(1,Math.min(maxK(),k0+d));if(k===k0)return;mv=d>0?k-1:k;kk=k}
+  else{const n=Math.max(0,Math.min(N-1,pos+d));if(n===pos)return;mv=d>0?pos:n;pos=n}
+  render(false,mv)}
+function go(p){const k0=flips();if(mode==='two')kk=Math.floor(p/2)+1;else pos=p;const k1=flips();render(false,k1!==k0?(k1>k0?k1-1:k1):null)}
+prevB.onclick=()=>step(-1);nextB.onclick=()=>step(1);
+document.querySelectorAll('.meta [data-to]').forEach(b=>b.addEventListener('click',()=>{const k=IDX[b.dataset.to];if(k!=null)go(k)}));
+document.getElementById('fs').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await reader.requestFullscreen()}catch(e){}};
+document.addEventListener('fullscreenchange',()=>setTimeout(build,120));
+document.addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea,video'))return;if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1)});
+let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step(dx>0?1:-1);sx=null});
+const ro=new ResizeObserver(()=>build());ro.observe(stage);addEventListener('resize',build);
+build();
+}
+</script>
+</body>
+</html>
