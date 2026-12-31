@@ -283,6 +283,44 @@ ul.ck li::after{content:"";position:absolute;right:5px;top:calc(.32em + 3px);wid
 .pst{float:left;width:180px;margin:0 16px 6px 0;border-radius:10px;box-shadow:0 6px 16px rgba(0,40,80,.18)}
 .phr{display:flex;gap:10px;align-items:flex-start;margin-top:4px}.phr figure{margin:0}.phr figcaption{font-size:11.5px;color:var(--muted);margin-top:3px}
 .ogd{float:left;width:112px;margin:0 14px 6px 0;border-radius:6px;box-shadow:0 4px 12px rgba(0,40,80,.2)}
+
+.sigs{display:flex;gap:30px;margin-top:4px}.sigs div{flex:1}
+.arms{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:12px}
+.arm{background:var(--soft);border-radius:16px;padding:14px 14px;border-top:5px solid var(--ch)}
+.arm .ico{width:38px;height:38px;border-radius:12px;background:var(--ch)}.arm .ico svg{width:22px;height:22px}
+.arm h4{margin:8px 0 4px;font-weight:800;font-size:16px;color:var(--navy)}.arm p{margin:0;font-size:13.4px;line-height:1.5}
+.bars5{display:flex;gap:8px;align-items:flex-end;height:120px;border-bottom:2px solid #d6e3ea;padding:0 4px}
+.bars5 div{flex:1;border-radius:10px 10px 0 0;background:#1B2A8C;color:#fff;font-weight:800;font-size:14px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:6px}
+.bars5 div small{font-weight:400;font-size:11px;opacity:.9}.bars5 div.mh{background:var(--pink)}
+.g3{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:8px}.g3 h4{margin:0 0 6px;font-weight:800;font-size:15.5px;color:var(--navy)}
+.proc .g3 ul.ck li{font-size:14.4px;margin-bottom:6px}
+.clk{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:16px;padding:12px}
+.clk img{width:120px;height:120px;border-radius:12px;display:block}.clk h4{margin:0 0 4px;font-weight:800;font-size:16.5px;color:var(--navy)}.clk p{margin:0;font-size:14.4px;line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:var(--deep);color:#fff;border-radius:14px;padding:5px 12px;font-weight:700;font-size:13.4px}
+.chips span:nth-child(3n+2){background:var(--pink)}.chips span:nth-child(3n){background:var(--blue)}
+.slogan{background:linear-gradient(135deg,var(--pink),#C9336B);color:#fff;border-radius:16px;padding:16px;font-weight:800;font-size:19px;line-height:1.35;text-align:center;flex:1;display:flex;align-items:center;justify-content:center}
+.mos{display:grid;grid-template-columns:1.33fr 1fr;gap:10px}
+.mos figure{margin:0}.mos figcaption{font-size:11.5px;color:var(--muted);margin-top:3px}
+.emg{display:grid;grid-template-columns:170px 1fr;gap:16px;align-items:center}
+.emg .nums{display:flex;flex-direction:column;gap:12px}
+.emg .nums div{background:var(--deep);color:#fff;border-radius:18px;padding:16px;text-align:center}
+.emg .nums b{display:block;font-weight:800;font-size:64px;line-height:1;color:var(--gold)}.emg .nums span{font-weight:700;font-size:17px}
+
+.toc li a{padding:6px 0!important}
+.resp ul.rl li{font-size:16px;margin-bottom:12px}
+.clk img{width:150px!important;height:150px!important}
+.svc .ck li{font-size:14.6px;margin-bottom:6px}.svc .phr figure figcaption{font-size:11px}
+.svc .phr{max-width:480px;margin-left:auto;margin-right:auto}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:0 0 14px}
+.tiles div{background:var(--soft);border-radius:14px;padding:10px 4px;text-align:center;font-weight:800;font-size:13.4px;color:var(--navy)}
+.tiles b{display:block;font-size:24px;margin-bottom:4px}
+.bars5{height:160px!important}
+.emg .nums div{padding:24px 12px!important}.emg .nums b{font-size:76px!important}
+.emg2 + .box p{font-size:16.5px!important;line-height:1.6}
+.emg2 .nums{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.emg2 .nums div{background:var(--deep);color:#fff;border-radius:18px;padding:14px;text-align:center;display:flex;align-items:center;justify-content:center;gap:12px}
+.emg2 .nums b{font-weight:800;font-size:60px;line-height:1;color:var(--gold)}.emg2 .nums span{font-weight:700;font-size:19px}
+.clk img{width:190px!important;height:190px!important}
 </style>
 </head>
 <body>
@@ -348,10 +386,10 @@ ul.ck li::after{content:"";position:absolute;right:5px;top:calc(.32em + 3px);wid
     <p style="font-weight:800;color:var(--navy);font-size:17px">עובדות ועובדים יקרים,</p>
     <p>אנחנו מסיימים שנה של עשייה משמעותית, התחדשות ושינויים רבים בארגון.</p>
     <p>השנה השקענו לא מעט בשיפור סביבת העבודה, בפיתוח המקצועי, בהסדרת תהליכים ובבניית תשתיות שיאפשרו לנו לעבוד טוב יותר. חלק מהשינויים כבר מורגשים בשטח, וחלקם יבשילו במהלך השנה הקרובה.</p>
-    <p>אני מאמינה שהחוזק של העירייה שלנו נמצא קודם כול באנשים שלה: בידע, בניסיון, במסירות וביכולת של כולנו לעבוד יחד למען מטרה משותפת.</p>
+    <p>אנחנו מאמינות שהחוזק של העירייה שלנו נמצא קודם כול באנשים שלה: בידע, בניסיון, במסירות וביכולת של כולנו לעבוד יחד למען מטרה משותפת.</p>
     <p>בשנת 2027 נמשיך להשקיע בכם, לפתח את יכולות הניהול והעבודה שלנו, לשפר את השירות ולבנות ארגון מקצועי, מתקדם ומחובר יותר.</p>
     <p>תודה לכל אחת ואחד מכם על העשייה לאורך השנה.</p>
-    <div class="sig"><span>שלכם,</span><b>נוגה נחום-דהאן</b><span>מנכ"לית עיריית טירת כרמל</span></div>
+    <div class="sig"><span>שלכם,</span><div class="sigs"><div><b>נוגה נחום-דהאן</b><span>מנכ"לית עיריית טירת כרמל</span></div><div><b>רחלי מקובסקי</b><span>מנהלת אגף כוח אדם</span></div></div></div>
   </div>
   <div class="foot"><span>דבר המנכ"לית</span><b class="pgn"></b></div>
 </section>
@@ -361,18 +399,19 @@ ul.ck li::after{content:"";position:absolute;right:5px;top:calc(.32em + 3px);wid
     <header class="hd"><div class="chn"><span class="lbl" style="color:var(--navy)">בחוברת הזאת</span></div>
     <h1 style="font-size:30px;margin-bottom:4px">מה עשינו השנה, ולאן ממשיכים</h1></header>
     <ol>
-      <li><a data-to="ceo" style="--c:var(--yellow)"><i>✦</i><span>דבר המנכ"לית</span><b class="pn" data-to="ceo"></b></a></li>
-      <li><a data-to="c1" style="--c:var(--cyan)"><i>01</i><span>ההון האנושי שלנו במספרים<small>עובדים, קליטה ופרישה</small></span><b class="pn" data-to="c1"></b></a></li>
-      <li><a data-to="c2" style="--c:var(--lime)"><i>02</i><span>ארגון שמתפתח ומשתנה<small>מבנה ארגוני, יחידות חדשות</small></span><b class="pn" data-to="c2"></b></a></li>
-      <li><a data-to="c4" style="--c:var(--cyan)"><i>03</i><span>משקיעים במנהלים שלנו<small>מנהלי הביניים, המטה וההנהלה</small></span><b class="pn" data-to="c4"></b></a></li>
-      <li><a data-to="c3" style="--c:var(--yellow)"><i>04</i><span>לומדים, מתפתחים ומתקדמים<small>הכשרות והסכם ההכשרות החדש</small></span><b class="pn" data-to="c3"></b></a></li>
-      <li><a data-to="c5" style="--c:var(--lime)"><i>05</i><span>סביבת עבודה טובה יותר<small>מתחמים ומבנים מחודשים</small></span><b class="pn" data-to="c5"></b></a></li>
-      <li><a data-to="c6" style="--c:var(--yellow)"><i>06</i><span>עושים סדר<small>נהלים, זכויות ותהליכי עבודה</small></span><b class="pn" data-to="c6"></b></a></li>
-      <li><a data-to="c8" style="--c:var(--cyan)"><i>07</i><span>מחזקים את השירות<small>שירות ועבודה משותפת</small></span><b class="pn" data-to="c8"></b></a></li>
-      <li><a data-to="c9" style="--c:var(--yellow)"><i>08</i><span>ניהול אחראי, בקרה והתייעלות</span><b class="pn" data-to="c9"></b></a></li>
-      <li><a data-to="c7" style="--c:var(--lime)"><i>09</i><span>עירייה דיגיטלית ומתקדמת<small>Microsoft 365, האתר החדש, 106 בוואטסאפ</small></span><b class="pn" data-to="c7"></b></a></li>
-      <li><a data-to="c10" style="--c:var(--cyan)"><i>10</i><span>עוד יוזמות שקודמו השנה</span><b class="pn" data-to="c10"></b></a></li>
-      <li><a data-to="y27" style="--c:var(--lime)"><i>11</i><span>2027: ממשיכים להתפתח יחד</span><b class="pn" data-to="y27"></b></a></li>
+      <li><a data-to="ceo" style="--c:var(--yellow)"><i>✦</i><span>דבר המנכ"לית ומנהלת אגף כוח אדם</span><b class="pn" data-to="ceo"></b></a></li>
+      <li><a data-to="c1" style="--c:var(--pink)"><i>01</i><span>ההון האנושי שלנו במספרים</span><b class="pn" data-to="c1"></b></a></li>
+      <li><a data-to="c2" style="--c:var(--lime)"><i>02</i><span>ארגון שמתפתח ומשתנה</span><b class="pn" data-to="c2"></b></a></li>
+      <li><a data-to="c4" style="--c:var(--cyan)"><i>03</i><span>משקיעים במנהלים שלנו</span><b class="pn" data-to="c4"></b></a></li>
+      <li><a data-to="c3" style="--c:var(--yellow)"><i>04</i><span>לומדים, מתפתחים ומתקדמים</span><b class="pn" data-to="c3"></b></a></li>
+      <li><a data-to="c5" style="--c:var(--pink)"><i>05</i><span>סביבת עבודה טובה יותר</span><b class="pn" data-to="c5"></b></a></li>
+      <li><a data-to="c6" style="--c:var(--lime)"><i>06</i><span>עושים סדר: נהלים, זכויות ותהליכי עבודה</span><b class="pn" data-to="c6"></b></a></li>
+      <li><a data-to="c9" style="--c:var(--cyan)"><i>07</i><span>ניהול אחראי, בקרה והתייעלות</span><b class="pn" data-to="c9"></b></a></li>
+      <li><a data-to="c8" style="--c:var(--yellow)"><i>08</i><span>מחזקים את השירות ואת העבודה המשותפת</span><b class="pn" data-to="c8"></b></a></li>
+      <li><a data-to="c7" style="--c:var(--pink)"><i>09</i><span>עירייה דיגיטלית ומתקדמת</span><b class="pn" data-to="c7"></b></a></li>
+      <li><a data-to="wel" style="--c:var(--lime)"><i>10</i><span>רווחת עובדים</span><b class="pn" data-to="wel"></b></a></li>
+      <li><a data-to="emg" style="--c:var(--cyan)"><i>11</i><span>שומרים על רציפות תפקודית בחירום</span><b class="pn" data-to="emg"></b></a></li>
+      <li><a data-to="y27" style="--c:var(--yellow)"><i>12</i><span>2027: ממשיכים להתפתח יחד</span><b class="pn" data-to="y27"></b></a></li>
     </ol>
   </div>
   <div class="foot"><span>מסכמים 2026 · עיריית טירת כרמל</span><b class="pgn"></b></div>
@@ -416,18 +455,12 @@ ul.ck li::after{content:"";position:absolute;right:5px;top:calc(.32em + 3px);wid
   <div class="pad">
     <header class="hd"><div class="chn"><span class="no">03</span><span class="lbl">פיתוח ניהולי</span></div>
     <h1>משקיעים במנהלים שלנו</h1></header>
-    <p class="lead">בשנת 2027 נרחיב משמעותית את תהליכי הפיתוח הניהולי בעירייה, ונבנה שפה ניהולית משותפת וראייה עירונית רחבה.</p>
-    <h3 style="margin-top:4px">תוכנית לפיתוח מנהלי הביניים, בשני ערוצים משלימים</h3>
-    <div class="chan"><div class="h"><h4>ערוץ 1: מיומנויות ניהול אישיות</h4><div class="pills"><em>30 משתתפים</em><em>8 מפגשים</em></div></div>
-      <p>ניהול עובדים, ניהול משימות, עבודת צוות, שותפויות, תקשורת והתמודדות עם קונפליקטים.</p></div>
-    <div class="chan" style="--ch:var(--lime)"><div class="h"><h4>ערוץ 2: פורום מנהלי הביניים העירוני</h4><div class="pills"><em>כלל מנהלי הביניים</em><em>8 מפגשים</em></div></div>
-      <p>היכרות עם פעילות האגפים, למידה ממומחי תוכן מתוך העירייה וחיזוק העבודה המשותפת בין היחידות.</p></div>
-    <div style="display:grid;grid-template-columns:330px 1fr;gap:14px;align-items:center">
-      <div class="ph"><img src="assets/managers.jpg" alt="מנהלות ומנהלי העירייה במפגש פיתוח ניהולי"></div>
-      <div>
-        <p style="margin:0 0 10px;font-size:14px;line-height:1.5"><b style="font-weight:800;color:var(--navy)">פיתוח המטה האדמיניסטרטיבי:</b> תוכנית ייעודית לחיזוק המיומנויות המקצועיות, שיפור תהליכי העבודה ופיתוח השירות הפנים־ארגוני.</p>
-        <p style="margin:0;font-size:14px;line-height:1.5"><b style="font-weight:800;color:var(--navy)">ההנהלה הבכירה:</b> מפגשי הפיתוח יימשכו, תוך חיזוק החיבור בין דרגי הניהול.</p>
-      </div>
+    <p class="lead">בשנת 2027 נרחיב משמעותית את תהליכי הפיתוח הניהולי בעירייה, בשלוש זרועות משלימות, כדי ליצור שפה ניהולית משותפת וראייה עירונית רחבה.</p>
+    <div class="ph"><img src="assets/managers.jpg" alt="מנהלות ומנהלי העירייה במפגש פיתוח ניהולי"></div>
+    <div class="arms">
+      <div class="arm" style="--ch:var(--pink)"><div class="ico"><svg><use href="#i-ppl"/></svg></div><h4>מנהלי הביניים</h4><p>תוכנית בשני ערוצים: פיתוח מיומנויות ניהול אישיות (30 משתתפים, 8 מפגשים), ופורום מנהלי הביניים העירוני לכלל מנהלי הביניים (8 מפגשים).</p></div>
+      <div class="arm" style="--ch:var(--gold)"><div class="ico"><svg><use href="#i-org"/></svg></div><h4>המטה האדמיניסטרטיבי</h4><p>תוכנית פיתוח ייעודית: חיזוק המיומנויות המקצועיות, שיפור תהליכי העבודה ופיתוח השירות הפנים־ארגוני.</p></div>
+      <div class="arm" style="--ch:var(--cyan)"><div class="ico"><svg><use href="#i-star"/></svg></div><h4>ההנהלה הבכירה</h4><p>מפגשי הפיתוח של צוות ההנהלה הבכירה יימשכו, תוך חיזוק החיבור בין דרגי הניהול השונים.</p></div>
     </div>
   </div>
   <div class="foot"><span>משקיעים במנהלים שלנו</span><b class="pgn"></b></div>
@@ -439,9 +472,9 @@ ul.ck li::after{content:"";position:absolute;right:5px;top:calc(.32em + 3px);wid
     <h1>לומדים, מתפתחים ומתקדמים</h1></header>
     <p class="lead">השנה הרחבנו את ההשקעה בלמידה ובהתפתחות המקצועית של העובדות והעובדים.</p>
     <h3 style="margin-top:0">מה עשינו בשנת 2026?</h3>
-    <ul class="ck" style="columns:2;column-gap:18px;margin-bottom:12px"><li>הכשרות בניהול מבוסס נתונים</li><li>הכשרות והדרכות בבינה מלאכותית</li><li>סדנאות שירות לעובדים</li><li>לומדות חובה לעובדי העירייה</li><li>למידה והכשרה מקצועית בהתאם לצורכי התפקידים השונים</li></ul>
-    <div class="ph"><img src="assets/ai.jpg" alt="עובדות ועובדי העירייה בהכשרה בתחום הבינה המלאכותית"></div>
-    <p class="cap">עובדות ועובדי העירייה בהכשרת בינה מלאכותית</p>
+    <div style="display:grid;grid-template-columns:1fr 190px;gap:14px;align-items:center;margin-bottom:10px"><ul class="ck" style="margin:0"><li>הכשרות והדרכות בבינה מלאכותית</li><li>סדנאות שירות לעובדים</li><li>לומדות חובה לעובדי העירייה</li><li>הכשרות מקצועיות בהתאם לצורכי התפקידים השונים</li><li>סיוע בלימודי תואר ראשון לעובדי העירייה</li></ul>
+      <figure style="margin:0"><div class="ph"><img src="assets/study.jpg" alt="עובד העירייה בכיתת לימוד"></div><figcaption style="font-size:11.5px;color:var(--muted);margin-top:3px">לומדים ומתקדמים</figcaption></figure></div>
+    <figure style="margin:0 auto;width:420px"><div class="ph"><img src="assets/ai.jpg" alt="עובדות ועובדי העירייה בהכשרת בינה מלאכותית"></div><figcaption style="font-size:11.5px;color:var(--muted);margin-top:3px">הכשרת בינה מלאכותית</figcaption></figure>
   </div>
   <div class="foot"><span>לומדים, מתפתחים ומתקדמים</span><b class="pgn"></b></div>
 </section>
@@ -450,19 +483,21 @@ ul.ck li::after{content:"";position:absolute;right:5px;top:calc(.32em + 3px);wid
   <div class="pad">
     <header class="hd"><div class="chn"><span class="lbl" style="color:#b88700">למידה והתפתחות</span></div>
     <h1>הזדמנויות חדשות להתפתחות מקצועית</h1></header>
-    <p class="lead">השנה הכנו והנגשנו לעובדים מדריך מפורט להסכם ההכשרות המקצועיות החדש. המדריך מסביר איך משתלבים במסלולי למידה מוכרים, מתקדמים ברמות מקצועיות ונהנים מתוספות שכר בהתאם לתנאי ההסכם.</p>
+    <p class="lead">השנה הכנו והנגשנו לעובדים מדריך מפורט להסכם ההכשרות המקצועיות החדש: איך משתלבים במסלולי למידה מוכרים, מתקדמים ברמות מקצועיות ונהנים מתוספות שכר.</p>
     <div class="big2">
       <div><b>180</b><span>שעות לימוד לכל רמה מקצועית</span></div>
       <div><b>3</b><span>תחומים: הכשרה בתחום העיסוק, כלים דיגיטליים ומיומנויות בין־אישיות</span></div>
     </div>
-    <h3>התגמול: תוספת חודשית מצטברת</h3>
-    <div class="bars">
-      <div style="height:80%">עד 1,200 ₪<small>תוספת חודשית</small></div>
-      <div style="height:100%;background:var(--deep)">עד 1,500 ₪<small>בדירוג המח"ר</small></div>
+    <h3 style="margin-top:4px">תוספת חודשית מצטברת לפי רמה מקצועית</h3>
+    <div class="bars5">
+      <div style="height:30%"><small>רמה 1</small>300 ₪</div>
+      <div style="height:45%"><small>רמה 2</small>600 ₪</div>
+      <div style="height:60%"><small>רמה 3</small>900 ₪</div>
+      <div style="height:78%"><small>רמה 4</small>1,200 ₪</div>
+      <div style="height:100%" class="mh"><small>רמה 5</small>1,500 ₪</div>
     </div>
-    <div class="blab"><span>דירוגים כלליים</span><span>דירוג המח"ר</span></div>
-    <p class="note" style="margin-top:8px">התגמול כפוף לתנאי הזכאות ולמועדי התשלום שנקבעו בהסכמים.</p>
-    <div class="look"><b class="t">מבט ל־2027</b><p>נפעל להנגשת כיתות לימוד והכשרות לעובדים, כולל מסלולי גמול השתלמות וההסדרים המקצועיים החדשים, כדי לאפשר לכם להעשיר את הידע ולממש זכויות לקידום בשכר.</p></div>
+    <p class="note" style="margin-top:6px">4 רמות בדירוג המינהלי ובדירוגי חינוך, חברה וקהילה; 5 רמות בדירוג המח"ר. הסכומים הם לתוספת חודשית מצטברת למשרה מלאה, וכפופים לתנאי הזכאות ולמועדים שנקבעו בהסכם. המודל החדש מחליף את מנגנון גמול ההשתלמות הוותיק, וגמול קיים נשמר.</p>
+    <div class="look" style="margin-top:10px"><b class="t">מבט ל־2027</b><p>נפעל להנגשת כיתות לימוד והכשרות לעובדים, כולל מסלולי גמול השתלמות וההסדרים המקצועיים החדשים, כדי לאפשר לכם להעשיר את הידע ולממש זכויות לקידום בשכר.</p></div>
   </div>
   <div class="foot"><span>לומדים, מתפתחים ומתקדמים</span><b class="pgn"></b></div>
 </section>
@@ -499,43 +534,43 @@ ul.ck li::after{content:"";position:absolute;right:5px;top:calc(.32em + 3px);wid
   <div class="pad">
     <header class="hd"><div class="chn"><span class="no">06</span><span class="lbl" style="color:#b88700">נהלים וזכויות</span></div>
     <h1>עושים סדר: נהלים, זכויות ותהליכי עבודה</h1></header>
-    <p class="lead">בשנת 2026 עדכנו והסדרנו נהלים ותהליכים פנים־ארגוניים, כדי לייצר כללי עבודה ברורים, אחידים ושקופים ולהנגיש מידע לעובדים ולמנהלים.</p>
-    <ul class="ck" style="columns:2;column-gap:20px;margin-bottom:12px"><li>הסדרת עבודת ועדת הלימודים העירונית</li><li>נוהל סיוע לעובדים בלימודים ובהכשרות</li><li>הסדרת לוח החופשות והנהלים הנלווים</li><li>מדריך ההכשרות המקצועיות החדש</li><li>אוגדן עבודה מקצועי לתומכות החינוך</li></ul>
-    <div class="rowi box" style="margin-bottom:12px"><div class="ico"><svg><use href="#i-book"/></svg></div><div><img class="ogd" src="assets/ogdan.jpg" alt="שער אוגדן העבודה המקצועי לתומכות חינוך, תשפ״ז"><h4>אוגדן חדש לתומכות החינוך</h4><p>מרכז במקום אחד את כל המידע: זכויות וחובות, שעות עבודה, נוכחות, חופשות, שיבוצים, בטיחות, התנהלות מקצועית, קשר עם הורים והכשרות. האוגדן כולל גם תשובות מעשיות למצבים יומיומיים, ומבהיר את חלוקת האחריות בין המסגרות החינוכיות, אגף החינוך ומשאבי אנוש.</p></div></div>
-    <div class="rowi box"><div class="ico"><svg><use href="#i-doc"/></svg></div><div><h4>נוהל סיוע בלימודים</h4><p>גובשה מסגרת להסדרת בקשות של עובדים לסיוע בלימודים: איך מגישים בקשה, איך נבחנת הזכאות, איך עובדת ועדת הלימודים ואילו מסלולי סיוע אפשריים.</p></div></div>
+    <p class="lead">בשנת 2026 עדכנו והסדרנו נהלים ותהליכי עבודה, כדי לייצר כללים ברורים, אחידים ושקופים ולהנגיש מידע לעובדים ולמנהלים.</p>
+    <div class="g3">
+      <div><h4>נהלים וזכויות</h4><ul class="ck"><li>נוהל סיוע לעובדים בלימודים ובהכשרות</li><li>הסדרת לוח החופשות והנהלים הנלווים</li><li>מדריך ההכשרות המקצועיות החדש</li><li>אוגדן עבודה מקצועי לתומכות החינוך</li></ul></div>
+      <div><h4>כלים לניהול העבודה</h4><ul class="ck"><li>שילוב מערכת תמלול וסיכום דיונים</li><li>שילוב מערכת בקרה ומעקב משימות</li><li>תוכנית עבודה מקושרת תקציב</li></ul></div>
+    </div>
+    <div class="rowi box" style="margin-bottom:10px"><div class="ico"><svg><use href="#i-book"/></svg></div><div><img class="ogd" src="assets/ogdan.jpg" alt="שער אוגדן העבודה המקצועי לתומכות חינוך, תשפ״ז"><h4>אוגדן חדש לתומכות החינוך</h4><p>מרכז במקום אחד את כל המידע: זכויות וחובות, שעות עבודה, נוכחות, חופשות, שיבוצים, בטיחות, התנהלות מקצועית, קשר עם הורים והכשרות, ותשובות מעשיות למצבים יומיומיים.</p></div></div>
+    <div class="rowi box"><div class="ico"><svg><use href="#i-doc"/></svg></div><div><img class="ogd" src="assets/holidays.jpg" alt="לוח ימי מועד, בחירה ועבודה מקוצרים לשנת 2027" style="width:84px"><h4>נוהל סיוע בלימודים ולוח החופשות</h4><p>גובשה מסגרת לבקשות של עובדים לסיוע בלימודים: הגשת הבקשה, בחינת הזכאות, עבודת ועדת הלימודים ומסלולי הסיוע. במקביל פורסם לוח ימי המועד, הבחירה והעבודה המקוצרים לשנת 2027.</p></div></div>
   </div>
   <div class="foot"><span>עושים סדר</span><b class="pgn"></b></div>
 </section>
 
-<section class="pg svc" data-id="c8" data-t="מחזקים את השירות ואת העבודה המשותפת" style="--ch:var(--cyan)">
-  <div class="pad">
-    <header class="hd"><div class="chn"><span class="no">07</span><span class="lbl">שירות</span></div>
-    <h1>מחזקים את השירות ואת העבודה המשותפת</h1></header>
-    <p class="lead">במהלך השנה השקענו בשיפור השירות לתושבים ובחיזוק תפיסת השירות בתוך הארגון.</p>
-    <div class="g2">
-      <div class="card"><div class="ico"><svg><use href="#i-hand"/></svg></div><h4>סדנאות שירות</h4><p>קיימנו סדנאות שירות לעובדים.</p></div>
-      <div class="card"><div class="ico"><svg><use href="#i-data"/></svg></div><h4>החלטות מבוססות נתונים</h4><p>קידמנו שימוש בנתונים ככלי לקבלת החלטות ולשיפור תהליכים.</p></div>
-      <div class="card"><div class="ico"><svg><use href="#i-org"/></svg></div><h4>עבודה משותפת</h4><p>חיזקנו את החשיבות של שיתוף פעולה בין אגפים ומחלקות.</p></div>
-      <div class="card"><div class="ico"><svg><use href="#i-pc"/></svg></div><h4>דיגיטציה</h4><p>קידמנו תהליכים שנועדו לצמצם עבודה ידנית ולייעל את השירות.</p></div>
-    </div>
-    <div class="look" style="margin-top:16px;padding:22px 24px"><b class="t">המטרה שלנו ל־2027</b><p style="font-size:18px;line-height:1.5;font-weight:700">לחזק תרבות ארגונית שבה כל יחידה רואה את עצמה כחלק ממערך שירות עירוני אחד, כלפי התושבים וכלפי העובדים האחרים בארגון.</p></div>
-  </div>
-  <div class="foot"><span>מחזקים את השירות</span><b class="pgn"></b></div>
-</section>
-
 <section class="pg resp" data-id="c9" data-t="ניהול אחראי, בקרה והתייעלות" style="--ch:var(--yellow)">
   <div class="pad">
-    <header class="hd"><div class="chn"><span class="no">08</span><span class="lbl" style="color:#b88700">בקרה</span></div>
+    <header class="hd"><div class="chn"><span class="no">07</span><span class="lbl" style="color:#b88700">בקרה</span></div>
     <h1>ניהול אחראי, בקרה והתייעלות</h1></header>
     <p class="lead">לצד ההשקעה בעובדים ובסביבת העבודה, שנת 2026 התאפיינה גם בחיזוק הבקרה והניהול האחראי של משאבי העירייה.</p>
-    <div class="rowi"><div class="ico"><svg><use href="#i-clock"/></svg></div><div><h4>שעות נוספות וכוננויות</h4><p>בחינה והסדרה של מסגרות השעות הנוספות והכוננויות.</p></div></div>
-    <div class="rowi"><div class="ico"><svg><use href="#i-shield"/></svg></div><div><h4>הוצאות שכר</h4><p>חיזוק הבקרה על הוצאות השכר.</p></div></div>
-    <div class="rowi"><div class="ico"><svg><use href="#i-doc"/></svg></div><div><h4>רכש והתקשרויות</h4><p>שיפור תהליכי הרכש וההתקשרויות.</p></div></div>
-    <div class="rowi"><div class="ico"><svg><use href="#i-data"/></svg></div><div><h4>ניהול תקציבי</h4><p>חיזוק תהליכי הבקרה והניהול התקציבי באגפים.</p></div></div>
-    <div class="rowi"><div class="ico"><svg><use href="#i-ppl"/></svg></div><div><h4>דיווחי נוכחות</h4><p>קידום הסדרה של דיווחי נוכחות ושגרות בקרה.</p></div></div>
-    <div class="box"><p style="margin:0;font-size:14.6px;font-weight:400">במסגרת ההיערכות לשנת 2027 קודמו שינויים בהסדרי השעות הנוספות והכוננויות, לצד בחינה פרטנית של צרכים תפעוליים ושל ההוראות החלות על העובדים. המטרה: ניהול אחראי של המשאבים הציבוריים, תוך שמירה על רציפות העבודה ועל איכות השירות.</p></div>
+    <ul class="ck rl"><li>בחינה והסדרה של מסגרות השעות הנוספות והכוננויות</li><li>חיזוק הבקרה על הוצאות השכר</li><li>שיפור תהליכי הרכש וההתקשרויות</li><li>חיזוק הבקרה והניהול התקציבי באגפים</li><li>הסדרה של דיווחי נוכחות ושגרות בקרה</li></ul>
+    <div class="box" style="margin:6px 0 12px"><p style="margin:0;font-size:14.6px;font-weight:400">לקראת 2027 קודמו שינויים בהסדרי השעות הנוספות והכוננויות, לצד בחינה פרטנית של צרכים תפעוליים ושל ההוראות החלות על העובדים. המטרה: ניהול אחראי של המשאבים הציבוריים, תוך שמירה על רציפות העבודה ועל איכות השירות.</p></div>
+    <div class="clk"><img src="assets/clock.jpg" alt="שעון נוכחות עם טביעת אצבע"><div><h4>שעוני נוכחות</h4><p>קודמה היערכות למעבר לשעוני נוכחות פיזיים, כולל גיבוש תהליך רישום, בקרה והטמעה ביחידות העירייה. מועד המעבר המתוכנן הוא 1 בינואר 2027, בכפוף לאישור ולהשלמת ההיערכות.</p></div></div>
   </div>
   <div class="foot"><span>ניהול אחראי</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg svc" data-id="c8" data-t="מחזקים את השירות ואת העבודה המשותפת" style="--ch:var(--cyan)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">08</span><span class="lbl">שירות ושיתופי פעולה</span></div>
+    <h1>מחזקים את השירות ואת העבודה המשותפת</h1></header>
+    <ul class="ck" style="columns:2;column-gap:18px;margin-bottom:6px"><li>סדנאות שירות לעובדים</li><li>הכשרות בניהול מבוסס נתונים, ושימוש בנתונים לקבלת החלטות</li><li>דיגיטציה שמצמצמת עבודה ידנית</li><li>חיזוק שיתוף הפעולה בין אגפים ומחלקות</li></ul>
+    <h3 style="margin:4px 0 6px">עובדים יחד, בין אגפים</h3>
+    <div class="chips"><span>פורום עוגן קהילתי</span><span>שולחן עגול תעסוקתי</span><span>פורום מיגור האלימות</span><span>ניקי בגני הילדים</span><span>שלישי אישי פעמיים כי טוב</span><span>חמישי מקומי</span></div>
+    <div class="phr" style="margin-top:10px">
+      <figure style="flex:1.25"><div class="ph"><img src="assets/tours.jpg" alt="סיור של אגף שפ״ע ברחבי העיר יחד עם תושבים"></div><figcaption>"שלישי אישי פעמיים כי טוב": סיורי אגף שפ"ע עם תושבים</figcaption></figure>
+      <figure style="flex:.708"><div class="ph"><img src="assets/niki.jpg" alt="ניקי מבקרת בגני הילדים"></div><figcaption>ניקי בגני הילדים</figcaption></figure>
+    </div>
+    <div class="look" style="margin-top:10px;padding:14px 18px"><b class="t">המטרה שלנו ל־2027</b><p style="font-size:14.6px;font-weight:700">כל יחידה רואה את עצמה כחלק ממערך שירות עירוני אחד, כלפי התושבים וכלפי העובדים האחרים בארגון.</p></div>
+  </div>
+  <div class="foot"><span>מחזקים את השירות</span><b class="pgn"></b></div>
 </section>
 
 <section class="pg dig" data-id="c7" data-t="עירייה דיגיטלית ומתקדמת" style="--ch:var(--lime)">
@@ -569,19 +604,52 @@ ul.ck li::after{content:"";position:absolute;right:5px;top:calc(.32em + 3px);wid
   <div class="foot"><span>עירייה דיגיטלית</span><b class="pgn"></b></div>
 </section>
 
-<section class="pg c10p" data-id="c10" data-t="עוד יוזמות פנים־ארגוניות שקודמו השנה" style="--ch:var(--pink)">
+<section class="pg wel" data-id="wel" data-t="רווחת עובדים" style="--ch:var(--pink)">
   <div class="pad">
-    <header class="hd"><div class="chn"><span class="no">10</span><span class="lbl">ועוד</span></div>
-    <h1>עוד יוזמות פנים־ארגוניות שקודמו השנה</h1></header>
-    <p class="lead">ולצד המהלכים הגדולים, עוד כמה צעדים שיורגשו בעבודה היומיומית.</p>
-    <div class="chan"><div class="h"><h4>נגישות לכולם</h4><div class="ico" style="width:40px;height:40px"><svg><use href="#i-acc"/></svg></div></div>
-      <p>הוכן אוגדן נגישות עירוני שמרכז חובות, הנחיות וכלי עבודה למנהלים ולעובדים. האוגדן נועד לסייע בהטמעת נגישות השירות, נגישות המבנים ותהליכי בקרה שוטפים.</p></div>
-    <div class="chan" style="--ch:var(--lime)"><div class="h"><h4>למידה מקצועית באגפי השטח</h4><div class="ico" style="width:40px;height:40px"><svg><use href="#i-leaf"/></svg></div></div>
-      <p>קודמו הכשרות ייעודיות לעובדי אגף שפ"ע, ובהן קורס גינון בר־קיימא וקורס מנהל משק בכיר. ההשתתפות בהם מתוכננת לתחילת 2027.</p></div>
-    <div class="chan" style="--ch:var(--yellow)"><div class="h"><h4>שעוני נוכחות</h4><div class="ico" style="width:40px;height:40px"><svg><use href="#i-clock"/></svg></div></div>
-      <p>קודמה היערכות למעבר לשעוני נוכחות פיזיים, כולל גיבוש תהליך רישום, בקרה והטמעה ביחידות העירייה. מועד המעבר המתוכנן הוא 1 בינואר 2027, בכפוף לאישור ולהשלמת ההיערכות.</p></div>
+    <header class="hd"><div class="chn"><span class="no">10</span><span class="lbl">רווחה וגיבוש</span></div>
+    <h1>רווחת עובדים: עובדים יחד, חוגגים יחד</h1></header>
+    <p class="lead">השנה הקפדנו גם לחגוג יחד: טיולים, ימי גיבוש, הרמות כוסית לחגים, אירוע ט"ו באב ופרידה מעובדות ומעובדים שפרשו.</p>
+    <div class="tiles"><div><b>🚌</b>טיולים</div><div><b>🤝</b>ימי גיבוש</div><div><b>🥂</b>הרמות כוסית</div><div><b>💗</b>ט"ו באב</div><div><b>👋</b>פרידה מפורשים</div></div>
+    <div class="phr">
+      <figure style="flex:1.25"><div class="ph"><img src="assets/pool.jpg" alt="יום גיבוש לעובדי העירייה בבריכה העירונית"></div><figcaption>יום גיבוש בבריכה העירונית</figcaption></figure>
+      <div style="flex:1.3;display:flex;flex-direction:column;gap:10px">
+        <figure><div class="ph"><img src="assets/toast.jpg" alt="עובדי העירייה בהרמת הכוסית לראש השנה"></div><figcaption>הרמת הכוסית לראש השנה</figcaption></figure>
+        <div class="slogan">"עובדים ביחד. חוגגים ביחד. משפחה אחת גדולה!"</div>
+      </div>
+    </div>
   </div>
-  <div class="foot"><span>עוד יוזמות</span><b class="pgn"></b></div>
+  <div class="foot"><span>רווחת עובדים</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg wel" data-t="רגעים מהשנה" style="--ch:var(--pink)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="lbl">רווחה וגיבוש</span></div>
+    <h1>רגעים מהשנה</h1></header>
+    <p class="lead">רגעים של יחד מהשנה שעברה: מהענק והגמד בפורים, דרך אירוע "שאגת נשות" לעובדות העירייה, ועד הרמת הכוסית לראש השנה.</p>
+    <div class="phr">
+      <figure style="flex:1.333"><div class="ph"><img src="assets/bensela.jpg" alt="מופע של האמן בן סלע"></div><figcaption>הרמת הכוסית לראש השנה ומופע של האמן בן סלע</figcaption></figure>
+      <figure style="flex:.706"><div class="ph"><img src="assets/women.jpg" alt="מודעת האירוע שאגת נשות עיריית טירת כרמל"></div><figcaption>"שאגת נשות" לעובדות העירייה</figcaption></figure>
+    </div>
+    <div class="phr" style="margin-top:10px">
+      <figure style="flex:1.778"><div class="ph"><img src="assets/dance.jpg" alt="עובדי העירייה רוקדים בהרמת הכוסית"></div><figcaption>רוקדים יחד בהרמת הכוסית</figcaption></figure>
+      <figure style="flex:.562"><div class="ph"><img src="assets/purim.jpg" alt="מתנה במשחק הענק והגמד בפורים"></div><figcaption>הענק והגמד בפורים</figcaption></figure>
+    </div>
+  </div>
+  <div class="foot"><span>רווחת עובדים</span><b class="pgn"></b></div>
+</section>
+
+<section class="pg" data-id="emg" data-t="שומרים על רציפות תפקודית בחירום" style="--ch:var(--cyan)">
+  <div class="pad">
+    <header class="hd"><div class="chn"><span class="no">11</span><span class="lbl">חירום</span></div>
+    <h1>שומרים על רציפות תפקודית בחירום</h1></header>
+    <p class="lead">כדי לאפשר לעובדות ולעובדי העירייה להמשיך בעבודתם החיונית גם בשעת חירום, פתחנו שמרטפיות לילדי העובדים.</p>
+    <div class="emg2">
+      <div class="nums"><div><b>6</b><span>שמרטפיות</span></div><div><b>3</b><span>קבוצות גיל</span></div></div>
+      <div class="ph" style="width:322px;margin:12px auto 0"><img src="assets/babysit.jpg" alt="שמרטפיה לילדי עובדי עיריית טירת כרמל ועובדים חיוניים במשק, גני ילדים, הרישום על בסיס יומי"></div>
+    </div>
+    <div class="box" style="margin-top:14px;display:flex;gap:14px;align-items:center"><div class="ico"><svg><use href="#i-shield"/></svg></div><p style="margin:0;font-size:15.5px;font-weight:400">השמרטפיות נפתחו לילדי עובדי העירייה ולעובדים חיוניים במשק, עם רישום על בסיס יומי, כדי שהעירייה תמשיך לתת שירות לתושבים גם בימים מורכבים.</p></div>
+  </div>
+  <div class="foot"><span>רציפות תפקודית בחירום</span><b class="pgn"></b></div>
 </section>
 
 <section class="pg" data-id="y27" data-t="2027: ממשיכים להתפתח יחד" style="--ch:var(--lime)">
