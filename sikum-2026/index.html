@@ -384,6 +384,12 @@ body.mscroll .reader{height:auto!important;justify-content:flex-start!important}
 .toc li a{grid-template-columns:40px 1fr auto!important}
 .toc li a i{-webkit-text-stroke:0!important;color:#fff!important;background:var(--c,var(--pink));width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px!important}
 .toc li a span{font-size:16px!important;font-weight:700}
+
+body.mone .arrow{display:none!important}body.mone .curl{display:none!important}
+body.mone .stage{justify-content:center}
+body.mone .ctl button,body.mone .ctl a{padding:6px 10px;font-size:12.5px}
+body.mone .ctl output{min-width:6.5em;font-size:12.5px}
+body.mone .ctl{gap:6px}
 </style>
 </head>
 <body>
@@ -397,10 +403,11 @@ body.mscroll .reader{height:auto!important;justify-content:flex-start!important}
       <button class="arrow next" id="next" aria-label="לעמוד הבא">←</button>
     </div>
     <div class="ctl" role="toolbar" aria-label="ניווט בחוברת">
-      <button type="button" id="tocb">☰ תוכן עניינים</button>
+      <button type="button" id="tocb">☰ תוכן</button>
       <output id="cnt" aria-live="polite"></output>
+      <button type="button" id="modeb" hidden>מצב גלילה</button>
       <button type="button" id="shareb">שיתוף</button>
-      <a id="pdfb" href="sikum-2026.pdf" download>הורדת PDF</a>
+      <a id="pdfb" href="sikum-2026.pdf" download aria-label="הורדת החוברת כקובץ PDF">PDF</a>
     </div>
     <p class="hint2" id="hint"></p>
     <div hidden><i id="bar"></i><button id="fs"></button></div>
@@ -779,20 +786,25 @@ const IDX={};src.forEach((p,i)=>{if(i%2===1)p.classList.add('lp');if(p.dataset.i
 src.forEach(p=>p.querySelectorAll('.pn').forEach(e=>{const k=IDX[e.dataset.to];if(k!=null)e.textContent=k+1}));
 const book=document.getElementById('book'),stage=document.getElementById('stage'),reader=document.getElementById('reader');
 const prevB=document.getElementById('prev'),nextB=document.getElementById('next'),cnt=document.getElementById('cnt'),bar=document.getElementById('bar'),thumbs=document.getElementById('thumbs');
-let mode='',pos=0,kk=1,leaves=[],io=null;const hint=document.getElementById('hint');
+let mode='',pos=0,kk=1,leaves=[],io=null,pref='one';const modeB=document.getElementById('modeb');const hint=document.getElementById('hint');
 function wrap(i,cls){const f=document.createElement('div');f.className='face '+cls;if(i==null||i<0||i>=N){f.className+=' e';f.style.background='transparent';f.style.cursor='default';return f}
   const s=document.createElement('div');s.className='scaler';s.appendChild(src[i].cloneNode(true));f.appendChild(s);const sh=document.createElement('div');sh.className='sh';f.appendChild(sh);const c=document.createElement('div');c.className='curl';f.appendChild(c);f.dataset.p=i;return f}
 /* two-page mode: a virtual blank page sits before the cover, so the book opens on [cover | contents] */
 const maxK=()=>Math.floor((N+1)/2);
 function build(){
-  const sw=stage.clientWidth;const two=sw>=760;const m=two?'two':'scroll';
+  const sw=stage.clientWidth;const two=sw>=760;const m=two?'two':(pref==='scroll'?'scroll':'one');modeB.hidden=two;modeB.textContent=m==='scroll'?'דפדוף':'גלילה';
   if(m!==mode){
-    mode=m;book.innerHTML='';leaves=[];book.className='book '+(two?'spread':'scroll');
-    document.body.classList.toggle('mscroll',!two);
+    if(mode==='two')pos=Math.max(0,2*kk-2);if(io){io.disconnect();io=null}
+    mode=m;book.innerHTML='';leaves=[];book.className='book '+(two?'spread':(m==='one'?'single':'scroll'));
+    document.body.classList.toggle('mscroll',m==='scroll');document.body.classList.toggle('mone',m==='one');
     if(two){kk=Math.floor(pos/2)+1;const L=Math.ceil((N+1)/2);
       for(let i=0;i<L;i++){const l=document.createElement('div');l.className='leaf';l.appendChild(wrap(2*i-1,'fr'));l.appendChild(wrap(2*i,'b'));book.appendChild(l);leaves.push(l)}
       book.querySelectorAll('.face').forEach(f=>f.addEventListener('click',e=>{if(e.target.closest('video,a,button'))return;if(f.classList.contains('e'))return;step(f.classList.contains('fr')?1:-1)}));
       hint.textContent='לדפדוף: לחצו על העמוד, על החצים או על מקשי החיצים במקלדת';
+    }else if(m==='one'){
+      for(let i=0;i<N;i++){const l=document.createElement('div');l.className='leaf';l.appendChild(wrap(i,'fr'));l.appendChild(wrap(-1,'b'));book.appendChild(l);leaves.push(l)}
+      book.querySelectorAll('.face').forEach(f=>f.addEventListener('click',e=>{if(e.target.closest('video,a,button'))return;if(f.classList.contains('e'))return;const r=f.getBoundingClientRect();step(e.clientX<r.left+r.width/2?1:-1)}));
+      hint.textContent='החליקו ימינה לדפדוף, או הקישו על צד העמוד · אפשר לעבור למצב גלילה';
     }else{
       for(let i=0;i<N;i++){const f=document.createElement('div');f.className='mpage';f.dataset.p=i;const sc=document.createElement('div');sc.className='scaler';sc.appendChild(src[i].cloneNode(true));f.appendChild(sc);book.appendChild(f);leaves.push(f)}
       if(io)io.disconnect();
@@ -801,6 +813,13 @@ function build(){
       hint.textContent='גללו למטה לקריאה · אפשר להגדיל בצביטה';
     }
     book.querySelectorAll('[data-to]').forEach(a=>{if(a.classList.contains('pn'))return;a.addEventListener('click',e=>{e.stopPropagation();const k=IDX[a.dataset.to];if(k!=null)go(k)})});
+  }
+  if(mode==='one'){
+    const maxH=Math.max(320,innerHeight-120);
+    const pw=Math.min(sw-8,maxH/H*W);const sc=pw/W;stage.style.height=(H*sc)+'px';
+    book.style.width=pw*2+'px';book.style.height=H*sc+'px';
+    book.querySelectorAll('.scaler').forEach(s=>s.style.transform=`scale(${sc})`);
+    render(true);cnt.textContent=`עמוד ${pos+1} מתוך ${N}`;return;
   }
   if(two){
     const maxH=Math.max(320,innerHeight-96);
@@ -826,6 +845,7 @@ function render(instant,moving){
   if(mode==='two'){leaves.forEach((l,i)=>{const fr=l.querySelector('.face.fr'),b=l.querySelector('.face.b');const vis=(i===k-1)?'b':(i===k?'fr':'');[fr,b].forEach(f=>{if(!f)return;const on=(f===fr&&vis==='fr')||(f===b&&vis==='b');f.setAttribute('aria-hidden',on?'false':'true');if(on)f.removeAttribute('inert');else f.setAttribute('inert','')})});
     const a=2*k-1,b2=Math.min(N,2*k);cnt.textContent=a===b2?`עמוד ${a} מתוך ${N}`:`עמודים ${a}–${b2} מתוך ${N}`;
     if(k>1&&!hint.dataset.done){hint.dataset.done=1;hint.style.opacity=0}}
+  if(mode==='one'){cnt.textContent=`עמוד ${pos+1} מתוך ${N}`;if(pos>0&&!hint.dataset.done){hint.dataset.done=1;hint.style.opacity=0}}
   prevB.disabled=mode==='two'?k<=1:pos===0;nextB.disabled=mode==='two'?k>=maxK():pos>=N-1;
 }
 function step(d){if(mode==='scroll')return;let mv;
@@ -835,6 +855,7 @@ function step(d){if(mode==='scroll')return;let mv;
 function go(p){if(mode==='scroll'){const t=leaves[p];if(t)t.scrollIntoView({behavior:'smooth',block:'start'});return}const k0=flips();if(mode==='two')kk=Math.floor(p/2)+1;else pos=p;const k1=flips();render(false,k1!==k0?(k1>k0?k1-1:k1):null)}
 prevB.onclick=()=>step(-1);nextB.onclick=()=>step(1);
 document.getElementById('tocb').onclick=()=>go(IDX.toc);
+modeB.onclick=()=>{if(mode==='scroll'){pref='one'}else{pref='scroll'}build();if(pref==='scroll'){const t=leaves[pos];if(t)t.scrollIntoView({block:'start'})}else scrollTo(0,0)};
 document.getElementById('shareb').onclick=async()=>{const url=location.href.split('#')[0],t='מסכמים 2026 – מידעון מיוחד לעובדות ולעובדי עיריית טירת כרמל';try{if(navigator.share){await navigator.share({title:t,url});return}}catch(e){return}open('https://wa.me/?text='+encodeURIComponent(t+'\n'+url),'_blank','noopener')};
 document.querySelectorAll('.meta [data-to]').forEach(b=>b.addEventListener('click',()=>{const k=IDX[b.dataset.to];if(k!=null)go(k)}));
 document.getElementById('fs').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await reader.requestFullscreen()}catch(e){}};
