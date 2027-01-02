@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מידע למחוסרי קורת גג | עיריית טירת כרמל</title>
+<meta name="description" content="מנשר מידע בתחום מחוסרי קורת גג: קרן הפיצויים, דיור חלופי, מרכז סיוע ראשוני ומוקדי סיוע.">
+<meta property="og:title" content="מידע למחוסרי קורת גג | עיריית טירת כרמל">
+<meta property="og:description" content="קרן הפיצויים, דיור חלופי, מרכז סיוע ראשוני ומוקדי סיוע – כל הקישורים במקום אחד">
+<meta property="og:image" content="https://tirat-carmel-korat-gag.vercel.app/a/og.jpg">
+<meta property="og:type" content="website"><meta name="theme-color" content="#071338">
+<link rel="icon" href="a/city.webp">
+<style>
+@font-face{font-family:Assistant;font-weight:400;font-display:swap;src:url(a/assistant-hebrew-400-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}@font-face{font-family:Assistant;font-weight:400;font-display:swap;src:url(a/assistant-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}@font-face{font-family:Assistant;font-weight:700;font-display:swap;src:url(a/assistant-hebrew-700-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}@font-face{font-family:Assistant;font-weight:700;font-display:swap;src:url(a/assistant-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}@font-face{font-family:Assistant;font-weight:800;font-display:swap;src:url(a/assistant-hebrew-800-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}@font-face{font-family:Assistant;font-weight:800;font-display:swap;src:url(a/assistant-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#071338;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.125rem/1.45 Assistant,Arial,sans-serif;color:#fff;background:#071338}
+.wrap{width:min(100% - 2rem,46rem);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;top:-5rem;right:1rem;background:#fff;color:#071338;padding:.6rem 1rem;z-index:30;font-weight:700}
+.skip:focus{top:1rem}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #F5BD17;outline-offset:3px}
+.mark{text-align:center;font-size:.9rem;padding-top:.8rem;color:#c9d3ea}
+.city{display:block;width:min(64vw,17rem);height:auto;margin:.6rem auto 1.2rem}
+.logos{background:#fff;border-radius:1rem;padding:.9rem .6rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1rem}
+.logos img{height:4.2rem;width:auto}
+h1{font-size:clamp(2.3rem,9.5vw,3.9rem);line-height:1.05;font-weight:800;margin:1.9rem 0 .7rem;text-wrap:balance}
+.date{display:inline-block;background:#F5BD17;color:#071338;font-weight:700;padding:.1rem .8rem .2rem;border-radius:.3rem}
+nav{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.5rem 0 .5rem}
+nav a{color:#fff;text-decoration:none;font-weight:700;font-size:1rem;padding:.55rem .9rem;border:2px solid var(--c);border-radius:2rem;min-height:2.75rem}
+nav a:hover{background:var(--c);color:#071338}
+section{padding-top:2.4rem;scroll-margin-top:0}
+h2{margin:0 0 .9rem;background:var(--c);color:#071338;font-size:1.55rem;line-height:1.2;font-weight:800;padding:.65rem 1rem .75rem;border-radius:.8rem}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.row,.grp{position:relative;background:#142453;border-radius:.8rem;padding:.9rem 1rem;color:#fff;font-weight:700;font-size:1.15rem;line-height:1.35}
+.row{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.6rem;text-decoration:none}
+a.row:hover{background:#1f3470}
+a.row span:first-child{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+small{display:block;font-weight:400;font-size:1.02rem;color:#dbe3f5;text-decoration:none}
+.row svg{flex:none;width:1.5rem;height:1.5rem;fill:none;stroke:var(--c);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.off{background:none;border:1px solid #3c4e83;color:#dbe3f5}
+.grp div{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.65rem}
+.btn{position:relative;background:#fff;color:#071338;text-decoration:none;font-weight:700;font-size:1.08rem;padding:.55rem 1rem .65rem;border-radius:.6rem;min-height:2.75rem;overflow-wrap:anywhere}
+a.btn:hover{background:#F5BD17}
+.none{background:none;border:1px solid #3c4e83;color:#dbe3f5}
+.op{text-align:center;font-weight:700;font-size:1.15rem;margin:2.6rem 0 0;color:#F5BD17}
+footer{text-align:center;padding:2rem 0 1.4rem;margin-top:2rem;border-top:1px solid #2b3c70}
+footer .city{margin:0 auto 1rem}
+footer .who{font-weight:800;font-size:1.3rem;margin:0}
+footer .by{margin:1.6rem 0 0;color:#dbe3f5;font-size:1rem}
+details{text-align:right;margin-top:1.4rem;background:#142453;border-radius:.8rem;padding:.8rem 1rem;font-size:1rem}
+summary{cursor:pointer;font-weight:700}
+footer a{color:#fff}
+.strip{display:grid;grid-template-columns:repeat(5,1fr);height:.9rem;direction:ltr}
+/* סרגל נגישות */
+#ab{position:fixed;left:.8rem;bottom:1.4rem;z-index:20;width:3.4rem;height:3.4rem;border-radius:50%;border:3px solid #fff;background:#005589;color:#fff;cursor:pointer;padding:.5rem}
+#ab svg{width:100%;height:100%;display:block}
+#ap{position:fixed;left:.8rem;bottom:5.4rem;z-index:21;width:min(20rem,calc(100vw - 1.6rem));max-height:calc(100vh - 7rem);overflow:auto;background:#fff;color:#071338;border-radius:1rem;padding:1rem;border:3px solid #005589}
+#ap[hidden]{display:none}
+#ap p{font-weight:800;font-size:1.25rem;margin:0 0 .7rem}
+#ap .g{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+#ap button{font:700 1rem/1.25 Assistant,Arial,sans-serif;color:#071338;background:#eaf0fa;border:2px solid #b9c6e0;border-radius:.6rem;min-height:3rem;padding:.4rem;cursor:pointer}
+#ap button[aria-pressed=true]{background:#005589;color:#fff;border-color:#005589}
+#ap button:focus-visible{outline-color:#071338}
+#ap .w{grid-column:1/-1}
+.gray #page{filter:grayscale(1)}
+.links #page a{outline:3px solid #F5BD17;outline-offset:2px;text-decoration:underline}
+.readable,.readable *{font-family:Arial,sans-serif!important}
+.spaced #page{letter-spacing:.05em;word-spacing:.15em;line-height:1.9}
+.spaced #page *{line-height:1.8}
+.contrast,.contrast body{background:#000}
+.contrast .row,.contrast .grp,.contrast details,.contrast nav a{background:#000;color:#fff;border:2px solid #fff}
+.contrast small,.contrast .none,.contrast footer .by,.contrast .mark{color:#fff}
+.contrast h2,.contrast .btn:not(.none),.contrast .date{background:#ff0;color:#000}
+.contrast h1,.contrast a.row span:first-child,.contrast .op{color:#ff0}
+.contrast .row svg{stroke:#ff0}
+.light,.light body{background:#fff;color:#071338}
+.light .row,.light .grp,.light details{background:#eef2fa;color:#071338}
+.light small,.light .off,.light .mark,.light .none,.light footer .by,.light .op,.light nav a,.light footer a{color:#071338}
+.light header .top,.light footer .logo{background:#071338;border-radius:1rem;padding:1rem}
+.light .logos{border:1px solid #b9c6e0}
+.light .row svg{stroke:#005589}
+.light a.btn{border:1px solid #071338}
+.still{scroll-behavior:auto}.still *{transition:none!important;animation:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:40rem){.logos{flex-wrap:nowrap;gap:.9rem}.logos img{height:auto;width:12.4%;object-fit:contain}}
+@media print{#ab,#ap,nav{display:none}}
+</style></head><body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<div id="page">
+<header class="wrap">
+<div class="mark">- בלמ"ס -</div>
+<div class="top"><img class="city" src="a/city.webp" alt="עיריית טירת כרמל – סביבה טובה בין כרמל לים"></div>
+<div class="logos"><img src="a/rahel.webp" alt="משרד הביטחון – רשות חירום לאומית"><img src="a/oref.webp" alt="פיקוד העורף"><img src="a/alef.webp" alt="פיקוד העורף – סמל יחידה"><img src="a/housing.webp" alt="משרד הבינוי והשיכון"><img src="a/tax.webp" alt="רשות המסים בישראל"><img src="a/tourism.webp" alt="משרד התיירות"><img src="a/digital.webp" alt="מערך הדיגיטל הלאומי"></div>
+<h1>מנשר מידע מקצועי בתחום מחוסרי קורת גג</h1>
+<div class="date">נכון ל־2.1.2027</div>
+<nav aria-label="תוכן העניינים"><a href="#tosh" style="--c:#F5BD17">מידע לתושבים שביתם ניזוק במלחמה</a><a href="#masar" style="--c:#00BFDD">מרכז סיוע ראשוני – מס"ר</a><a href="#tfasim" style="--c:#FFA300">טפסי העברות מידע</a><a href="#tayarut" style="--c:#089CE5">משרד התיירות</a><a href="#yahad" style="--c:#BFD330">מערכת יחד</a></nav>
+</header>
+<main id="main" class="wrap" tabindex="-1" style="outline:0"><section id="tosh" style="--c:#F5BD17" aria-labelledby="h-tosh"><h2 id="h-tosh">מידע לתושבים שביתם ניזוק במלחמה</h2><ul><li class="grp"><span>ברושורים מס רכוש קרן הפיצויים</span><div><a class="btn" href="https://drive.google.com/file/d/16Aa91ET24WX1q3XWFe6kdpEDoLF-R6yE/view" target="_blank" rel="noopener">נזק למבנה ותכולה<span class="sr"> (נפתח בחלון חדש)</span></a><a class="btn" href="https://drive.google.com/file/d/1zdmpDtLWnT1rtNUB_BNdyZnTNJ4EMvyE/view" target="_blank" rel="noopener">דיור חלופי בשל פגיעה במבנה<span class="sr"> (נפתח בחלון חדש)</span></a><a class="btn" href="https://drive.google.com/file/d/1T578iNu9AGf4NHid0HF8N2SUfEoaxQYz/view" target="_blank" rel="noopener">נזק לרכב<span class="sr"> (נפתח בחלון חדש)</span></a></div></li><li><a class="row" href="https://drive.google.com/file/d/1_NSJ9bSwKJPb7pZ86Pt6G91VP0Ikc_EH/view" target="_blank" rel="noopener"><span>נוהל בין משרדי - דיור חלופי</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li><a class="row" href="https://govextra.gov.il/national-digital-agency/rising-lion-info/home/" target="_blank" rel="noopener"><span>אתר החירום הממשלתי<small>מידע ושירות לתושבים שביתם ניזוק</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li><a class="row" href="https://www.gov.il/he/departments/topics/compensation_fund" target="_blank" rel="noopener"><span>אתר קרן הפיצויים - רשות המיסים בישראל</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li class="grp"><span>קרן הפיצויים – טלפון מוקד</span><div><a class="btn" href="tel:*4954"><bdi dir="ltr">*4954</bdi> שלוחה 3</a></div></li><li class="row off"><span>דרכ"ש משרד השיכון והבינוי<small>לשימוש צוותי הרשות המקומית</small></span></li></ul></section><section id="masar" style="--c:#00BFDD" aria-labelledby="h-masar"><h2 id="h-masar">מרכז סיוע ראשוני – מס"ר</h2><ul><li><a class="row" href="https://drive.google.com/file/d/1922wCFq993E0BE-WJyVS06YifPuPUp_c/view" target="_blank" rel="noopener"><span>תפיסה ניהולית לטיפול בתושב שביתו נפגע באירוע חירום</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li><a class="row" href="https://drive.google.com/file/d/1bQOqBvquhoHBZhoVklDGcJ4Q_wcTTasc/view" target="_blank" rel="noopener"><span>'גג בטוח'<small>תכנית המענה לפינוי וקליטת מחוסרי קורת גג במלחמה</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li class="grp"><span>סרטוני פתיחת מס"ר ברשויות</span><div><a class="btn" href="https://www.youtube.com/watch?v=g5KLlurdZPg" target="_blank" rel="noopener">סרטון בעברית<span class="sr"> (נפתח בחלון חדש)</span></a><span class="btn none">סרטון בערבית</span></div></li><li><a class="row" href="https://www.youtube.com/watch?v=DmIbRFYPQhg" target="_blank" rel="noopener"><span>תהליך טיפול במחוסרי קורת גג במס"ר<small>סרטון</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li><a class="row" href="https://drive.google.com/file/d/1VzM6DV1QW75RkBuW0AMu9MAz0zLVo5AA/view" target="_blank" rel="noopener"><span>מס"ר ב'שאגת הארי'<small>מנשר למידה</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li><a class="row" href="https://drive.google.com/file/d/1LsNWWI-nNgbsV3qOF22k7ZaAXRvpm30Z/view" target="_blank" rel="noopener"><span>תפיסה מקצועית לרשות לטיפול בתושב שביתו נפגע במס"ר</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li></ul></section><section id="tfasim" style="--c:#FFA300" aria-labelledby="h-tfasim"><h2 id="h-tfasim">טפסי העברות מידע</h2><ul><li><a class="row" href="https://drive.google.com/file/d/1-kn1XcKfzvN7hI8B30Q4OGlzHhWlONlF/view" target="_blank" rel="noopener"><span>טופס 7א' נצור<small>מידע שהמערך מבקש מהרשות</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li><a class="row" href="https://drive.google.com/file/d/1fvEKHdwhfdulLWvNF-IUvNyZMOUe7a_z/view" target="_blank" rel="noopener"><span>טופס 7א' נצור<small>מידע שהרשות מבקשת מהמערך</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li><a class="row" href="https://drive.google.com/file/d/1DKQGYDlA7sikLewzgagWaNDCwyITioJw/view" target="_blank" rel="noopener"><span>טופס 7ב'<small>הסכמת גוף ציבורי למסירת מידע</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li></ul></section><section id="tayarut" style="--c:#089CE5" aria-labelledby="h-tayarut"><h2 id="h-tayarut">משרד התיירות</h2><ul><li class="grp"><span>טלפון מוקד<small>ימים א'-ה' בשעות 07:30–16:00</small></span><div><a class="btn" href="tel:026664200"><bdi dir="ltr">02-6664200</bdi></a></div></li><li class="row off"><span>POC רשותי - נציגי משרד התיירות - אקסל<small>לשימוש צוותי הרשות המקומית</small></span></li></ul></section><section id="yahad" style="--c:#BFD330" aria-labelledby="h-yahad"><h2 id="h-yahad">מערכת יחד</h2><ul><li><a class="row" href="https://drive.google.com/file/d/1Pa-BuZLtBO1n5X3cBLjIH-eRMP8yl2Z0/view" target="_blank" rel="noopener"><span>מדריך לרשויות המקומיות - מערכת יחד<small>מצגת</small></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li><a class="row" href="https://govextra.gov.il/265/265/home/" target="_blank" rel="noopener"><span>אתר 265 - דף הבית</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li><a class="row" href="https://go.gov.il/wrwov" target="_blank" rel="noopener"><span>טופס דיווח מחוסרי קורת גג</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="sr"> (נפתח בחלון חדש)</span></a></li><li class="grp"><span>טלפון מוקד</span><div><a class="btn" href="tel:026664801"><bdi dir="ltr">02-6664801</bdi></a><a class="btn" href="https://wa.me/972533879545" target="_blank" rel="noopener">ווצאפ <bdi dir="ltr">053-387-9545</bdi><span class="sr"> (נפתח בחלון חדש)</span></a></div></li><li class="grp"><span>מייל</span><div><a class="btn" href="mailto:supportgov@digital.gov.il"><bdi dir="ltr">supportgov@digital.gov.il</bdi></a></div></li></ul></section>
+<p class="op">מבצע 'ברית אמת' | ענף רשויות פקע"ר</p></main>
+<footer class="wrap">
+<div class="logo"><img class="city" src="a/city.webp" alt="עיריית טירת כרמל"></div>
+<p class="who">אגף ביטחון וחירום | עיריית טירת כרמל</p>
+<details id="stm"><summary>הצהרת נגישות</summary><p>העמוד נבנה לשימוש בטלפון, במקלדת ובקורא מסך, וכולל סרגל נגישות להגדלת טקסט, שינוי ניגודיות, הדגשת קישורים ועוד. הקישורים מובילים למסמכים ולאתרים של גופים אחרים, שרמת הנגישות שלהם עשויה להיות שונה.</p><p>נתקלתם בקושי? פנו למוקד העירוני: <a href="tel:106">106</a>.</p></details>
+<p class="by">הופק ע״י מחלקת דוברות והסברה | עיריית טירת כרמל</p>
+</footer>
+<div class="strip" aria-hidden="true"><i style="background:#089CE5"></i><i style="background:#00BFDD"></i><i style="background:#BFD330"></i><i style="background:#F5BD17"></i><i style="background:#FFA300"></i></div>
+</div>
+<button id="ab" type="button" aria-label="סרגל נגישות" aria-expanded="false" aria-controls="ap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.8" fill="currentColor" stroke="none"/><path d="M4.5 8.5L12 10l7.5-1.5M12 10v5M12 15l-3.5 6.5M12 15l3.5 6.5"/></svg></button>
+<div id="ap" role="region" aria-label="סרגל נגישות" hidden><p>נגישות</p><div class="g">
+<button type="button" data-z="1">הגדלת טקסט</button><button type="button" data-z="-1">הקטנת טקסט</button>
+<button type="button" data-c="contrast" aria-pressed="false">ניגודיות גבוהה</button><button type="button" data-c="light" aria-pressed="false">רקע בהיר</button>
+<button type="button" data-c="gray" aria-pressed="false">גווני אפור</button><button type="button" data-c="links" aria-pressed="false">הדגשת קישורים</button>
+<button type="button" data-c="readable" aria-pressed="false">גופן קריא</button><button type="button" data-c="spaced" aria-pressed="false">ריווח טקסט</button>
+<button type="button" data-c="still" aria-pressed="false">עצירת תנועה</button><button type="button" id="st">הצהרת נגישות</button>
+<button type="button" class="w" id="rs">איפוס הגדרות</button></div><span class="sr" aria-live="polite" id="lv"></span></div>
+<script>
+(function(){var h=document.documentElement,b=document.getElementById('ab'),p=document.getElementById('ap'),lv=document.getElementById('lv'),K='tc-a11y',s={z:0,c:[]};
+try{var o=JSON.parse(localStorage.getItem(K));if(o&&Array.isArray(o.c))s={z:+o.z||0,c:o.c}}catch(e){}
+function draw(){h.style.fontSize=s.z?(100+s.z*12.5)+'%':'';p.querySelectorAll('[data-c]').forEach(function(x){var on=s.c.indexOf(x.dataset.c)>-1;h.classList.toggle(x.dataset.c,on);x.setAttribute('aria-pressed',on)});try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}}
+function open(v){p.hidden=!v;b.setAttribute('aria-expanded',v);if(v)p.querySelector('button').focus()}
+b.onclick=function(){open(p.hidden)};
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden){open(false);b.focus()}});
+p.addEventListener('click',function(e){var x=e.target.closest('button');if(!x)return;
+if(x.dataset.z){s.z=Math.max(-1,Math.min(6,s.z+ +x.dataset.z));lv.textContent='גודל טקסט '+(100+s.z*12.5)+'%'}
+else if(x.dataset.c){var c=x.dataset.c,i=s.c.indexOf(c);if(i>-1)s.c.splice(i,1);else{if(c==='contrast'||c==='light')s.c=s.c.filter(function(k){return k!=='contrast'&&k!=='light'});s.c.push(c)}}
+else if(x.id==='rs'){s={z:0,c:[]};lv.textContent='ההגדרות אופסו'}
+else{open(false);var d=document.getElementById('stm');d.open=true;d.scrollIntoView();d.querySelector('summary').focus()}draw()});draw()})();
+</script></body></html>
